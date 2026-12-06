@@ -1,0 +1,3525 @@
+{
+  "users": [
+    {
+      "name": "dhyuthi",
+      "fullname": "Dhyuthi S",
+      "email": "dhyuthi@surviant.in"
+    }
+  ],
+  "links": [
+    {
+      "name": "epic-link",
+      "sourceId": "2",
+      "destinationId": "1"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "3",
+      "destinationId": "1"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "4",
+      "destinationId": "1"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "5",
+      "destinationId": "1"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "6",
+      "destinationId": "1"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "7",
+      "destinationId": "1"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "8",
+      "destinationId": "1"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "9",
+      "destinationId": "1"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "10",
+      "destinationId": "1"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "12",
+      "destinationId": "11"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "13",
+      "destinationId": "11"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "14",
+      "destinationId": "11"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "15",
+      "destinationId": "11"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "16",
+      "destinationId": "11"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "17",
+      "destinationId": "11"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "19",
+      "destinationId": "18"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "20",
+      "destinationId": "18"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "21",
+      "destinationId": "18"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "22",
+      "destinationId": "18"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "23",
+      "destinationId": "18"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "24",
+      "destinationId": "18"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "26",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "27",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "28",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "29",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "30",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "31",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "32",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "33",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "34",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "35",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "36",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "37",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "38",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "39",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "40",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "41",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "42",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "43",
+      "destinationId": "25"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "45",
+      "destinationId": "44"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "46",
+      "destinationId": "44"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "47",
+      "destinationId": "44"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "48",
+      "destinationId": "44"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "49",
+      "destinationId": "44"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "50",
+      "destinationId": "44"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "51",
+      "destinationId": "44"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "52",
+      "destinationId": "44"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "53",
+      "destinationId": "44"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "55",
+      "destinationId": "54"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "56",
+      "destinationId": "54"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "57",
+      "destinationId": "54"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "58",
+      "destinationId": "54"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "59",
+      "destinationId": "54"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "60",
+      "destinationId": "54"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "61",
+      "destinationId": "54"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "62",
+      "destinationId": "54"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "63",
+      "destinationId": "54"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "65",
+      "destinationId": "64"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "66",
+      "destinationId": "64"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "67",
+      "destinationId": "64"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "68",
+      "destinationId": "64"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "69",
+      "destinationId": "64"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "70",
+      "destinationId": "64"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "71",
+      "destinationId": "64"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "72",
+      "destinationId": "64"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "73",
+      "destinationId": "64"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "75",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "76",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "77",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "78",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "79",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "80",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "81",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "82",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "83",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "84",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "85",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "86",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "87",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "88",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "89",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "90",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "91",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "92",
+      "destinationId": "74"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "94",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "95",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "96",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "97",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "98",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "99",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "100",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "101",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "102",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "103",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "104",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "105",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "106",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "107",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "108",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "109",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "110",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "111",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "112",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "113",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "114",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "115",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "116",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "117",
+      "destinationId": "93"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "119",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "120",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "121",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "122",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "123",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "124",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "125",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "126",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "127",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "128",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "129",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "130",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "131",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "132",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "133",
+      "destinationId": "118"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "135",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "136",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "137",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "138",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "139",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "140",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "141",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "142",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "143",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "144",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "145",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "146",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "147",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "148",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "149",
+      "destinationId": "134"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "151",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "152",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "153",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "154",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "155",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "156",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "157",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "158",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "159",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "160",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "161",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "162",
+      "destinationId": "150"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "164",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "165",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "166",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "167",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "168",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "169",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "170",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "171",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "172",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "173",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "174",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "175",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "176",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "177",
+      "destinationId": "163"
+    },
+    {
+      "name": "epic-link",
+      "sourceId": "178",
+      "destinationId": "163"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ContextFlow",
+      "key": "CON",
+      "type": "software",
+      "issues": [
+        {
+          "externalId": "1",
+          "issueType": "Epic",
+          "summary": "Gate 0: Close baseline and design dependencies",
+          "description": "h3. Outcome\nClean, reproducible baseline; approved visual contracts; documented unresolved security and advisory backlog; agreed next base branch.\n\nh3. Depends on\nNone. Must finish before P1.\n\nh3. Source\nPlan section B, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "Gate 0: Close baseline and design dependencies"
+            }
+          ]
+        },
+        {
+          "externalId": "2",
+          "issueType": "Story",
+          "summary": "CF-BASE-01 Confirm the PR #1 baseline is trustworthy",
+          "description": "h3. Feature\nConfirm the PR #1 baseline is trustworthy\n\nh3. Work\n* Review PR #1 (merged into main as commit 9e27707; the plan text still calls it open).\n* Establish whether the deterministic tests and the frontend typecheck can be trusted.\n* List the existing security advisories (CI runs pip-audit) in a backlog.\n\nh3. Definition of Done\n* ./run_tests.sh passes on main.\n* Advisory backlog written down with an owner for each item.\n\nh3. Source\nPlan section B. Module: Gate 0: Close baseline and design dependencies.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0",
+            "cf-base-01"
+          ]
+        },
+        {
+          "externalId": "3",
+          "issueType": "Task",
+          "summary": "[CF-BASE-01] Build: Confirm the PR #1 baseline is trustworthy",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Review PR #1 (merged into main as commit 9e27707; the plan text still calls it open).\n* Establish whether the deterministic tests and the frontend typecheck can be trusted.\n* List the existing security advisories (CI runs pip-audit) in a backlog.\n\nh3. Parent feature\nCF-BASE-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0",
+            "cf-base-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "4",
+          "issueType": "Task",
+          "summary": "[CF-BASE-01] Prove: tests and evidence for Confirm the PR #1 baseline is trustworthy",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* ./run_tests.sh passes on main.\n* Advisory backlog written down with an owner for each item.\n\nh3. Parent feature\nCF-BASE-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0",
+            "cf-base-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "5",
+          "issueType": "Story",
+          "summary": "CF-BASE-02 Review and merge PR #2A design system on top of main",
+          "description": "h3. Feature\nReview and merge PR #2A design system on top of main\n\nh3. Work\n* PR #2 (codex/contextflow-pr2a-design-system) is open against main. Recheck the actual diff.\n* Check design, keyboard and accessibility tests, plus lint and dependency findings.\n\nh3. Definition of Done\n* Playwright design-system tests pass.\n* Merge approved separately from implementation.\n\nh3. Source\nPlan section B. Module: Gate 0: Close baseline and design dependencies.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0",
+            "cf-base-02"
+          ]
+        },
+        {
+          "externalId": "6",
+          "issueType": "Task",
+          "summary": "[CF-BASE-02] Build: Review and merge PR #2A design system on top of main",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* PR #2 (codex/contextflow-pr2a-design-system) is open against main. Recheck the actual diff.\n* Check design, keyboard and accessibility tests, plus lint and dependency findings.\n\nh3. Parent feature\nCF-BASE-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0",
+            "cf-base-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "7",
+          "issueType": "Task",
+          "summary": "[CF-BASE-02] Prove: tests and evidence for Review and merge PR #2A design system on top of main",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Playwright design-system tests pass.\n* Merge approved separately from implementation.\n\nh3. Parent feature\nCF-BASE-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0",
+            "cf-base-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "8",
+          "issueType": "Story",
+          "summary": "CF-BASE-03 Choose the controlling playbook and the Git branch flow",
+          "description": "h3. Feature\nChoose the controlling playbook and the Git branch flow\n\nh3. Work\n* Decide which Project Standards and Engineering Playbook version is authoritative.\n* Record the branch flow. Branches dev and staging were created from main on 6 Dec 2026; confirm dev -> staging -> main.\n* Reconcile the flow with the project-specific security gates.\n\nh3. Definition of Done\n* Decision recorded on the Requirement answers page.\n* Branch protection rulesets set (template README steps 5 and 6).\n\nh3. Source\nPlan section B. Module: Gate 0: Close baseline and design dependencies.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0",
+            "cf-base-03"
+          ]
+        },
+        {
+          "externalId": "9",
+          "issueType": "Task",
+          "summary": "[CF-BASE-03] Build: Choose the controlling playbook and the Git branch flow",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Decide which Project Standards and Engineering Playbook version is authoritative.\n* Record the branch flow. Branches dev and staging were created from main on 6 Dec 2026; confirm dev -> staging -> main.\n* Reconcile the flow with the project-specific security gates.\n\nh3. Parent feature\nCF-BASE-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0",
+            "cf-base-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "10",
+          "issueType": "Task",
+          "summary": "[CF-BASE-03] Prove: tests and evidence for Choose the controlling playbook and the Git branch flow",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Decision recorded on the Requirement answers page.\n* Branch protection rulesets set (template README steps 5 and 6).\n\nh3. Parent feature\nCF-BASE-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-g0",
+            "cf-base-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "11",
+          "issueType": "Epic",
+          "summary": "P0 Architecture: ADR and contract",
+          "description": "h3. Outcome\nTarget architecture and cost model are recorded so implementation can be approved.\n\nh3. Depends on\nGate 0.\n\nh3. Source\nPlan section C row P0; ADR-001, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p0"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P0 Architecture: ADR and contract"
+            }
+          ]
+        },
+        {
+          "externalId": "12",
+          "issueType": "Story",
+          "summary": "CF-INF-01 Record ADR-001 and the implementation plan through the documentation PR",
+          "description": "h3. Feature\nRecord ADR-001 and the implementation plan through the documentation PR\n\nh3. Work\n* Review and merge PR #3 (Docs: record ContextFlow V1 Railway-first architecture).\n* Keep ADR status as: target approved, implementation not authorized.\n\nh3. Definition of Done\n* PR #3 merged by separate approval.\n* ADR and plan readable from main.\n\nh3. Source\nPlan section C row P0; ADR-001. Module: P0 Architecture: ADR and contract.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p0",
+            "cf-inf-01"
+          ]
+        },
+        {
+          "externalId": "13",
+          "issueType": "Task",
+          "summary": "[CF-INF-01] Build: Record ADR-001 and the implementation plan through the documentation PR",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Review and merge PR #3 (Docs: record ContextFlow V1 Railway-first architecture).\n* Keep ADR status as: target approved, implementation not authorized.\n\nh3. Parent feature\nCF-INF-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p0",
+            "cf-inf-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "14",
+          "issueType": "Task",
+          "summary": "[CF-INF-01] Prove: tests and evidence for Record ADR-001 and the implementation plan through the documentation PR",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* PR #3 merged by separate approval.\n* ADR and plan readable from main.\n\nh3. Parent feature\nCF-INF-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p0",
+            "cf-inf-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "15",
+          "issueType": "Story",
+          "summary": "CF-INF-02 Current-to-target adapter map, costs, risks and data classification",
+          "description": "h3. Feature\nCurrent-to-target adapter map, costs, risks and data classification\n\nh3. Work\n* Map every current Supabase dependency (browser and admin clients, Storage, RPCs, MVP user id, Python MCP subprocess) to its target.\n* Write the cost gates: Railway plan and credits, RAM per service, budget and alert thresholds for CTO approval.\n* Write the risk list and the data classification.\n\nh3. Definition of Done\n* Adapter map covers every .from, .rpc and storage call.\n* Budget and alert thresholds approved by the CTO before any provisioning.\n\nh3. Source\nPlan section C row P0; ADR-001. Module: P0 Architecture: ADR and contract.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p0",
+            "cf-inf-02"
+          ]
+        },
+        {
+          "externalId": "16",
+          "issueType": "Task",
+          "summary": "[CF-INF-02] Build: Current-to-target adapter map, costs, risks and data classification",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Map every current Supabase dependency (browser and admin clients, Storage, RPCs, MVP user id, Python MCP subprocess) to its target.\n* Write the cost gates: Railway plan and credits, RAM per service, budget and alert thresholds for CTO approval.\n* Write the risk list and the data classification.\n\nh3. Parent feature\nCF-INF-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p0",
+            "cf-inf-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "17",
+          "issueType": "Task",
+          "summary": "[CF-INF-02] Prove: tests and evidence for Current-to-target adapter map, costs, risks and data classification",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Adapter map covers every .from, .rpc and storage call.\n* Budget and alert thresholds approved by the CTO before any provisioning.\n\nh3. Parent feature\nCF-INF-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p0",
+            "cf-inf-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "18",
+          "issueType": "Epic",
+          "summary": "P1 Identity: Google Workspace sign-in and sessions",
+          "description": "h3. Outcome\nEvery human request has a validated, stable principal; unapproved employees cannot enter the dashboard.\n\nh3. Depends on\nPR #1 and PR #2A complete; OIDC domain and session contract decided.\n\nh3. Source\nPlan section D, P1, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p1"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P1 Identity: Google Workspace sign-in and sessions"
+            }
+          ]
+        },
+        {
+          "externalId": "19",
+          "issueType": "Story",
+          "summary": "CF-AUTH-01 Google Workspace OIDC sign-in and secure sessions",
+          "description": "h3. Feature\nGoogle Workspace OIDC sign-in and secure sessions\n\nh3. Work\n* Use a maintained OIDC and session framework.\n* Identity is Google sub. Verify the signed hd claim against the allowlisted Workspace domain, plus state, nonce and PKCE.\n* Secure HttpOnly SameSite cookies; CSRF and session-fixation review; logout and session expiry.\n\nh3. Definition of Done\n* Tampered or expired token rejected.\n* Hosted-domain mismatch rejected.\n* Verified email domain alone is not enough.\n* No secrets in the browser bundle or logs.\n* CSRF negative tests and isolated callback tests.\n\nh3. Source\nPlan section D, P1. Module: P1 Identity: Google Workspace sign-in and sessions.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p1",
+            "cf-auth-01"
+          ]
+        },
+        {
+          "externalId": "20",
+          "issueType": "Task",
+          "summary": "[CF-AUTH-01] Build: Google Workspace OIDC sign-in and secure sessions",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Use a maintained OIDC and session framework.\n* Identity is Google sub. Verify the signed hd claim against the allowlisted Workspace domain, plus state, nonce and PKCE.\n* Secure HttpOnly SameSite cookies; CSRF and session-fixation review; logout and session expiry.\n\nh3. Parent feature\nCF-AUTH-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p1",
+            "cf-auth-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "21",
+          "issueType": "Task",
+          "summary": "[CF-AUTH-01] Prove: tests and evidence for Google Workspace OIDC sign-in and secure sessions",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Tampered or expired token rejected.\n* Hosted-domain mismatch rejected.\n* Verified email domain alone is not enough.\n* No secrets in the browser bundle or logs.\n* CSRF negative tests and isolated callback tests.\n\nh3. Parent feature\nCF-AUTH-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p1",
+            "cf-auth-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "22",
+          "issueType": "Story",
+          "summary": "CF-AUTH-02 Account approval states and controlled Owner bootstrap",
+          "description": "h3. Feature\nAccount approval states and controlled Owner bootstrap\n\nh3. Work\n* No public registration. Account states PENDING, ACTIVE, DISABLED with auditable transitions.\n* Controlled, auditable Owner bootstrap. New employee access approved by Owner or Admin. No default project memberships.\n* Pending-user experience. Revocation relies on ContextFlow disable and bounded session validity, not instant Google sync.\n\nh3. Definition of Done\n* Unknown employee lands as pending.\n* Disabled employee denied even with a live session.\n* No silent account auto-deletion.\n\nh3. Source\nPlan section D, P1. Module: P1 Identity: Google Workspace sign-in and sessions.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p1",
+            "cf-auth-02"
+          ]
+        },
+        {
+          "externalId": "23",
+          "issueType": "Task",
+          "summary": "[CF-AUTH-02] Build: Account approval states and controlled Owner bootstrap",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* No public registration. Account states PENDING, ACTIVE, DISABLED with auditable transitions.\n* Controlled, auditable Owner bootstrap. New employee access approved by Owner or Admin. No default project memberships.\n* Pending-user experience. Revocation relies on ContextFlow disable and bounded session validity, not instant Google sync.\n\nh3. Parent feature\nCF-AUTH-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p1",
+            "cf-auth-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "24",
+          "issueType": "Task",
+          "summary": "[CF-AUTH-02] Prove: tests and evidence for Account approval states and controlled Owner bootstrap",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Unknown employee lands as pending.\n* Disabled employee denied even with a live session.\n* No silent account auto-deletion.\n\nh3. Parent feature\nCF-AUTH-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p1",
+            "cf-auth-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "25",
+          "issueType": "Epic",
+          "summary": "P2 Access: organization roles and project membership",
+          "description": "h3. Outcome\nAn actor may access only authorized resources; governance promotions are protected.\n\nh3. Depends on\nP1.\n\nh3. Source\nPlan section D, P2; ADR-001 section 5, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P2 Access: organization roles and project membership"
+            }
+          ]
+        },
+        {
+          "externalId": "26",
+          "issueType": "Story",
+          "summary": "CF-IAM-01 Organization roles Owner, Admin and Member",
+          "description": "h3. Feature\nOrganization roles Owner, Admin and Member\n\nh3. Work\n* Define the capabilities of each role. Role explanations in the UI must match backend capabilities.\n\nh3. Definition of Done\n* Capability matrix tested against the backend.\n\nh3. Source\nPlan section D, P2; ADR-001 section 5. Module: P2 Access: organization roles and project membership.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-01"
+          ]
+        },
+        {
+          "externalId": "27",
+          "issueType": "Task",
+          "summary": "[CF-IAM-01] Build: Organization roles Owner, Admin and Member",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Define the capabilities of each role. Role explanations in the UI must match backend capabilities.\n\nh3. Parent feature\nCF-IAM-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "28",
+          "issueType": "Task",
+          "summary": "[CF-IAM-01] Prove: tests and evidence for Organization roles Owner, Admin and Member",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Capability matrix tested against the backend.\n\nh3. Parent feature\nCF-IAM-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "29",
+          "issueType": "Story",
+          "summary": "CF-IAM-02 Employee account approval by Owner or Admin",
+          "description": "h3. Feature\nEmployee account approval by Owner or Admin\n\nh3. Work\n* Owner and Admin can both approve ordinary employee accounts. No self-approval.\n\nh3. Definition of Done\n* Unauthorized approval denied.\n* Approval audited.\n\nh3. Source\nPlan section D, P2; ADR-001 section 5. Module: P2 Access: organization roles and project membership.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-02"
+          ]
+        },
+        {
+          "externalId": "30",
+          "issueType": "Task",
+          "summary": "[CF-IAM-02] Build: Employee account approval by Owner or Admin",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Owner and Admin can both approve ordinary employee accounts. No self-approval.\n\nh3. Parent feature\nCF-IAM-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "31",
+          "issueType": "Task",
+          "summary": "[CF-IAM-02] Prove: tests and evidence for Employee account approval by Owner or Admin",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Unauthorized approval denied.\n* Approval audited.\n\nh3. Parent feature\nCF-IAM-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "32",
+          "issueType": "Story",
+          "summary": "CF-IAM-03 Admin promotion and demotion: Admin proposes, Owner approves",
+          "description": "h3. Feature\nAdmin promotion and demotion: Admin proposes, Owner approves\n\nh3. Work\n* Admin may propose Admin promotion or demotion. Owner approval is mandatory before it takes effect.\n* Owner transfer is a separate protected action.\n\nh3. Definition of Done\n* Role change without Owner approval denied.\n* Allowed and denied role transitions audited.\n\nh3. Source\nPlan section D, P2; ADR-001 section 5. Module: P2 Access: organization roles and project membership.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-03"
+          ]
+        },
+        {
+          "externalId": "33",
+          "issueType": "Task",
+          "summary": "[CF-IAM-03] Build: Admin promotion and demotion: Admin proposes, Owner approves",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Admin may propose Admin promotion or demotion. Owner approval is mandatory before it takes effect.\n* Owner transfer is a separate protected action.\n\nh3. Parent feature\nCF-IAM-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "34",
+          "issueType": "Task",
+          "summary": "[CF-IAM-03] Prove: tests and evidence for Admin promotion and demotion: Admin proposes, Owner approves",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Role change without Owner approval denied.\n* Allowed and denied role transitions audited.\n\nh3. Parent feature\nCF-IAM-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "35",
+          "issueType": "Story",
+          "summary": "CF-IAM-04 Project roles and project membership grants, deny by default",
+          "description": "h3. Feature\nProject roles and project membership grants, deny by default\n\nh3. Work\n* Project roles: Project Admin, Developer, Reviewer, each with explicit capabilities.\n* Project grants are the authoritative membership. A user-supplied project_id is never proof of access.\n\nh3. Definition of Done\n* Two projects, two users: project id substitution denied.\n* 401 versus 403 correct; no metadata leaks.\n* Revocation effective on the next request (bounded session cache).\n\nh3. Source\nPlan section D, P2; ADR-001 section 5. Module: P2 Access: organization roles and project membership.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-04"
+          ]
+        },
+        {
+          "externalId": "36",
+          "issueType": "Task",
+          "summary": "[CF-IAM-04] Build: Project roles and project membership grants, deny by default",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Project roles: Project Admin, Developer, Reviewer, each with explicit capabilities.\n* Project grants are the authoritative membership. A user-supplied project_id is never proof of access.\n\nh3. Parent feature\nCF-IAM-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-04",
+            "build"
+          ]
+        },
+        {
+          "externalId": "37",
+          "issueType": "Task",
+          "summary": "[CF-IAM-04] Prove: tests and evidence for Project roles and project membership grants, deny by default",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Two projects, two users: project id substitution denied.\n* 401 versus 403 correct; no metadata leaks.\n* Revocation effective on the next request (bounded session cache).\n\nh3. Parent feature\nCF-IAM-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-04",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "38",
+          "issueType": "Story",
+          "summary": "CF-IAM-05 Scoped agent principals with revocation",
+          "description": "h3. Feature\nScoped agent principals with revocation\n\nh3. Work\n* AI agents are separate principals with scoped grants, revocation and task attribution. No implicit developer impersonation.\n\nh3. Definition of Done\n* Agent credential cannot impersonate a developer.\n* Revoked agent denied.\n\nh3. Source\nPlan section D, P2; ADR-001 section 5. Module: P2 Access: organization roles and project membership.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-05"
+          ]
+        },
+        {
+          "externalId": "39",
+          "issueType": "Task",
+          "summary": "[CF-IAM-05] Build: Scoped agent principals with revocation",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* AI agents are separate principals with scoped grants, revocation and task attribution. No implicit developer impersonation.\n\nh3. Parent feature\nCF-IAM-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-05",
+            "build"
+          ]
+        },
+        {
+          "externalId": "40",
+          "issueType": "Task",
+          "summary": "[CF-IAM-05] Prove: tests and evidence for Scoped agent principals with revocation",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Agent credential cannot impersonate a developer.\n* Revoked agent denied.\n\nh3. Parent feature\nCF-IAM-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-05",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "41",
+          "issueType": "Story",
+          "summary": "CF-IAM-06 Enforce authorization on every access path",
+          "description": "h3. Feature\nEnforce authorization on every access path\n\nh3. Work\n* Check Next pages and API, Python and MCP, CLI, SQL and vector, object storage and background jobs.\n* Use a non-owner database runtime role; verify RLS or an equivalent protection.\n\nh3. Definition of Done\n* Real isolated PostgreSQL role and session tests.\n* Real data access stays denied until this feature is complete.\n\nh3. Source\nPlan section D, P2; ADR-001 section 5. Module: P2 Access: organization roles and project membership.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-06"
+          ]
+        },
+        {
+          "externalId": "42",
+          "issueType": "Task",
+          "summary": "[CF-IAM-06] Build: Enforce authorization on every access path",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Check Next pages and API, Python and MCP, CLI, SQL and vector, object storage and background jobs.\n* Use a non-owner database runtime role; verify RLS or an equivalent protection.\n\nh3. Parent feature\nCF-IAM-06",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-06",
+            "build"
+          ]
+        },
+        {
+          "externalId": "43",
+          "issueType": "Task",
+          "summary": "[CF-IAM-06] Prove: tests and evidence for Enforce authorization on every access path",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Real isolated PostgreSQL role and session tests.\n* Real data access stays denied until this feature is complete.\n\nh3. Parent feature\nCF-IAM-06",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p2",
+            "cf-iam-06",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "44",
+          "issueType": "Epic",
+          "summary": "P3 Persistence: standard PostgreSQL adapters",
+          "description": "h3. Outcome\nNo active Supabase client or RPC dependency; project filtering has one explicit authorization contract.\n\nh3. Depends on\nP2 authorization contract.\n\nh3. Source\nPlan section D, P3-P4; plan section F, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P3 Persistence: standard PostgreSQL adapters"
+            }
+          ]
+        },
+        {
+          "externalId": "45",
+          "issueType": "Story",
+          "summary": "CF-DATA-01 Inventory current Supabase usage and freeze contracts",
+          "description": "h3. Feature\nInventory current Supabase usage and freeze contracts\n\nh3. Work\n* Inventory every browser and backend .from, .rpc and storage call, and tables, functions, RLS, objects and data volumes.\n* Do not use live credentials until separately authorized. Distinguish a blank prototype from a populated project. Never assume empty.\n* Freeze schema, API, identity and storage contracts with deterministic fixtures.\n\nh3. Definition of Done\n* Inventory reviewed by the CTO.\n* Expected retrieval outputs captured as fixtures.\n\nh3. Source\nPlan section D, P3-P4; plan section F. Module: P3 Persistence: standard PostgreSQL adapters.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3",
+            "cf-data-01"
+          ]
+        },
+        {
+          "externalId": "46",
+          "issueType": "Task",
+          "summary": "[CF-DATA-01] Build: Inventory current Supabase usage and freeze contracts",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Inventory every browser and backend .from, .rpc and storage call, and tables, functions, RLS, objects and data volumes.\n* Do not use live credentials until separately authorized. Distinguish a blank prototype from a populated project. Never assume empty.\n* Freeze schema, API, identity and storage contracts with deterministic fixtures.\n\nh3. Parent feature\nCF-DATA-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3",
+            "cf-data-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "47",
+          "issueType": "Task",
+          "summary": "[CF-DATA-01] Prove: tests and evidence for Inventory current Supabase usage and freeze contracts",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Inventory reviewed by the CTO.\n* Expected retrieval outputs captured as fixtures.\n\nh3. Parent feature\nCF-DATA-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3",
+            "cf-data-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "48",
+          "issueType": "Story",
+          "summary": "CF-DATA-02 Parameterized SQL repositories replace Supabase client and RPC calls",
+          "description": "h3. Feature\nParameterized SQL repositories replace Supabase client and RPC calls\n\nh3. Work\n* Refactor browser direct database access into authorized server APIs.\n* Incremental, additive migrations where possible, with a down plan.\n* Connection pools and transaction-local actor context must not bleed between users.\n\nh3. Definition of Done\n* Migration up and down tested.\n* No external Supabase calls remain.\n* Existing upload, query and CLI behavior preserved where applicable.\n\nh3. Source\nPlan section D, P3-P4; plan section F. Module: P3 Persistence: standard PostgreSQL adapters.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3",
+            "cf-data-02"
+          ]
+        },
+        {
+          "externalId": "49",
+          "issueType": "Task",
+          "summary": "[CF-DATA-02] Build: Parameterized SQL repositories replace Supabase client and RPC calls",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Refactor browser direct database access into authorized server APIs.\n* Incremental, additive migrations where possible, with a down plan.\n* Connection pools and transaction-local actor context must not bleed between users.\n\nh3. Parent feature\nCF-DATA-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3",
+            "cf-data-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "50",
+          "issueType": "Task",
+          "summary": "[CF-DATA-02] Prove: tests and evidence for Parameterized SQL repositories replace Supabase client and RPC calls",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Migration up and down tested.\n* No external Supabase calls remain.\n* Existing upload, query and CLI behavior preserved where applicable.\n\nh3. Parent feature\nCF-DATA-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3",
+            "cf-data-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "51",
+          "issueType": "Story",
+          "summary": "CF-DATA-03 Cross-project isolation on a real isolated PostgreSQL",
+          "description": "h3. Feature\nCross-project isolation on a real isolated PostgreSQL\n\nh3. Work\n* Designated non-owner runtime role. Transaction-scoped claims set only by trusted server code.\n\nh3. Definition of Done\n* Two-project cross-scope SQL tests.\n* Role bypass rejected.\n* No connection actor leakage.\n\nh3. Source\nPlan section D, P3-P4; plan section F. Module: P3 Persistence: standard PostgreSQL adapters.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3",
+            "cf-data-03"
+          ]
+        },
+        {
+          "externalId": "52",
+          "issueType": "Task",
+          "summary": "[CF-DATA-03] Build: Cross-project isolation on a real isolated PostgreSQL",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Designated non-owner runtime role. Transaction-scoped claims set only by trusted server code.\n\nh3. Parent feature\nCF-DATA-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3",
+            "cf-data-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "53",
+          "issueType": "Task",
+          "summary": "[CF-DATA-03] Prove: tests and evidence for Cross-project isolation on a real isolated PostgreSQL",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Two-project cross-scope SQL tests.\n* Role bypass rejected.\n* No connection actor leakage.\n\nh3. Parent feature\nCF-DATA-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p3",
+            "cf-data-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "54",
+          "issueType": "Epic",
+          "summary": "P4 Search: pgvector secure retrieval",
+          "description": "h3. Outcome\nSecure, cited, project-scoped semantic retrieval.\n\nh3. Depends on\nP3 and a verified pgvector extension.\n\nh3. Source\nPlan section D, P3-P4, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P4 Search: pgvector secure retrieval"
+            }
+          ]
+        },
+        {
+          "externalId": "55",
+          "issueType": "Story",
+          "summary": "CF-SEARCH-01 Verify the pgvector image and a disposable local target",
+          "description": "h3. Feature\nVerify the pgvector image and a disposable local target\n\nh3. Work\n* Verify the selected Railway pgvector PostgreSQL image against vendor docs before provisioning.\n* Run against a disposable local matching Postgres container first.\n\nh3. Definition of Done\n* Image, patch ownership and extension support recorded.\n\nh3. Source\nPlan section D, P3-P4. Module: P4 Search: pgvector secure retrieval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4",
+            "cf-search-01"
+          ]
+        },
+        {
+          "externalId": "56",
+          "issueType": "Task",
+          "summary": "[CF-SEARCH-01] Build: Verify the pgvector image and a disposable local target",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Verify the selected Railway pgvector PostgreSQL image against vendor docs before provisioning.\n* Run against a disposable local matching Postgres container first.\n\nh3. Parent feature\nCF-SEARCH-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4",
+            "cf-search-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "57",
+          "issueType": "Task",
+          "summary": "[CF-SEARCH-01] Prove: tests and evidence for Verify the pgvector image and a disposable local target",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Image, patch ownership and extension support recorded.\n\nh3. Parent feature\nCF-SEARCH-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4",
+            "cf-search-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "58",
+          "issueType": "Story",
+          "summary": "CF-SEARCH-02 Vector similarity functions without Supabase auth.uid()",
+          "description": "h3. Feature\nVector similarity functions without Supabase auth.uid()\n\nh3. Work\n* Adapt the similarity functions; ranking uses the same authorization contract as filtering.\n\nh3. Definition of Done\n* No unscoped fallback.\n* Cross-project vectors excluded in tests.\n\nh3. Source\nPlan section D, P3-P4. Module: P4 Search: pgvector secure retrieval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4",
+            "cf-search-02"
+          ]
+        },
+        {
+          "externalId": "59",
+          "issueType": "Task",
+          "summary": "[CF-SEARCH-02] Build: Vector similarity functions without Supabase auth.uid()",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Adapt the similarity functions; ranking uses the same authorization contract as filtering.\n\nh3. Parent feature\nCF-SEARCH-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4",
+            "cf-search-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "60",
+          "issueType": "Task",
+          "summary": "[CF-SEARCH-02] Prove: tests and evidence for Vector similarity functions without Supabase auth.uid()",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* No unscoped fallback.\n* Cross-project vectors excluded in tests.\n\nh3. Parent feature\nCF-SEARCH-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4",
+            "cf-search-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "61",
+          "issueType": "Story",
+          "summary": "CF-SEARCH-03 Cited retrieval with source and version references",
+          "description": "h3. Feature\nCited retrieval with source and version references\n\nh3. Work\n* Preserve source, version and evidence references on every result.\n\nh3. Definition of Done\n* Query rank and provenance correctness tests.\n\nh3. Source\nPlan section D, P3-P4. Module: P4 Search: pgvector secure retrieval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4",
+            "cf-search-03"
+          ]
+        },
+        {
+          "externalId": "62",
+          "issueType": "Task",
+          "summary": "[CF-SEARCH-03] Build: Cited retrieval with source and version references",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Preserve source, version and evidence references on every result.\n\nh3. Parent feature\nCF-SEARCH-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4",
+            "cf-search-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "63",
+          "issueType": "Task",
+          "summary": "[CF-SEARCH-03] Prove: tests and evidence for Cited retrieval with source and version references",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Query rank and provenance correctness tests.\n\nh3. Parent feature\nCF-SEARCH-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p4",
+            "cf-search-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "64",
+          "issueType": "Epic",
+          "summary": "P5 Storage: private S3-compatible object store",
+          "description": "h3. Outcome\nObject upload and download with checksums, authorization and immutable ids.\n\nh3. Depends on\nP2 and P3.\n\nh3. Source\nPlan section D, P5-P6, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P5 Storage: private S3-compatible object store"
+            }
+          ]
+        },
+        {
+          "externalId": "65",
+          "issueType": "Story",
+          "summary": "CF-STOR-01 Private S3-compatible storage adapter",
+          "description": "h3. Feature\nPrivate S3-compatible storage adapter\n\nh3. Work\n* Private bucket adapter with a fake S3 for tests.\n\nh3. Definition of Done\n* Failed object step and failed database step are reconcilable.\n\nh3. Source\nPlan section D, P5-P6. Module: P5 Storage: private S3-compatible object store.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5",
+            "cf-stor-01"
+          ]
+        },
+        {
+          "externalId": "66",
+          "issueType": "Task",
+          "summary": "[CF-STOR-01] Build: Private S3-compatible storage adapter",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Private bucket adapter with a fake S3 for tests.\n\nh3. Parent feature\nCF-STOR-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5",
+            "cf-stor-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "67",
+          "issueType": "Task",
+          "summary": "[CF-STOR-01] Prove: tests and evidence for Private S3-compatible storage adapter",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Failed object step and failed database step are reconcilable.\n\nh3. Parent feature\nCF-STOR-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5",
+            "cf-stor-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "68",
+          "issueType": "Story",
+          "summary": "CF-STOR-02 Immutable checksum and version object naming",
+          "description": "h3. Feature\nImmutable checksum and version object naming\n\nh3. Work\n* Immutable versioned object keys; checksum verified on write.\n\nh3. Definition of Done\n* An object is never overwritten silently.\n\nh3. Source\nPlan section D, P5-P6. Module: P5 Storage: private S3-compatible object store.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5",
+            "cf-stor-02"
+          ]
+        },
+        {
+          "externalId": "69",
+          "issueType": "Task",
+          "summary": "[CF-STOR-02] Build: Immutable checksum and version object naming",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Immutable versioned object keys; checksum verified on write.\n\nh3. Parent feature\nCF-STOR-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5",
+            "cf-stor-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "70",
+          "issueType": "Task",
+          "summary": "[CF-STOR-02] Prove: tests and evidence for Immutable checksum and version object naming",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* An object is never overwritten silently.\n\nh3. Parent feature\nCF-STOR-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5",
+            "cf-stor-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "71",
+          "issueType": "Story",
+          "summary": "CF-STOR-03 Authorized reads with short-lived signed URLs",
+          "description": "h3. Feature\nAuthorized reads with short-lived signed URLs\n\nh3. Work\n* Size and content restrictions. Authorized reads only.\n\nh3. Definition of Done\n* Unauthorized signed URL refused.\n* Bucket existence never leaks across projects.\n\nh3. Source\nPlan section D, P5-P6. Module: P5 Storage: private S3-compatible object store.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5",
+            "cf-stor-03"
+          ]
+        },
+        {
+          "externalId": "72",
+          "issueType": "Task",
+          "summary": "[CF-STOR-03] Build: Authorized reads with short-lived signed URLs",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Size and content restrictions. Authorized reads only.\n\nh3. Parent feature\nCF-STOR-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5",
+            "cf-stor-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "73",
+          "issueType": "Task",
+          "summary": "[CF-STOR-03] Prove: tests and evidence for Authorized reads with short-lived signed URLs",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Unauthorized signed URL refused.\n* Bucket existence never leaks across projects.\n\nh3. Parent feature\nCF-STOR-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p5",
+            "cf-stor-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "74",
+          "issueType": "Epic",
+          "summary": "P6 Documents: identity and versions",
+          "description": "h3. Outcome\nUpload once; identical content does not create active duplicates; revisions keep immutable history.\n\nh3. Depends on\nP5.\n\nh3. Source\nPlan section D, P5-P6; spec CF-02 to CF-05, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P6 Documents: identity and versions"
+            }
+          ]
+        },
+        {
+          "externalId": "75",
+          "issueType": "Story",
+          "summary": "CF-DOC-01 Stable logical document id and immutable version ids",
+          "description": "h3. Feature\nStable logical document id and immutable version ids\n\nh3. Work\n* Each version stores checksum, owner, uploader, status, replacement link. Bytes are immutable.\n\nh3. Definition of Done\n* Historical versions survive a revision.\n\nh3. Source\nPlan section D, P5-P6; spec CF-02 to CF-05. Module: P6 Documents: identity and versions.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-01"
+          ]
+        },
+        {
+          "externalId": "76",
+          "issueType": "Task",
+          "summary": "[CF-DOC-01] Build: Stable logical document id and immutable version ids",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Each version stores checksum, owner, uploader, status, replacement link. Bytes are immutable.\n\nh3. Parent feature\nCF-DOC-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "77",
+          "issueType": "Task",
+          "summary": "[CF-DOC-01] Prove: tests and evidence for Stable logical document id and immutable version ids",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Historical versions survive a revision.\n\nh3. Parent feature\nCF-DOC-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "78",
+          "issueType": "Story",
+          "summary": "CF-DOC-02 Exact duplicate detection by SHA-256 within the authorized project",
+          "description": "h3. Feature\nExact duplicate detection by SHA-256 within the authorized project\n\nh3. Work\n* Exact content in the same authorized scope is linked or reused. An exact duplicate is not re-embedded.\n\nh3. Definition of Done\n* Different filename, same bytes: one logical content instance.\n* Concurrent duplicate upload handled.\n\nh3. Source\nPlan section D, P5-P6; spec CF-02 to CF-05. Module: P6 Documents: identity and versions.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-02"
+          ]
+        },
+        {
+          "externalId": "79",
+          "issueType": "Task",
+          "summary": "[CF-DOC-02] Build: Exact duplicate detection by SHA-256 within the authorized project",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Exact content in the same authorized scope is linked or reused. An exact duplicate is not re-embedded.\n\nh3. Parent feature\nCF-DOC-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "80",
+          "issueType": "Task",
+          "summary": "[CF-DOC-02] Prove: tests and evidence for Exact duplicate detection by SHA-256 within the authorized project",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Different filename, same bytes: one logical content instance.\n* Concurrent duplicate upload handled.\n\nh3. Parent feature\nCF-DOC-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "81",
+          "issueType": "Story",
+          "summary": "CF-DOC-03 Flag related or similar documents without merging",
+          "description": "h3. Feature\nFlag related or similar documents without merging\n\nh3. Work\n* Similarity suggests a relationship; it never merges or overwrites.\n\nh3. Definition of Done\n* Same filename, different bytes: not treated as the same document.\n\nh3. Source\nPlan section D, P5-P6; spec CF-02 to CF-05. Module: P6 Documents: identity and versions.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-03"
+          ]
+        },
+        {
+          "externalId": "82",
+          "issueType": "Task",
+          "summary": "[CF-DOC-03] Build: Flag related or similar documents without merging",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Similarity suggests a relationship; it never merges or overwrites.\n\nh3. Parent feature\nCF-DOC-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "83",
+          "issueType": "Task",
+          "summary": "[CF-DOC-03] Prove: tests and evidence for Flag related or similar documents without merging",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Same filename, different bytes: not treated as the same document.\n\nh3. Parent feature\nCF-DOC-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "84",
+          "issueType": "Story",
+          "summary": "CF-DOC-04 Revision creates a draft version with diff and history",
+          "description": "h3. Feature\nRevision creates a draft version with diff and history\n\nh3. Work\n* Changed content for the same logical document creates a draft or proposed version and shows a diff.\n\nh3. Definition of Done\n* Prior approved version preserved.\n* Diff visible before acceptance.\n\nh3. Source\nPlan section D, P5-P6; spec CF-02 to CF-05. Module: P6 Documents: identity and versions.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-04"
+          ]
+        },
+        {
+          "externalId": "85",
+          "issueType": "Task",
+          "summary": "[CF-DOC-04] Build: Revision creates a draft version with diff and history",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Changed content for the same logical document creates a draft or proposed version and shows a diff.\n\nh3. Parent feature\nCF-DOC-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-04",
+            "build"
+          ]
+        },
+        {
+          "externalId": "86",
+          "issueType": "Task",
+          "summary": "[CF-DOC-04] Prove: tests and evidence for Revision creates a draft version with diff and history",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Prior approved version preserved.\n* Diff visible before acceptance.\n\nh3. Parent feature\nCF-DOC-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-04",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "87",
+          "issueType": "Story",
+          "summary": "CF-DOC-05 Owner revision and non-owner proposed revision",
+          "description": "h3. Feature\nOwner revision and non-owner proposed revision\n\nh3. Work\n* A document owner may revise. A non-owner revision needs CTO authorization.\n* A revision of a protected requirement needs independent approval even if the uploader owns the document.\n\nh3. Definition of Done\n* Revision permission tests for owner, non-owner and CTO.\n\nh3. Source\nPlan section D, P5-P6; spec CF-02 to CF-05. Module: P6 Documents: identity and versions.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-05"
+          ]
+        },
+        {
+          "externalId": "88",
+          "issueType": "Task",
+          "summary": "[CF-DOC-05] Build: Owner revision and non-owner proposed revision",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* A document owner may revise. A non-owner revision needs CTO authorization.\n* A revision of a protected requirement needs independent approval even if the uploader owns the document.\n\nh3. Parent feature\nCF-DOC-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-05",
+            "build"
+          ]
+        },
+        {
+          "externalId": "89",
+          "issueType": "Task",
+          "summary": "[CF-DOC-05] Prove: tests and evidence for Owner revision and non-owner proposed revision",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Revision permission tests for owner, non-owner and CTO.\n\nh3. Parent feature\nCF-DOC-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-05",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "90",
+          "issueType": "Story",
+          "summary": "CF-DOC-06 Indexing status lifecycle with retry and idempotency",
+          "description": "h3. Feature\nIndexing status lifecycle with retry and idempotency\n\nh3. Work\n* Status PENDING, INDEXING, READY, PARTIAL, FAILED. Chunks reference an immutable version and source location.\n\nh3. Definition of Done\n* Zero extracted chunks handled.\n* Partial indexing retry works.\n* No double active index after a retry.\n\nh3. Source\nPlan section D, P5-P6; spec CF-02 to CF-05. Module: P6 Documents: identity and versions.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-06"
+          ]
+        },
+        {
+          "externalId": "91",
+          "issueType": "Task",
+          "summary": "[CF-DOC-06] Build: Indexing status lifecycle with retry and idempotency",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Status PENDING, INDEXING, READY, PARTIAL, FAILED. Chunks reference an immutable version and source location.\n\nh3. Parent feature\nCF-DOC-06",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-06",
+            "build"
+          ]
+        },
+        {
+          "externalId": "92",
+          "issueType": "Task",
+          "summary": "[CF-DOC-06] Prove: tests and evidence for Indexing status lifecycle with retry and idempotency",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Zero extracted chunks handled.\n* Partial indexing retry works.\n* No double active index after a retry.\n\nh3. Parent feature\nCF-DOC-06",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p6",
+            "cf-doc-06",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "93",
+          "issueType": "Epic",
+          "summary": "P7 Decisions: governance, conflicts and audit",
+          "description": "h3. Outcome\nHuman-proposed intent cannot silently overwrite an approved rule.\n\nh3. Depends on\nP2 and P6.\n\nh3. Source\nPlan section D, P7; spec CF-06, CF-07, CF-09, CF-13, CF-15, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P7 Decisions: governance, conflicts and audit"
+            }
+          ]
+        },
+        {
+          "externalId": "94",
+          "issueType": "Story",
+          "summary": "CF-DEC-01 Decision states",
+          "description": "h3. Feature\nDecision states\n\nh3. Work\n* States: proposed, clarification-needed, conflict, approved, rejected, superseded. Each cites a source version.\n\nh3. Definition of Done\n* State transitions tested, including stale approval.\n\nh3. Source\nPlan section D, P7; spec CF-06, CF-07, CF-09, CF-13, CF-15. Module: P7 Decisions: governance, conflicts and audit.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-01"
+          ]
+        },
+        {
+          "externalId": "95",
+          "issueType": "Task",
+          "summary": "[CF-DEC-01] Build: Decision states",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* States: proposed, clarification-needed, conflict, approved, rejected, superseded. Each cites a source version.\n\nh3. Parent feature\nCF-DEC-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "96",
+          "issueType": "Task",
+          "summary": "[CF-DEC-01] Prove: tests and evidence for Decision states",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* State transitions tested, including stale approval.\n\nh3. Parent feature\nCF-DEC-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "97",
+          "issueType": "Story",
+          "summary": "CF-DEC-02 Approval authority check and mandatory reasoning",
+          "description": "h3. Feature\nApproval authority check and mandatory reasoning\n\nh3. Work\n* Approver identity and authority are checked. Reasoning and an effective timestamp are mandatory.\n* A document owner can submit a revision but cannot bypass protected decisions.\n\nh3. Definition of Done\n* Unauthorized approval denied.\n* Double click, retry and concurrent approval handled.\n* Self-approval policy tested.\n\nh3. Source\nPlan section D, P7; spec CF-06, CF-07, CF-09, CF-13, CF-15. Module: P7 Decisions: governance, conflicts and audit.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-02"
+          ]
+        },
+        {
+          "externalId": "98",
+          "issueType": "Task",
+          "summary": "[CF-DEC-02] Build: Approval authority check and mandatory reasoning",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Approver identity and authority are checked. Reasoning and an effective timestamp are mandatory.\n* A document owner can submit a revision but cannot bypass protected decisions.\n\nh3. Parent feature\nCF-DEC-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "99",
+          "issueType": "Task",
+          "summary": "[CF-DEC-02] Prove: tests and evidence for Approval authority check and mandatory reasoning",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Unauthorized approval denied.\n* Double click, retry and concurrent approval handled.\n* Self-approval policy tested.\n\nh3. Parent feature\nCF-DEC-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "100",
+          "issueType": "Story",
+          "summary": "CF-DEC-03 Conflict review and presentation",
+          "description": "h3. Feature\nConflict review and presentation\n\nh3. Work\n* Present conflicts across approved decisions, document versions and implementation observations. A human resolves material ambiguity.\n\nh3. Definition of Done\n* A conflicting proposal cannot replace an approved rule in agent context.\n\nh3. Source\nPlan section D, P7; spec CF-06, CF-07, CF-09, CF-13, CF-15. Module: P7 Decisions: governance, conflicts and audit.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-03"
+          ]
+        },
+        {
+          "externalId": "101",
+          "issueType": "Task",
+          "summary": "[CF-DEC-03] Build: Conflict review and presentation",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Present conflicts across approved decisions, document versions and implementation observations. A human resolves material ambiguity.\n\nh3. Parent feature\nCF-DEC-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "102",
+          "issueType": "Task",
+          "summary": "[CF-DEC-03] Prove: tests and evidence for Conflict review and presentation",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* A conflicting proposal cannot replace an approved rule in agent context.\n\nh3. Parent feature\nCF-DEC-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "103",
+          "issueType": "Story",
+          "summary": "CF-DEC-04 Supersession lineage and history reconstruction",
+          "description": "h3. Feature\nSupersession lineage and history reconstruction\n\nh3. Work\n* Superseding keeps the old decision as history. Historical reconstruction must remain possible.\n\nh3. Definition of Done\n* History reconstructed from records alone.\n\nh3. Source\nPlan section D, P7; spec CF-06, CF-07, CF-09, CF-13, CF-15. Module: P7 Decisions: governance, conflicts and audit.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-04"
+          ]
+        },
+        {
+          "externalId": "104",
+          "issueType": "Task",
+          "summary": "[CF-DEC-04] Build: Supersession lineage and history reconstruction",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Superseding keeps the old decision as history. Historical reconstruction must remain possible.\n\nh3. Parent feature\nCF-DEC-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-04",
+            "build"
+          ]
+        },
+        {
+          "externalId": "105",
+          "issueType": "Task",
+          "summary": "[CF-DEC-04] Prove: tests and evidence for Supersession lineage and history reconstruction",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* History reconstructed from records alone.\n\nh3. Parent feature\nCF-DEC-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-04",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "106",
+          "issueType": "Story",
+          "summary": "CF-DEC-05 Client sign-off tracked separately from internal approval",
+          "description": "h3. Feature\nClient sign-off tracked separately from internal approval\n\nh3. Work\n* Record any required external or client sign-off separately from CTO approval.\n\nh3. Definition of Done\n* Separate records exist and are not conflated.\n\nh3. Source\nPlan section D, P7; spec CF-06, CF-07, CF-09, CF-13, CF-15. Module: P7 Decisions: governance, conflicts and audit.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-05"
+          ]
+        },
+        {
+          "externalId": "107",
+          "issueType": "Task",
+          "summary": "[CF-DEC-05] Build: Client sign-off tracked separately from internal approval",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Record any required external or client sign-off separately from CTO approval.\n\nh3. Parent feature\nCF-DEC-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-05",
+            "build"
+          ]
+        },
+        {
+          "externalId": "108",
+          "issueType": "Task",
+          "summary": "[CF-DEC-05] Prove: tests and evidence for Client sign-off tracked separately from internal approval",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Separate records exist and are not conflated.\n\nh3. Parent feature\nCF-DEC-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-dec-05",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "109",
+          "issueType": "Story",
+          "summary": "CF-AUD-01 Append-only audit events",
+          "description": "h3. Feature\nAppend-only audit events\n\nh3. Work\n* Actor, action, target, time, request id, before and after identifiers; tamper-resistant persistence.\n\nh3. Definition of Done\n* Audit records cannot be edited or deleted.\n\nh3. Source\nPlan section D, P7; spec CF-06, CF-07, CF-09, CF-13, CF-15. Module: P7 Decisions: governance, conflicts and audit.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-aud-01"
+          ]
+        },
+        {
+          "externalId": "110",
+          "issueType": "Task",
+          "summary": "[CF-AUD-01] Build: Append-only audit events",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Actor, action, target, time, request id, before and after identifiers; tamper-resistant persistence.\n\nh3. Parent feature\nCF-AUD-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-aud-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "111",
+          "issueType": "Task",
+          "summary": "[CF-AUD-01] Prove: tests and evidence for Append-only audit events",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Audit records cannot be edited or deleted.\n\nh3. Parent feature\nCF-AUD-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-aud-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "112",
+          "issueType": "Story",
+          "summary": "CF-AUD-02 Audit access and role transitions, allowed and denied",
+          "description": "h3. Feature\nAudit access and role transitions, allowed and denied\n\nh3. Work\n* Important auth, data, decision and agent actions are logged.\n\nh3. Definition of Done\n* Denied attempts recorded.\n\nh3. Source\nPlan section D, P7; spec CF-06, CF-07, CF-09, CF-13, CF-15. Module: P7 Decisions: governance, conflicts and audit.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-aud-02"
+          ]
+        },
+        {
+          "externalId": "113",
+          "issueType": "Task",
+          "summary": "[CF-AUD-02] Build: Audit access and role transitions, allowed and denied",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Important auth, data, decision and agent actions are logged.\n\nh3. Parent feature\nCF-AUD-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-aud-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "114",
+          "issueType": "Task",
+          "summary": "[CF-AUD-02] Prove: tests and evidence for Audit access and role transitions, allowed and denied",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Denied attempts recorded.\n\nh3. Parent feature\nCF-AUD-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-aud-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "115",
+          "issueType": "Story",
+          "summary": "CF-AUD-03 Redacted logs",
+          "description": "h3. Feature\nRedacted logs\n\nh3. Work\n* No access tokens, raw secrets or unnecessary document content in logs.\n\nh3. Definition of Done\n* Log review finds no secrets.\n\nh3. Source\nPlan section D, P7; spec CF-06, CF-07, CF-09, CF-13, CF-15. Module: P7 Decisions: governance, conflicts and audit.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-aud-03"
+          ]
+        },
+        {
+          "externalId": "116",
+          "issueType": "Task",
+          "summary": "[CF-AUD-03] Build: Redacted logs",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* No access tokens, raw secrets or unnecessary document content in logs.\n\nh3. Parent feature\nCF-AUD-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-aud-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "117",
+          "issueType": "Task",
+          "summary": "[CF-AUD-03] Prove: tests and evidence for Redacted logs",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Log review finds no secrets.\n\nh3. Parent feature\nCF-AUD-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p7",
+            "cf-aud-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "118",
+          "issueType": "Epic",
+          "summary": "P8 Context: approved and current retrieval",
+          "description": "h3. Outcome\nCited current truth, with assumptions and unverified findings clearly separated.\n\nh3. Depends on\nP4 and P7.\n\nh3. Source\nPlan section D, P8-P9; spec CF-08, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P8 Context: approved and current retrieval"
+            }
+          ]
+        },
+        {
+          "externalId": "119",
+          "issueType": "Story",
+          "summary": "CF-CTX-01 Separate evidence classes",
+          "description": "h3. Feature\nSeparate evidence classes\n\nh3. Work\n* Separate approved requirements, current decisions, pending proposals, code-read inference, test-verified evidence, assumptions and unknowns.\n\nh3. Definition of Done\n* Approved and unapproved content distinguishable in every response.\n\nh3. Source\nPlan section D, P8-P9; spec CF-08. Module: P8 Context: approved and current retrieval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-01"
+          ]
+        },
+        {
+          "externalId": "120",
+          "issueType": "Task",
+          "summary": "[CF-CTX-01] Build: Separate evidence classes",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Separate approved requirements, current decisions, pending proposals, code-read inference, test-verified evidence, assumptions and unknowns.\n\nh3. Parent feature\nCF-CTX-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "121",
+          "issueType": "Task",
+          "summary": "[CF-CTX-01] Prove: tests and evidence for Separate evidence classes",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Approved and unapproved content distinguishable in every response.\n\nh3. Parent feature\nCF-CTX-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "122",
+          "issueType": "Story",
+          "summary": "CF-CTX-02 Immutable citations and context digest",
+          "description": "h3. Feature\nImmutable citations and context digest\n\nh3. Work\n* Every result cites source, version and section, and carries a context digest.\n\nh3. Definition of Done\n* Version citation is stable over time.\n\nh3. Source\nPlan section D, P8-P9; spec CF-08. Module: P8 Context: approved and current retrieval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-02"
+          ]
+        },
+        {
+          "externalId": "123",
+          "issueType": "Task",
+          "summary": "[CF-CTX-02] Build: Immutable citations and context digest",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Every result cites source, version and section, and carries a context digest.\n\nh3. Parent feature\nCF-CTX-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "124",
+          "issueType": "Task",
+          "summary": "[CF-CTX-02] Prove: tests and evidence for Immutable citations and context digest",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Version citation is stable over time.\n\nh3. Parent feature\nCF-CTX-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "125",
+          "issueType": "Story",
+          "summary": "CF-CTX-03 Exclude superseded content from current context",
+          "description": "h3. Feature\nExclude superseded content from current context\n\nh3. Work\n* Superseded chunks are omitted from current context.\n\nh3. Definition of Done\n* Superseded chunk never returned as current.\n\nh3. Source\nPlan section D, P8-P9; spec CF-08. Module: P8 Context: approved and current retrieval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-03"
+          ]
+        },
+        {
+          "externalId": "126",
+          "issueType": "Task",
+          "summary": "[CF-CTX-03] Build: Exclude superseded content from current context",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Superseded chunks are omitted from current context.\n\nh3. Parent feature\nCF-CTX-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "127",
+          "issueType": "Task",
+          "summary": "[CF-CTX-03] Prove: tests and evidence for Exclude superseded content from current context",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Superseded chunk never returned as current.\n\nh3. Parent feature\nCF-CTX-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "128",
+          "issueType": "Story",
+          "summary": "CF-CTX-04 A conflicting proposal never outranks an approved decision",
+          "description": "h3. Feature\nA conflicting proposal never outranks an approved decision\n\nh3. Work\n* Pending proposals are shown as pending only.\n\nh3. Definition of Done\n* Test with an approved rule and a conflicting proposal.\n\nh3. Source\nPlan section D, P8-P9; spec CF-08. Module: P8 Context: approved and current retrieval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-04"
+          ]
+        },
+        {
+          "externalId": "129",
+          "issueType": "Task",
+          "summary": "[CF-CTX-04] Build: A conflicting proposal never outranks an approved decision",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Pending proposals are shown as pending only.\n\nh3. Parent feature\nCF-CTX-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-04",
+            "build"
+          ]
+        },
+        {
+          "externalId": "130",
+          "issueType": "Task",
+          "summary": "[CF-CTX-04] Prove: tests and evidence for A conflicting proposal never outranks an approved decision",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Test with an approved rule and a conflicting proposal.\n\nh3. Parent feature\nCF-CTX-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-04",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "131",
+          "issueType": "Story",
+          "summary": "CF-CTX-05 Cross-project exclusion in context retrieval",
+          "description": "h3. Feature\nCross-project exclusion in context retrieval\n\nh3. Work\n* Never return a cross-project snippet.\n\nh3. Definition of Done\n* Unauthorized cross-project embeddings excluded.\n\nh3. Source\nPlan section D, P8-P9; spec CF-08. Module: P8 Context: approved and current retrieval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-05"
+          ]
+        },
+        {
+          "externalId": "132",
+          "issueType": "Task",
+          "summary": "[CF-CTX-05] Build: Cross-project exclusion in context retrieval",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Never return a cross-project snippet.\n\nh3. Parent feature\nCF-CTX-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-05",
+            "build"
+          ]
+        },
+        {
+          "externalId": "133",
+          "issueType": "Task",
+          "summary": "[CF-CTX-05] Prove: tests and evidence for Cross-project exclusion in context retrieval",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Unauthorized cross-project embeddings excluded.\n\nh3. Parent feature\nCF-CTX-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p8",
+            "cf-ctx-05",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "134",
+          "issueType": "Epic",
+          "summary": "P9 Agent: authenticated MCP and freshness checks",
+          "description": "h3. Outcome\nAn agent receives only current and authorized context and detects relevant updates.\n\nh3. Depends on\nP8.\n\nh3. Source\nPlan section D, P8-P9; spec CF-10 to CF-12, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P9 Agent: authenticated MCP and freshness checks"
+            }
+          ]
+        },
+        {
+          "externalId": "135",
+          "issueType": "Story",
+          "summary": "CF-AGT-01 Authenticated MCP or service transport",
+          "description": "h3. Feature\nAuthenticated MCP or service transport\n\nh3. Work\n* The local stdio subprocess is not a remote service. Design a supported transport. Do not expose a raw, unauthenticated MCP endpoint.\n* Agent credential carriage for active MCP clients is an open decision.\n\nh3. Definition of Done\n* Unauthenticated call refused.\n\nh3. Source\nPlan section D, P8-P9; spec CF-10 to CF-12. Module: P9 Agent: authenticated MCP and freshness checks.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-01"
+          ]
+        },
+        {
+          "externalId": "136",
+          "issueType": "Task",
+          "summary": "[CF-AGT-01] Build: Authenticated MCP or service transport",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* The local stdio subprocess is not a remote service. Design a supported transport. Do not expose a raw, unauthenticated MCP endpoint.\n* Agent credential carriage for active MCP clients is an open decision.\n\nh3. Parent feature\nCF-AGT-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "137",
+          "issueType": "Task",
+          "summary": "[CF-AGT-01] Prove: tests and evidence for Authenticated MCP or service transport",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Unauthenticated call refused.\n\nh3. Parent feature\nCF-AGT-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "138",
+          "issueType": "Story",
+          "summary": "CF-AGT-02 get_context: task-scoped context package",
+          "description": "h3. Feature\nget_context: task-scoped context package\n\nh3. Work\n* Package holds project, feature, decision ids, source versions, assumptions and invariants. No broad default project query.\n\nh3. Definition of Done\n* Package matches the agent principal grants only.\n\nh3. Source\nPlan section D, P8-P9; spec CF-10 to CF-12. Module: P9 Agent: authenticated MCP and freshness checks.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-02"
+          ]
+        },
+        {
+          "externalId": "139",
+          "issueType": "Task",
+          "summary": "[CF-AGT-02] Build: get_context: task-scoped context package",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Package holds project, feature, decision ids, source versions, assumptions and invariants. No broad default project query.\n\nh3. Parent feature\nCF-AGT-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "140",
+          "issueType": "Task",
+          "summary": "[CF-AGT-02] Prove: tests and evidence for get_context: task-scoped context package",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Package matches the agent principal grants only.\n\nh3. Parent feature\nCF-AGT-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "141",
+          "issueType": "Story",
+          "summary": "CF-AGT-03 inspect_changes: pre-edit and pre-PR freshness check",
+          "description": "h3. Feature\ninspect_changes: pre-edit and pre-PR freshness check\n\nh3. Work\n* Compare the agent context digest with the latest approved version. Use bounded polling and checkpoints; no always-on notification promise.\n\nh3. Definition of Done\n* A relevant digest change blocks affected work until reviewed.\n* An irrelevant change does not block.\n\nh3. Source\nPlan section D, P8-P9; spec CF-10 to CF-12. Module: P9 Agent: authenticated MCP and freshness checks.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-03"
+          ]
+        },
+        {
+          "externalId": "142",
+          "issueType": "Task",
+          "summary": "[CF-AGT-03] Build: inspect_changes: pre-edit and pre-PR freshness check",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Compare the agent context digest with the latest approved version. Use bounded polling and checkpoints; no always-on notification promise.\n\nh3. Parent feature\nCF-AGT-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "143",
+          "issueType": "Task",
+          "summary": "[CF-AGT-03] Prove: tests and evidence for inspect_changes: pre-edit and pre-PR freshness check",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* A relevant digest change blocks affected work until reviewed.\n* An irrelevant change does not block.\n\nh3. Parent feature\nCF-AGT-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "144",
+          "issueType": "Story",
+          "summary": "CF-AGT-04 propose_decision",
+          "description": "h3. Feature\npropose_decision\n\nh3. Work\n* An agent may propose; it cannot authorize.\n\nh3. Definition of Done\n* Agent-proposed decision stays proposed.\n\nh3. Source\nPlan section D, P8-P9; spec CF-10 to CF-12. Module: P9 Agent: authenticated MCP and freshness checks.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-04"
+          ]
+        },
+        {
+          "externalId": "145",
+          "issueType": "Task",
+          "summary": "[CF-AGT-04] Build: propose_decision",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* An agent may propose; it cannot authorize.\n\nh3. Parent feature\nCF-AGT-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-04",
+            "build"
+          ]
+        },
+        {
+          "externalId": "146",
+          "issueType": "Task",
+          "summary": "[CF-AGT-04] Prove: tests and evidence for propose_decision",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Agent-proposed decision stays proposed.\n\nh3. Parent feature\nCF-AGT-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-04",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "147",
+          "issueType": "Story",
+          "summary": "CF-AGT-05 acknowledge_update and persisted acknowledgments",
+          "description": "h3. Feature\nacknowledge_update and persisted acknowledgments\n\nh3. Work\n* Notify assigned affected developers and persist required acknowledgments.\n\nh3. Definition of Done\n* Acknowledgment persisted and audited.\n\nh3. Source\nPlan section D, P8-P9; spec CF-10 to CF-12. Module: P9 Agent: authenticated MCP and freshness checks.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-05"
+          ]
+        },
+        {
+          "externalId": "148",
+          "issueType": "Task",
+          "summary": "[CF-AGT-05] Build: acknowledge_update and persisted acknowledgments",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Notify assigned affected developers and persist required acknowledgments.\n\nh3. Parent feature\nCF-AGT-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-05",
+            "build"
+          ]
+        },
+        {
+          "externalId": "149",
+          "issueType": "Task",
+          "summary": "[CF-AGT-05] Prove: tests and evidence for acknowledge_update and persisted acknowledgments",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Acknowledgment persisted and audited.\n\nh3. Parent feature\nCF-AGT-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p9",
+            "cf-agt-05",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "150",
+          "issueType": "Epic",
+          "summary": "P10 Operations: Railway deployment design",
+          "description": "h3. Outcome\nEvidence-backed launch readiness and bounded per-user costs. Design only; live changes need separate approval.\n\nh3. Depends on\nP3 and P5.\n\nh3. Source\nPlan section D, P10-P11; section E, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P10 Operations: Railway deployment design"
+            }
+          ]
+        },
+        {
+          "externalId": "151",
+          "issueType": "Story",
+          "summary": "CF-OPS-01 Railway service topology as infrastructure-as-code draft",
+          "description": "h3. Feature\nRailway service topology as infrastructure-as-code draft\n\nh3. Work\n* Draft the service topology, private networking and RAM sizing. Separate worker only if measured necessary.\n\nh3. Definition of Done\n* Draft reviewed; nothing provisioned.\n\nh3. Source\nPlan section D, P10-P11; section E. Module: P10 Operations: Railway deployment design.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-01"
+          ]
+        },
+        {
+          "externalId": "152",
+          "issueType": "Task",
+          "summary": "[CF-OPS-01] Build: Railway service topology as infrastructure-as-code draft",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Draft the service topology, private networking and RAM sizing. Separate worker only if measured necessary.\n\nh3. Parent feature\nCF-OPS-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "153",
+          "issueType": "Task",
+          "summary": "[CF-OPS-01] Prove: tests and evidence for Railway service topology as infrastructure-as-code draft",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Draft reviewed; nothing provisioned.\n\nh3. Parent feature\nCF-OPS-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "154",
+          "issueType": "Story",
+          "summary": "CF-OPS-02 Health and readiness probes and a non-secret config sample",
+          "description": "h3. Feature\nHealth and readiness probes and a non-secret config sample\n\nh3. Work\n* Probes for each service. Config sample contains no secrets.\n\nh3. Definition of Done\n* Probes tested locally.\n\nh3. Source\nPlan section D, P10-P11; section E. Module: P10 Operations: Railway deployment design.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-02"
+          ]
+        },
+        {
+          "externalId": "155",
+          "issueType": "Task",
+          "summary": "[CF-OPS-02] Build: Health and readiness probes and a non-secret config sample",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Probes for each service. Config sample contains no secrets.\n\nh3. Parent feature\nCF-OPS-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "156",
+          "issueType": "Task",
+          "summary": "[CF-OPS-02] Prove: tests and evidence for Health and readiness probes and a non-secret config sample",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Probes tested locally.\n\nh3. Parent feature\nCF-OPS-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "157",
+          "issueType": "Story",
+          "summary": "CF-OPS-03 Environment separation and secrets handling",
+          "description": "h3. Feature\nEnvironment separation and secrets handling\n\nh3. Work\n* Separate development and production secrets. No public database endpoint by default.\n\nh3. Definition of Done\n* No production credentials in isolated tests.\n\nh3. Source\nPlan section D, P10-P11; section E. Module: P10 Operations: Railway deployment design.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-03"
+          ]
+        },
+        {
+          "externalId": "158",
+          "issueType": "Task",
+          "summary": "[CF-OPS-03] Build: Environment separation and secrets handling",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Separate development and production secrets. No public database endpoint by default.\n\nh3. Parent feature\nCF-OPS-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "159",
+          "issueType": "Task",
+          "summary": "[CF-OPS-03] Prove: tests and evidence for Environment separation and secrets handling",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* No production credentials in isolated tests.\n\nh3. Parent feature\nCF-OPS-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "160",
+          "issueType": "Story",
+          "summary": "CF-OPS-04 Backups, point-in-time recovery, restore rehearsal and cost alerts",
+          "description": "h3. Feature\nBackups, point-in-time recovery, restore rehearsal and cost alerts\n\nh3. Work\n* Qualify backup and recovery for the chosen image. Retention and RPO/RTO are not yet approved (assessment proposed RPO 15 min, RTO 4 h).\n* Set spend alerts and per-project usage attribution.\n\nh3. Definition of Done\n* Real restore evidence before launch.\n* Reversal plan written.\n\nh3. Source\nPlan section D, P10-P11; section E. Module: P10 Operations: Railway deployment design.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-04"
+          ]
+        },
+        {
+          "externalId": "161",
+          "issueType": "Task",
+          "summary": "[CF-OPS-04] Build: Backups, point-in-time recovery, restore rehearsal and cost alerts",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Qualify backup and recovery for the chosen image. Retention and RPO/RTO are not yet approved (assessment proposed RPO 15 min, RTO 4 h).\n* Set spend alerts and per-project usage attribution.\n\nh3. Parent feature\nCF-OPS-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-04",
+            "build"
+          ]
+        },
+        {
+          "externalId": "162",
+          "issueType": "Task",
+          "summary": "[CF-OPS-04] Prove: tests and evidence for Backups, point-in-time recovery, restore rehearsal and cost alerts",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Real restore evidence before launch.\n* Reversal plan written.\n\nh3. Parent feature\nCF-OPS-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p10",
+            "cf-ops-04",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "163",
+          "issueType": "Epic",
+          "summary": "P11 Validation: synthetic and authorized OMNIX",
+          "description": "h3. Outcome\nObserve conflict, approval, stale agent context, denied access to project B, and costs.\n\nh3. Depends on\nP6 to P9.\n\nh3. Source\nPlan section D, P10-P11; spec section 5, in docs/planning/CONTEXTFLOW_V1_IMPLEMENTATION_PLAN.md (branch codex/contextflow-v1-architecture-docs, PR #3). Product scope: docs/product/CONTEXTFLOW_V1_PRODUCT_AND_IMPLEMENTATION_SPEC.md.\n\nh3. Note\nPlanning only. Implementation, provisioning, migration, deployment and merge each need separate approval.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Epic Name",
+              "fieldType": "com.pyxis.greenhopper.jira:gh-epic-label",
+              "value": "P11 Validation: synthetic and authorized OMNIX"
+            }
+          ]
+        },
+        {
+          "externalId": "164",
+          "issueType": "Story",
+          "summary": "CF-OMX-01 Synthetic OMNIX fixtures",
+          "description": "h3. Feature\nSynthetic OMNIX fixtures\n\nh3. Work\n* Synthetic data first. Real OMNIX artifacts only after contractual and processing approval.\n\nh3. Definition of Done\n* Fixtures contain no real client data.\n\nh3. Source\nPlan section D, P10-P11; spec section 5. Module: P11 Validation: synthetic and authorized OMNIX.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-01"
+          ]
+        },
+        {
+          "externalId": "165",
+          "issueType": "Task",
+          "summary": "[CF-OMX-01] Build: Synthetic OMNIX fixtures",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Synthetic data first. Real OMNIX artifacts only after contractual and processing approval.\n\nh3. Parent feature\nCF-OMX-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-01",
+            "build"
+          ]
+        },
+        {
+          "externalId": "166",
+          "issueType": "Task",
+          "summary": "[CF-OMX-01] Prove: tests and evidence for Synthetic OMNIX fixtures",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Fixtures contain no real client data.\n\nh3. Parent feature\nCF-OMX-01",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-01",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "167",
+          "issueType": "Story",
+          "summary": "CF-OMX-02 Ingest an authorized OMNIX requirement source and the read-only audit as separate evidence classes",
+          "description": "h3. Feature\nIngest an authorized OMNIX requirement source and the read-only audit as separate evidence classes\n\nh3. Work\n* Every retrieval cites an exact document version.\n\nh3. Definition of Done\n* Uploading the same source twice gives one logical content instance and no duplicate active index results.\n\nh3. Source\nPlan section D, P10-P11; spec section 5. Module: P11 Validation: synthetic and authorized OMNIX.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-02"
+          ]
+        },
+        {
+          "externalId": "168",
+          "issueType": "Task",
+          "summary": "[CF-OMX-02] Build: Ingest an authorized OMNIX requirement source and the read-only audit as separate evidence classes",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Every retrieval cites an exact document version.\n\nh3. Parent feature\nCF-OMX-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-02",
+            "build"
+          ]
+        },
+        {
+          "externalId": "169",
+          "issueType": "Task",
+          "summary": "[CF-OMX-02] Prove: tests and evidence for Ingest an authorized OMNIX requirement source and the read-only audit as separate evidence classes",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Uploading the same source twice gives one logical content instance and no duplicate active index results.\n\nh3. Parent feature\nCF-OMX-02",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-02",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "170",
+          "issueType": "Story",
+          "summary": "CF-OMX-03 Demonstrate the cancellation conflict",
+          "description": "h3. Feature\nDemonstrate the cancellation conflict\n\nh3. Work\n* Classify the cancel and reservation rule as a candidate or a code-read observation, never as an approved client rule.\n* Do not present static analysis as executed proof.\n\nh3. Definition of Done\n* Conflict with the audit-observed implementation is flagged.\n\nh3. Source\nPlan section D, P10-P11; spec section 5. Module: P11 Validation: synthetic and authorized OMNIX.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-03"
+          ]
+        },
+        {
+          "externalId": "171",
+          "issueType": "Task",
+          "summary": "[CF-OMX-03] Build: Demonstrate the cancellation conflict",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Classify the cancel and reservation rule as a candidate or a code-read observation, never as an approved client rule.\n* Do not present static analysis as executed proof.\n\nh3. Parent feature\nCF-OMX-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-03",
+            "build"
+          ]
+        },
+        {
+          "externalId": "172",
+          "issueType": "Task",
+          "summary": "[CF-OMX-03] Prove: tests and evidence for Demonstrate the cancellation conflict",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Conflict with the audit-observed implementation is flagged.\n\nh3. Parent feature\nCF-OMX-03",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-03",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "173",
+          "issueType": "Story",
+          "summary": "CF-OMX-04 Approval, stale agent context and acknowledgment walkthrough",
+          "description": "h3. Feature\nApproval, stale agent context and acknowledgment walkthrough\n\nh3. Work\n* An unapproved conflict cannot replace an approved rule. CTO approval changes the effective decision version.\n\nh3. Definition of Done\n* Freshness detection and acknowledgment shown with a Codex or Claude tool session.\n\nh3. Source\nPlan section D, P10-P11; spec section 5. Module: P11 Validation: synthetic and authorized OMNIX.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-04"
+          ]
+        },
+        {
+          "externalId": "174",
+          "issueType": "Task",
+          "summary": "[CF-OMX-04] Build: Approval, stale agent context and acknowledgment walkthrough",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* An unapproved conflict cannot replace an approved rule. CTO approval changes the effective decision version.\n\nh3. Parent feature\nCF-OMX-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-04",
+            "build"
+          ]
+        },
+        {
+          "externalId": "175",
+          "issueType": "Task",
+          "summary": "[CF-OMX-04] Prove: tests and evidence for Approval, stale agent context and acknowledgment walkthrough",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Freshness detection and acknowledgment shown with a Codex or Claude tool session.\n\nh3. Parent feature\nCF-OMX-04",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-04",
+            "tests"
+          ]
+        },
+        {
+          "externalId": "176",
+          "issueType": "Story",
+          "summary": "CF-OMX-05 Cross-project denial and cost measurement",
+          "description": "h3. Feature\nCross-project denial and cost measurement\n\nh3. Work\n* Measure storage, AI and infrastructure use against the modeled $11, $18 and $30 monthly starting points (not verified).\n\nh3. Definition of Done\n* Unauthorized cross-project read rejected.\n* Human-observed walkthrough recorded as evidence.\n\nh3. Source\nPlan section D, P10-P11; spec section 5. Module: P11 Validation: synthetic and authorized OMNIX.",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-05"
+          ]
+        },
+        {
+          "externalId": "177",
+          "issueType": "Task",
+          "summary": "[CF-OMX-05] Build: Cross-project denial and cost measurement",
+          "description": "h3. Task\nImplement the feature in a bounded PR with a threat model, preserved invariants, migration and rollback plan where data changes.\n\nh3. Work\n* Measure storage, AI and infrastructure use against the modeled $11, $18 and $30 monthly starting points (not verified).\n\nh3. Parent feature\nCF-OMX-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-05",
+            "build"
+          ]
+        },
+        {
+          "externalId": "178",
+          "issueType": "Task",
+          "summary": "[CF-OMX-05] Prove: tests and evidence for Cross-project denial and cost measurement",
+          "description": "h3. Task\nWrite the deterministic tests and record the evidence. No live service calls in deterministic tests.\n\nh3. Acceptance cases\n* Unauthorized cross-project read rejected.\n* Human-observed walkthrough recorded as evidence.\n\nh3. Parent feature\nCF-OMX-05",
+          "status": "To Do",
+          "assignee": "dhyuthi",
+          "reporter": "dhyuthi",
+          "labels": [
+            "contextflow",
+            "cf-p11",
+            "cf-omx-05",
+            "tests"
+          ]
+        }
+      ]
+    }
+  ]
+}
