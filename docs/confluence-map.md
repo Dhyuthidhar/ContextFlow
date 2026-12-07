@@ -12,6 +12,6 @@ Space: ContextFlow (key ContextFlo, id 19465505), home page 19465677. Site: surv
 
 `Synced Version` is the Confluence version number the local copy was last made equal to.
 
-Not mapped here (written earlier, not from a local file): "Project map and team directory" (19366033) and "Requirement answers: ContextFlow" (19562921).
+Not mapped here (no local file): "Requirement answers: ContextFlow" (19562921, now in this space). "Project map and team directory" (19366033) stays in Engineering Standards because it is shared by all projects.
 
 Page notes: the Mermaid diagrams are stored as text in code blocks, so they do not render on Confluence. The report page rewords the file paths of the diagram and debt files as page titles.
