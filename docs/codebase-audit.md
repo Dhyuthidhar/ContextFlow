@@ -77,7 +77,7 @@ The project has no rule file, so its "own rules" are what CI enforces and what t
 
 ## Debt baseline
 
-19 entries in `docs/known-debt.md`: 3 High (no auth, single-UUID RLS, service-role key in app), 6 Medium, 6 Low, 4 Info. No hardcoded secrets, no PII logging, no SQL concatenation and no browser token storage were found. All entries are grandfathered as of 2026-12-07.
+19 entries in `docs/known-debt.md`: 3 High (no auth, single-UUID RLS, service-role key in app), 6 Medium, 7 Low, 3 Info. No hardcoded secrets, no PII logging, no SQL concatenation and no browser token storage were found. All entries are grandfathered as of 2026-12-07.
 
 ## Gates: what actually stops a bad merge
 
