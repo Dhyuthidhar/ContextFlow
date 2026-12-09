@@ -28,6 +28,30 @@ Linked Issue/PR: [Jira key or PR]
 
 [DECISION] — 2026-12-09
 
+What was decided: The current template playbook (Surviant/template-playbook) is the authority for ContextFlow's rules. Anything ContextFlow does differently is recorded in this file, with a matching Decision Log page. Block rules (the Five Module Rules and the security rules) are never overridden.
+Reason: One set of rules for every Surviant project, with the exceptions written down. The spec left the controlling playbook version open.
+Agreed by: Dhyuthi S (CTO)
+Affects: every rule check, every pull request
+Linked Issue/PR: Requirement answers CON-20261209-12
+
+[DECISION] — 2026-12-09
+
+What was decided: ContextFlow V1 runs entirely on Railway: the app, PostgreSQL with pgvector, and S3-compatible object storage. Supabase is not used. The five existing migrations and the storage code are reworked for it. Access is enforced in the server, not in database policies.
+Reason: Matches the plan (P3, P5, P10). It removes the tie to Supabase row level security and the service-role key, which are the causes of CON-183 and CON-184.
+Agreed by: Dhyuthi S (CTO)
+Affects: supabase/migrations, backend storage code, deployment, modules P3, P5 and P10
+Linked Issue/PR: Requirement answers CON-20261209-10, CON-183, CON-184
+
+[DECISION] — 2026-12-09
+
+What was decided: Developers sign in with Google Workspace, company accounts only (@surviant.in). Supabase auth is not used for people. Coding agents use a personal token per developer: it expires, can be revoked, and gives the agent only what that developer can read.
+Reason: Company accounts are the only users V1 needs, and a token tied to a person keeps every action attributable. The spec left reuse of existing authentication open.
+Agreed by: Dhyuthi S (CTO)
+Affects: modules P1, P2 and P9, all API and MCP access
+Linked Issue/PR: Requirement answers CON-20261209-2 and CON-20261209-3, CON-182
+
+[DECISION] — 2026-12-09
+
 What was decided: Branch protection is not turned on for main, staging or dev. This supersedes the 2026-12-07 decision "nobody may bypass branch protection on main". CON-190 is closed as Won't Do. CI still runs on every pull request, and the CTO checks it is green before merging. The branch flow dev, staging, main stays.
 Reason: The project is built solo. Nobody else can push, so protection would only restrict the CTO. Revisit if a second person or an automated tool gets write access to this repository.
 Agreed by: Dhyuthi S (CTO)
