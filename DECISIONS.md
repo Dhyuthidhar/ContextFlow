@@ -26,6 +26,14 @@ Linked Issue/PR: [Jira key or PR]
 
 <!-- Most recent decision at the top -->
 
+[DECISION] — 2026-12-09
+
+What was decided: Branch protection is not turned on for main, staging or dev. This supersedes the 2026-12-07 decision "nobody may bypass branch protection on main". CON-190 is closed as Won't Do. CI still runs on every pull request, and the CTO checks it is green before merging. The branch flow dev, staging, main stays.
+Reason: The project is built solo. Nobody else can push, so protection would only restrict the CTO. Revisit if a second person or an automated tool gets write access to this repository.
+Agreed by: Dhyuthi S (CTO)
+Affects: main, staging and dev branches, all merges
+Linked Issue/PR: CON-190
+
 [DECISION] — 2026-12-07
 
 What was decided: The existing migrations 001 to 005 stay without rollback scripts. The missing rollbacks are grandfathered as known debt D-13. Every new migration from now on has a tested rollback script before its PR is opened.
@@ -60,7 +68,7 @@ Linked Issue/PR: CON-187, docs/known-debt.md D-06
 
 [DECISION] — 2026-12-07
 
-What was decided: Nobody may bypass branch protection on main. The rules apply to administrators as well.
+**Superseded on 2026-12-09 (see the entry above).** What was decided: Nobody may bypass branch protection on main. The rules apply to administrators as well.
 Reason: CI is the only gate on this project and a bypass defeats it. The project is built solo, so the only person who could bypass is the CTO, who chose not to keep that option.
 Agreed by: Dhyuthi S (CTO)
 Affects: main branch, all merges
