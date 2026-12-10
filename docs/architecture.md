@@ -32,6 +32,7 @@ An internal tool for Surviant developers. It stores source documents with immuta
 | Cost guard | Per-person daily limits on uploads and lookups. | [CON-20261209-19] |
 | Scale | About 15 developers, 10 projects, 500 documents per project. A lookup returns in under 3 seconds. | [CON-20261209-14] |
 | Consistency | When in doubt, consistency over availability. Reads that decide access or approval go to the primary database, never a replica or a cache. If an answer cannot be confirmed, the app refuses and says so. | [CON-20261209-28] |
+| Invisible AI | Machine work runs in the backend as queue jobs behind one provider-neutral port and is never presented as AI on screen. Citations, evidence labels and "Suggested" stay visible. A person confirms suggestions; machine work never approves. No model call on the lookup path except the query embedding. | [CON-20261209-29] |
 | Client data | Synthetic data only until the client confirms in writing (CL-1). | [CON-20261209-4] |
 
 ## 3. Target topology

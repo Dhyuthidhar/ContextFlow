@@ -119,6 +119,13 @@ The pipeline needs four modules' work in order: Documents (claim the Version), S
 
 Note for B: the vectors themselves are not encrypted and can leak some meaning. Encrypting the text protects the readable copy, not the vectors.
 
+### 3.5a Machine-work port (Invisible AI, CON-20261209-29)
+- One provider-neutral port in core (embed, classify, extract, summarise) with adapters for the providers and a fake for tests. Modules and endpoints never name a provider.
+- All machine work runs as queue jobs. Results are stored as "suggested" data and screens read stored results. The one call allowed on the lookup path is embedding the query, cached, with a keyword fallback if it fails.
+- Every call passes the per-person cost limits, treats the output as untrusted, and records an Audit event with no content. Synthetic data only until CL-1.
+- Candidate tasks not yet scoped (no days, not in D9): draft a proposed Decision from a new Version, a one-line "what changed" for the inbox, rewrite a lookup into a better query, classify a Document. Each needs the CTO's yes and a feature before it is built.
+- Effort of the port: not sized; estimated under one day because the queue exists. Not added to section 5.
+
 ### 3.6 Database connection (inside CF-DATA-02)
 Connect through the cluster's proxy, never to one node. On a dropped connection: reconnect and retry only operations that are safe to repeat (reads, and writes that carry an idempotency key). Connection caps per process; same region and private network as the app. About +1 day inside CF-DATA-02.
 
