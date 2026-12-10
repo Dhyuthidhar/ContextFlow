@@ -606,6 +606,7 @@ An agent works through its Agent token. The agent never signs in with Google. Ev
 4. **A change that does not touch what the agent used:** "Something changed that does not affect you." The agent may continue.
 5. A Decision that changed in the Project but was never fetched by this agent still flags this agent at its next check.
 6. ContextFlow does not push anything. The agent learns of a change only when it asks.
+7. **ContextFlow cannot confirm the answer** (for example the database is unreachable during a failover): "Cannot confirm your context is current. Pause." The agent must stop the affected work, never carry on from what it was told earlier. A check is never answered from stored or last-known data.
 
 ### A4. Propose a Decision (UC-42)
 1. The agent sends a title, a statement, the source Version, the Evidence class and a unique request number.
@@ -624,7 +625,7 @@ An agent works through its Agent token. The agent never signs in with Google. Ev
 | Loading | Not applicable: the agent waits for the answer. |
 | Happy path | The steps above. |
 | Empty | "No approved context found." or "No Projects." |
-| Error | A plain reason: "Not signed in", "Token expired", "Not found", or "Try again later". |
+| Error | A plain reason: "Not signed in", "Token expired", "Not found", "Try again later", or "Cannot confirm your context is current. Pause." |
 | Partial | "Some Documents are not indexed yet: [names]. This answer may be incomplete." |
 | Disabled | Over the daily limit, or the owner has been switched off: "This token is no longer valid." |
 

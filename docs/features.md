@@ -427,9 +427,9 @@ Responsibility: makes the Railway deployment recoverable. No business tables. Dr
 
 #### CF-OPS-04 Backups, point-in-time recovery, restore rehearsal and cost alerts (2.5 d)
 - **P:** A tested way back from a bad day, and a warning before a bill grows.
-- **Q:** Backup plan and recovery targets (proposed in ADR-001, not yet approved, O-5); a restore rehearsal on a throwaway database; spend alert thresholds for the CTO to approve.
+- **Q:** Backup plan and the recovery targets the CTO set on 2026-12-10 (CON-20261209-28, O-5): high-availability cluster with point-in-time recovery, connection through the cluster's single entry point, reconnect with growing waits, and a primary-only read rule (Decision Log 2026-12-10); a restore rehearsal on a throwaway database; spend alert thresholds for the CTO to approve.
 - **R:** Release gate: real restore evidence before launch.
-- **Done:** (1) a restore on the test database matches row and object counts and checksums; (2) the targets are approved by the CTO; (3) the alert thresholds are written.
+- **Done:** (1) a restore on the test database matches row and object counts and checksums; (2) the cluster cost is checked and approved by the CTO; (3) the alert thresholds are written.
 
 **Out of scope for P10:** applying anything to Railway, multi-region, autoscaling, a separate worker unless measured necessary, uptime monitoring services.
 
@@ -502,7 +502,7 @@ What this means for the decision (this is for the CTO, nothing was changed):
 | O-2 | Is CF-14 (engineering lessons indexed by failure pattern) inside full V1? (review A9) | none yet | Not scoped. No feature, no days. Add only if the CTO says yes. |
 | O-3 | Exact capabilities of each project role; which OIDC and session library | P1, P2 | Only the Reviewer permission is built. |
 | O-4 | How an agent names its work (D-6): project plus Decision ids or a task label, no Feature entity | P9 | The default is used and not confirmed. |
-| O-5 | Recovery targets, backup owner, Owner account recovery | P1, P10 | Not set. ADR-001's proposal (15 min data loss, 4 h recovery) is not approved. |
+| O-5 | Recovery targets, backup owner, Owner account recovery | P1, P10 | **Targets set 2026-12-10 (CON-20261209-28)** and replace ADR-001's proposal: consistency over availability; a database machine failure costs under one minute, data loss to be confirmed (needs synchronous replication, not yet confirmed with Railway); restore to any moment in the last 4 weeks; no downtime from a deploy or one app copy crashing; the cluster cost is approved before P10. **Still open:** the backup owner, Owner account recovery, and the effort of CF-OPS-04, which is not re-estimated. |
 | O-6 | Retention periods and the compliance owner (review H5) | P6, P7 | None. Deletion is permanent after approval. Audit records are kept without limit. |
 | O-7 | Where the module folders sit: `backend/modules/<name>` | all | Proposed. The approved terms table gives only `modules/<name>`. |
 | O-8 | Virus scanning of uploads | P6 | Not built. |
@@ -515,6 +515,6 @@ Event names not in the approved table (all to be added to the events module): `a
 
 ## 9. Next
 
-1. CTO reads the Out of Scope lists and the remaining open items (O-2 to O-8, O-10).
-2. Done on 2026-12-10: O-1 and O-9 answered, option A chosen for the date.
+1. CTO reads the Out of Scope lists and the remaining open items (O-2 to O-8, O-10; O-5 in part).
+2. Done on 2026-12-10: O-1 and O-9 answered, option A chosen for the date, recovery targets set (O-5 partly: the backup owner and Owner account recovery remain).
 3. Then, and not before: user journey, API contract, test strategy and test plan, task breakdown, Jira updates. Existing Jira stories are not changed by this document.
