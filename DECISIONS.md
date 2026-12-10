@@ -26,6 +26,22 @@ Linked Issue/PR: [Jira key or PR]
 
 <!-- Most recent decision at the top -->
 
+[DECISION] — 2026-12-10
+
+What was decided: ContextFlow uses the role model of ADR-001. Organization roles are Owner, Admin and Member, with project-specific permissions, and the CTO is the Owner. Owner and Admin can approve ordinary employee accounts. An Admin may propose an Admin promotion or demotion and the Owner approves it. Accounts move through the states pending, active and disabled. Approving a decision or a change to an approved requirement stays with the CTO only. A Reviewer is a project permission that can resolve conflicts but never approve.
+Reason: ADR-001 already defines governance for employee accounts, and the CTO chose it over the smaller CTO and developer model. The exact capabilities of each project role are still open.
+Agreed by: Dhyuthi S (CTO)
+Affects: module P2 Access, account approval, every role check
+Linked Issue/PR: Requirement answers CON-20261209-23 (replaces the organization roles in CON-20261209-9), ADR-001
+
+[DECISION] — 2026-12-10
+
+What was decided: An agent token is its own agent identity, owned by one developer. The developer creates it, and it reaches only the projects that developer can reach. The audit trail records both the token and its owner. A token can be revoked on its own. This refines the 2026-12-09 decision on sign-in and agent tokens, which said an agent acts as the developer.
+Reason: The audit trail must tell an agent's action from a person's. ADR-001 forbids an agent impersonating a developer. A token owned by a developer keeps the personal-token answer and satisfies the ADR.
+Agreed by: Dhyuthi S (CTO)
+Affects: modules P2 Access and P9 Agent, the audit trail, every agent call
+Linked Issue/PR: Requirement answers CON-20261209-22 (refines CON-20261209-3), ADR-001
+
 [DECISION] — 2026-12-09
 
 What was decided: The current template playbook (Surviant/template-playbook) is the authority for ContextFlow's rules. Anything ContextFlow does differently is recorded in this file, with a matching Decision Log page. Block rules (the Five Module Rules and the security rules) are never overridden.
@@ -44,7 +60,7 @@ Linked Issue/PR: Requirement answers CON-20261209-10, CON-183, CON-184
 
 [DECISION] — 2026-12-09
 
-What was decided: Developers sign in with Google Workspace, company accounts only (@surviant.in). Supabase auth is not used for people. Coding agents use a personal token per developer: it expires, can be revoked, and gives the agent only what that developer can read.
+What was decided: Developers sign in with Google Workspace, company accounts only (@surviant.in). Supabase auth is not used for people. Coding agents use a personal token per developer: it expires, can be revoked, and gives the agent only what that developer can read. Refined on 2026-12-10: the token is its own agent identity (see the entry above).
 Reason: Company accounts are the only users V1 needs, and a token tied to a person keeps every action attributable. The spec left reuse of existing authentication open.
 Agreed by: Dhyuthi S (CTO)
 Affects: modules P1, P2 and P9, all API and MCP access
