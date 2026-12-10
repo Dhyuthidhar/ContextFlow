@@ -23,6 +23,7 @@ A modular monolith on Railway: one Next.js application and one Python service. D
 
 - The backend modules are the plan's P0 to P11. Each owns its tables. See the module table in `docs/architecture.md`.
 - `backend/mcp_server` is the entry layer, not a module. It may call the modules directly. The modules and `utils` must not import it or each other. [DECISIONS.md, 2026-12-07]
+- The HTTP API layer is also an entry layer. It reads from one module and passes plain data to the next, holds no business logic, and sits outside the modules. Modules never call each other. [DECISIONS.md, 2026-12-10]
 - Supabase is not used in the target design. Do not add new Supabase calls. Existing ones are removed in P3. [DECISIONS.md, 2026-12-09]
 
 ## The Five Module Rules (BLOCK)
@@ -115,6 +116,7 @@ Each entry also has a `DECISIONS.md` entry.
 - An agent token is its own identity, owned by one developer, and never exceeds that developer's access. See DECISIONS.md, 2026-12-09.
 - When two actions collide, the first is recorded and the second is rejected with a clear message. No locks. See Requirement answers CON-20261209-13.
 - Every deletion needs a written reason and the CTO's approval. See Requirement answers CON-20261209-20 and -21.
+- A deletion request for a document that an approved decision cites is refused until that decision is superseded. See Requirement answers CON-20261209-27.
 - Uploads are PDF, Markdown or text up to 25 MB. Anything else is rejected. See Requirement answers CON-20261209-7.
 - No unapproved or draft content is ever returned to an agent as current context. If nothing approved exists, the answer says so. See the requirement review, D-3.
 
