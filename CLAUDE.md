@@ -119,6 +119,7 @@ Each entry also has a `DECISIONS.md` entry.
 - A deletion request for a document that an approved decision cites is refused until that decision is superseded. See Requirement answers CON-20261209-27.
 - Uploads are PDF, Markdown or text up to 25 MB. Anything else is rejected. See Requirement answers CON-20261209-7.
 - No unapproved or draft content is ever returned to an agent as current context. If nothing approved exists, the answer says so. See the requirement review, D-3.
+- Invisible AI. Machine work (search by meaning, suggested matches, suggested Conflicts, later extraction or summaries) runs in the backend and is never presented as AI on screen: no chat box, bot icon, sparkle, typing animation or "thinking" state, and none of the words AI, assistant, smart or generated. Allowed words: Suggested, Related, Similar, Indexed, Processing, Failed, Try again. Citations, evidence labels and "Suggested" always stay visible. A person confirms any suggestion; machine work proposes and never approves. No model call on the lookup path except embedding the query (cached, with a keyword fallback); all other machine work runs as queue jobs behind one provider-neutral port in core, and screens read stored results. Synthetic data only until CL-1. See Requirement answers CON-20261209-29 and DECISIONS.md, 2026-12-10.
 
 ---
 
