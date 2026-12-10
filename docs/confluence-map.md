@@ -16,6 +16,7 @@ Space: ContextFlow (key ContextFlo, id 19465505), home page 19465677. Site: surv
 | CLAUDE.md | ContextFlo | 25985025 | Project rules and shared terms: ContextFlow (CLAUDE.md) | 2026-12-10 | 3 |
 | docs/features.md | ContextFlo | 25821187 | Features: ContextFlow V1 (PQR scoping, draft 2026-12-10) | 2026-12-10 | 3 |
 | docs/user-journey.md | ContextFlo | 25985061 | User journey: ContextFlow V1 (draft 2026-12-10). Summary page: diagrams, screen list, open points. Full screen text stays in the repo file. | 2026-12-10 | 1 |
+| docs/integration-plan.md and docs/flows/upload-to-indexed-flow.md | ContextFlo | 27394053 | Integration plan and flow 1: upload to indexed (draft 2026-12-10). One summary page for both files: research changes, feature deltas, failure scenarios, open decisions D1 to D14. Full text stays in the repo. | 2026-12-10 | 1 |
 
 `Synced Version` is the Confluence version number the local copy was last made equal to.
 
