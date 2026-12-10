@@ -8,6 +8,7 @@ What this document is: a step-by-step description of what a real person sees and
 
 How to read it:
 - **Labels in quotes** ("Continue", "Upload document") are proposed screen words. There is no screen design yet. The upload suggestion list and the inbox still need a sketch before they are built (PRD, "needs to be seen"). The PM should correct any label.
+- **Words on screen (Invisible AI, CON-20261209-29).** Nothing looks like AI. Allowed: Suggested, Related, Similar, Indexed, Processing, Failed, Try again, More may appear. Not allowed: AI, assistant, bot, smart, generated, thinking, magic, and any chat box, bot icon, sparkle or typing animation. A suggestion always says "Suggested" and needs a person to confirm. Every statement shows its Document, Version and page. Waiting shows the normal Processing state, never a "thinking" state.
 - Words like Project, Member, Document, Version, Decision, Conflict, Acknowledgment, Deletion request, Client sign-off, Evidence, Context package, Agent token and Audit event are the approved shared terms.
 - **People:** the **CTO** (the Owner), an **Admin**, a **Member** (every developer), a **Reviewer** (a Member with the Reviewer permission), a **new person** (signed in but not yet approved), and a **coding agent** (it acts through its own Agent token).
 - **Six states** are written for every screen: loading, happy path, empty, error, partial, disabled.
