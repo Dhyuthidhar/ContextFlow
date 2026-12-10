@@ -9,12 +9,12 @@ Space: ContextFlow (key ContextFlo, id 19465505), home page 19465677. Site: surv
 | docs/architecture/c4-container.md | ContextFlo | 19497786 | C4 container: ContextFlow | 2026-12-07 | 1 |
 | docs/architecture/use-cases.md | ContextFlo | 20415173 | Use cases per module: ContextFlow | 2026-12-07 | 1 |
 | docs/known-debt.md | ContextFlo | 20644403 | Known debt: ContextFlow (baseline 2026-12-07) | 2026-12-07 | 1 |
-| DECISIONS.md | ContextFlo | 20611274 | Decision Log | 2026-12-10 | 5 |
+| DECISIONS.md | ContextFlo | 20611274 | Decision Log | 2026-12-10 | 6 |
 | docs/product/prd.md | ContextFlo | 24772711 | PRD: ContextFlow V1 (draft 2026-12-09) | 2026-12-09 | 1 |
 | docs/product/requirement-review.md | ContextFlo | 24805480 | Requirement review: ContextFlow V1 (2026-12-09) | 2026-12-09 | 1 |
-| docs/architecture.md | ContextFlo | 25952257 | Architecture: ContextFlow V1 | 2026-12-10 | 3 |
+| docs/architecture.md | ContextFlo | 25952257 | Architecture: ContextFlow V1 | 2026-12-10 | 4 |
 | CLAUDE.md | ContextFlo | 25985025 | Project rules and shared terms: ContextFlow (CLAUDE.md) | 2026-12-10 | 3 |
-| docs/features.md | ContextFlo | 25821187 | Features: ContextFlow V1 (PQR scoping, draft 2026-12-10) | 2026-12-10 | 2 |
+| docs/features.md | ContextFlo | 25821187 | Features: ContextFlow V1 (PQR scoping, draft 2026-12-10) | 2026-12-10 | 3 |
 | docs/user-journey.md | ContextFlo | 25985061 | User journey: ContextFlow V1 (draft 2026-12-10). Summary page: diagrams, screen list, open points. Full screen text stays in the repo file. | 2026-12-10 | 1 |
 
 `Synced Version` is the Confluence version number the local copy was last made equal to.

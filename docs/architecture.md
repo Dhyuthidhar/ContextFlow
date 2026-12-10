@@ -31,6 +31,7 @@ An internal tool for Surviant developers. It stores source documents with immuta
 | Deletion | A written reason is required. The CTO approves every deletion. | [CON-20261209-20], [CON-20261209-21] |
 | Cost guard | Per-person daily limits on uploads and lookups. | [CON-20261209-19] |
 | Scale | About 15 developers, 10 projects, 500 documents per project. A lookup returns in under 3 seconds. | [CON-20261209-14] |
+| Consistency | When in doubt, consistency over availability. Reads that decide access or approval go to the primary database, never a replica or a cache. If an answer cannot be confirmed, the app refuses and says so. | [CON-20261209-28] |
 | Client data | Synthetic data only until the client confirms in writing (CL-1). | [CON-20261209-4] |
 
 ## 3. Target topology
@@ -127,7 +128,7 @@ When PR #3 merges, ADR-001 should get a short note pointing to this section.
 
 - Exact capabilities of each project role (Project Admin, Developer, Reviewer) and who may delegate. [ADR section 6], [plan section I]
 - Which maintained OIDC and session library to use, the session lifetime, and the remote MCP transport.
-- Which pgvector image on Railway, who patches it, backups, restore, and the recovery targets (the ADR proposes at most 15 minutes of data loss and 4 hours to recover; not approved).
+- Which pgvector image on Railway (a high-availability cluster needs Railway's official Postgres image, which ships pgvector), who patches it, who owns backups, and whether replication can be synchronous. The recovery targets were set on 2026-12-10 and replace the ADR's unapproved proposal. [CON-20261209-28]
 - Whether the existing Supabase project holds data that must be kept.
 - Retention and deletion periods, and the compliance owner.
 - The Railway plan and credits, the region, and the monthly budget with alert thresholds.

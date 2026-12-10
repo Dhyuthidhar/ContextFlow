@@ -28,6 +28,14 @@ Linked Issue/PR: [Jira key or PR]
 
 [DECISION] — 2026-12-10
 
+What was decided: When the network or the database is in doubt, ContextFlow chooses consistency over availability (the CAP choice of consistency and partition tolerance). Reads that decide access, approval or what is current go to the primary database, never to a replica or a cache. When the answer cannot be confirmed, the app refuses with "temporarily unavailable", and an agent's check answers "Cannot confirm your context is current. Pause." Recovery targets, replacing the unapproved ADR-001 proposal: (1) if a database machine fails, under one minute of downtime, with data loss still to be confirmed (zero loss needs synchronous replication, which is not yet confirmed with Railway); (2) if data is damaged, restore to any moment in the last 4 weeks; (3) a deploy or the crash of one app copy causes no downtime; (4) the cost of a high-availability cluster is checked and approved by the CTO before P10.
+Reason: The product exists to give correct, approved context, and a stale answer is worse than a short outage. At about 15 developers read copies are not needed for speed. Railway's documentation describes a Postgres high-availability cluster (automatic failover, point-in-time recovery over about 4 weeks) but does not say whether replication is synchronous, so zero data loss is not claimed. The cluster supports only Railway's official Postgres image, so local test targets use the same image.
+Agreed by: Dhyuthi S (CTO)
+Affects: modules P1 to P10, features CF-OPS-04, CF-DATA-02 and CF-INF-03, agent check A3 in docs/user-journey.md
+Linked Issue/PR: Requirement answers CON-20261209-28, docs/features.md O-5
+
+[DECISION] — 2026-12-10
+
 What was decided: The entry layer composes modules. It reads from one module and passes plain data to the next. Modules never call or import each other. The entry layer sits outside the modules and holds no business logic. It is `backend/mcp_server` today. The HTTP API layer is added to it by this decision, and its folder is fixed in feature CF-INF-03. This extends the 2026-12-07 decision that `backend/mcp_server` is the entry layer and not a module.
 Reason: Context needs approved Decisions, passages and access checks that other modules own. Rule 2 (modules never import each other) is a BLOCK rule and is not overridden. As on 2026-12-07, the decision is that the entry layer is not a module, so the rule does not apply to it. If the entry layer grows business logic, or the playbook owners read this as an override of Rule 2, the decision is reopened.
 Agreed by: Dhyuthi S (CTO)
