@@ -64,22 +64,22 @@ The MCP transport is [open]. Today's server is a local process started for each 
 
 ## 4. Modules
 
-One sentence per module, and none uses "and". The order and the numbers are the plan's. [plan]
+One sentence per module, and none uses "and". The order and the numbers are the plan's [plan]; the sentences are reworded on 2026-12-10 so that the rule holds.
 
 | Module | Responsibility | Owns (proposed tables) |
 |---|---|---|
-| P0 Architecture | Records the approved design and the adapter map from today's code to the target. | none |
-| P1 Identity | Proves who a person is and keeps their session. | accounts, sessions |
+| P0 Architecture | Holds the approved target design. | none |
+| P1 Identity | Gives every request a verified person. | accounts, sessions |
 | P2 Access | Decides what an actor may reach. | org_roles, projects, project_memberships, agent_tokens |
 | P3 Persistence | Gives every module a portable PostgreSQL interface. | migrations only |
 | P4 Search | Finds project-scoped passages by meaning. | embeddings |
 | P5 Storage | Keeps source files in a private, immutable object store. | object_refs |
-| P6 Documents | Tracks a document's identity and its versions. | documents, document_versions, deletion_requests |
-| P7 Decisions | Records decisions, conflicts and approvals. | decisions, conflicts |
+| P6 Documents | Tracks each document through its versions. | documents, document_versions, deletion_requests |
+| P7 Decisions | Governs the life of a decision. | decisions, conflicts |
 | P8 Context | Builds the current, cited context for a task. | context_packages |
-| P9 Agent | Gives coding agents authenticated access to context and freshness checks. | acknowledgments |
-| P10 Operations | Keeps the Railway deployment running and recoverable. | none |
-| P11 Validation | Proves the whole journey on synthetic and, later, authorized data. | test fixtures only |
+| P9 Agent | Gives coding agents an authenticated way to ask for context. | acknowledgments |
+| P10 Operations | Makes the Railway deployment recoverable. | none |
+| P11 Validation | Proves the full journey end to end. | test fixtures only |
 
 Audit events belong to a shared audit service called by every module, not to one module. [proposed] Each module owns its tables. No other module reads them directly. Modules never import each other. [Five Module Rules in `CLAUDE.md`]
 
@@ -130,8 +130,9 @@ When PR #3 merges, ADR-001 should get a short note pointing to this section.
 - Retention and deletion periods, and the compliance owner.
 - The Railway plan and credits, the region, and the monthly budget with alert thresholds.
 - Hosted domain and the first Owner's sign-in (emergency account recovery too).
+- How one module gets data another module owns (for example Context needs approved decisions and passages). Default proposed in `docs/features.md`: the entry layer reads from one module and passes plain data to the next, and modules never call each other. This needs a `DECISIONS.md` entry because it extends the 2026-12-07 entry on `mcp_server` to the HTTP API layer.
 - CL-1: client permission to process OMNIX data and to send it to the model providers.
 
 ## 9. Schedule evidence
 
-ADR-001 estimates 15 to 22 engineer-days one time for Railway plus direct Google sign-in, excluding approvals and live-data migration. About 15 working days remain to 1 Jan 2027. The full V1 of the plan is 13 modules, and everything after P3 comes on top of that estimate. The 15 Jan buffer is unlikely to hold for full V1. The scoping step will give per-module numbers so the date or the scope can be decided on evidence.
+ADR-001 estimates 15 to 22 engineer-days one time for Railway plus direct Google sign-in, excluding approvals and live-data migration. The scoping in `docs/features.md` (2026-12-10) sizes the full V1 at 126.5 engineer-days, 61 features, plus or minus 30%. There are 17 weekdays to 1 Jan 2027 and 27 to 15 Jan. The 15 Jan buffer will not hold for full V1. The date or the scope needs a CTO decision; see section 6 of `docs/features.md`.

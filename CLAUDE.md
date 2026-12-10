@@ -85,7 +85,7 @@ Every new module has `README.md` (plain English) and `TECHNICAL.md` (tables, eve
 
 These are the product's own words, taken from the V1 spec and the CTO's answers. Use them exactly in table names, folders, endpoints, events and components. Do not mix in generic terms (for example do not say "file" for a document, "rule" for a decision, or "notification" for an acknowledgment request).
 
-Status: proposed on 2026-12-10, waiting for the CTO's approval. Until approved, do not create new tables or endpoints from this list.
+Status: approved by the CTO on 2026-12-10 (Requirement answers CON-20261209-24). A change to this list needs a new answer from the CTO and an update here.
 
 | Term | Meaning | Table | Folder | Endpoint | Event | Component |
 |---|---|---|---|---|---|---|
