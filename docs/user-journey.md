@@ -424,7 +424,7 @@ Each screen has: what you see on arrival, the steps, and the six states.
 6. The Member taps "This is a new Document" and types the name in "Document name", then taps "Upload". The Document appears with the status "Processing".
 7. The Member taps a matching Document instead. If the Member owns it, a new draft Version is created. If not, the draft waits for the CTO (S10).
 8. The status moves to "Ready" when the document can be found in searches. If it cannot be read (for example a scanned PDF with no text), the status becomes "Failed" with the reason "No readable text found."
-9. If two people upload different revisions of the same Document at the same moment, the second sees "[name] uploaded a Version a moment ago. Yours was not saved. Open the Document to see what changed." and the attempt is kept as "Rejected".
+9. If two people upload different revisions of the same Document at the same moment, the second sees "[name] uploaded a Version a moment ago. Yours was not saved. Open the Document to see what changed." The attempt is recorded in the Audit trail only. It is not kept as a Version.
 
 | State | What the person sees |
 |---|---|
