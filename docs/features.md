@@ -1,6 +1,6 @@
 # Features: ContextFlow V1 (PQR scoping)
 
-Status: draft for CTO review, 2026-12-10. **Do not create tasks from this document until the CTO has read the Out of Scope lists and the open items in section 7.** Nothing here authorizes provisioning, migration, deployment or live data (ADR-001 section 8).
+Status: draft for CTO review, 2026-12-10. On 2026-12-10 the CTO chose option A (section 6) and answered O-1 and O-9 (section 7). **Do not create tasks from this document until the CTO has read the Out of Scope lists and the remaining open items in section 7.** Nothing here authorizes provisioning, migration, deployment or live data (ADR-001 section 8).
 
 Built from: `docs/architecture.md`, `CLAUDE.md` (Shared Metaphor, approved 2026-12-10, CON-20261209-24), `docs/product/prd.md`, `docs/product/requirement-review.md`, the V1 spec (CF-01 to CF-15), the implementation plan (branch `codex/contextflow-v1-architecture-docs`, PR #3), the CTO's answers CON-20261209-1 to -24, and the Jira import (epics CON-4 to CON-16, 55 stories).
 
@@ -74,7 +74,7 @@ Responsibility: holds the approved target design. P0 is documents plus the share
 
 ### CF-INF-03 Core skeleton: registry, event bus, events module, shared helpers (3 d) **(new)**
 - **P:** The shell every module plugs into, so modules never import each other.
-- **Q:** `backend/core/`: the module registry (modules register themselves, core never imports one by name), an in-process event bus with publish and a typed request and reply for reads (see O-1), one events module holding every event name, shared config injection, the shared logger with masking, `deps.py` with the single role-check helper and the project-membership check, and the request-id middleware. Includes a test that fails if a module imports another module.
+- **Q:** `backend/core/`: the module registry (modules register themselves, core never imports one by name), an in-process event bus for publish and subscribe, the entry layer that composes reads across modules (decision O-1; this feature fixes the folder of its HTTP part and keeps it free of business logic), one events module holding every event name, shared config injection, the shared logger with masking, `deps.py` with the single role-check helper and the project-membership check, and the request-id middleware. Includes a test that fails if a module imports another module.
 - **R:** The Five Module Rules cannot be kept without it, and no rule check exists today.
 - **Done:** (1) a sample module registers with no change to core; (2) an import of one module by another fails the test; (3) a raw event string fails lint; (4) logs mask tokens.
 
@@ -263,9 +263,9 @@ Responsibility: tracks each document through its versions. Owns `documents`, `do
 
 #### CF-DOC-07 Deletion request with a written reason and CTO approval (3 d) **(new)**
 - **P:** A developer asks to delete a Document they uploaded, giving a reason. The CTO approves or rejects. The CTO's own deletion also needs a reason.
-- **Q:** `deletion_requests` (document, requester, reason, state, decided by, decided at). Only the CTO deletes core Documents uploaded by the CTO. While pending, the Document stays visible and agents keep using it. Approval removes the Document, its Versions, objects and passages permanently, and writes an Audit event that has the reason, who, when and what, with no content. Events `deletion.requested`†, `deletion.approved`. `/api/v1/deletion-requests`. A decision that cites the Document is handled per O-9.
+- **Q:** `deletion_requests` (document, requester, reason, state, decided by, decided at). Only the CTO deletes core Documents uploaded by the CTO. While pending, the Document stays visible and agents keep using it. Approval removes the Document, its Versions, objects and passages permanently, and writes an Audit event that has the reason, who, when and what, with no content. Events `deletion.requested`†, `deletion.approved`. `/api/v1/deletion-requests`. If an approved Decision cites the Document, the request is refused with a message naming those Decisions until they are superseded (answer O-9, CON-20261209-27). Proposed and rejected Decisions do not block. After deletion, a superseded Decision that cited it keeps its statement, reason and dates and shows that its source was removed, with the date and the deletion request id.
 - **R:** CON-20261209-20 and -21.
-- **Done:** (1) a request without a reason is refused; (2) a developer cannot request deletion of a CTO-uploaded Document; (3) a pending request changes nothing; (4) approval removes the object, passages and rows and the audit record has no content; (5) the second of two simultaneous decisions is rejected with a message.
+- **Done:** (1) a request without a reason is refused; (2) a developer cannot request deletion of a CTO-uploaded Document; (3) a pending request changes nothing; (4) approval removes the object, passages and rows and the audit record has no content; (5) the second of two simultaneous decisions is rejected with a message; (6) a request for a Document cited by an approved Decision is refused and names the Decision; (7) after deletion the superseded Decision still reads and shows its source as removed.
 
 #### CF-DOC-08 Upload validation: type, size, clear rejection (1.5 d) **(new)**
 - **P:** Only PDF, Markdown and text up to 25 MB are accepted. Anything else is refused at once with a plain message.
@@ -292,7 +292,7 @@ Responsibility: governs the life of a decision. Owns `decisions`, `conflicts`. F
 
 #### CF-DEC-03 Conflict suggested by the system, confirmed by a person (3.5 d)
 - **P:** The system shows passages that look like they disagree with an approved Decision. A Reviewer or the CTO confirms or dismisses each.
-- **Q:** `conflicts`; suggestions from similarity search (P4 results passed in by the entry layer, O-1); nothing blocks an agent until a person confirms; the proposer cannot resolve their own Conflict except the CTO (D-11). `ConflictPanel`. Events `conflict.suggested`†, `conflict.confirmed`.
+- **Q:** `conflicts`; suggestions from similarity search (P4 results passed in by the entry layer, decision O-1); nothing blocks an agent until a person confirms; the proposer cannot resolve their own Conflict except the CTO (D-11). `ConflictPanel`. Events `conflict.suggested`†, `conflict.confirmed`.
 - **R:** CF-09, CON-20261209-17.
 - **Done:** (1) a suggestion alone blocks nothing; (2) a confirmed Conflict is shown to agents; (3) a proposer cannot resolve their own; (4) a dismissal is recorded with a reason.
 
@@ -491,13 +491,14 @@ The plan's own estimate for Railway plus Google sign-in alone is 15 to 22 days (
 What this means for the decision (this is for the CTO, nothing was changed):
 - No cut keeps both the Railway and Google decisions (CON-20261209-2, -10) and fits 15 Jan. Gate 0 to P3 alone is 41.5 days.
 - Candidates to defer inside full V1: CF-IAM-03 (1.5 days), CF-IAM-07 (1.5) and CF-DOC-03 (2.5), 5.5 days in all. They do not change the answer.
-- Options: (A) keep the full scope and move the date to about June 2027; (B) keep the date and reopen the scope or platform decisions, which means changing answers 1, 2 or 10; (C) add people, which changes the SOLO decision. The recommendation is A with the milestones above, because each milestone is a stopping point with something usable (after P3 the data is on Railway and people sign in; after P6 documents are versioned; after P9 agents get context).
+- Options were: (A) keep the full scope and move the date to about June 2027; (B) keep the date and reopen the scope or platform decisions, which means changing answers 1, 2 or 10; (C) add people, which changes the SOLO decision.
+- **Decided on 2026-12-10: option A** (CON-20261209-25, Decision Log 2026-12-10). The target is about June 2027 and the planning figure is 7 June 2027. It is a planning figure, not a commitment date. The milestones above stand: after P3 the data is on Railway and people sign in (about 8 Feb); after P6 documents are versioned (about 23 Mar); after P9 agents get context (about 14 May); P10 and P11 close it (about 7 Jun). The dates of 1 Jan and 15 Jan 2027 no longer apply.
 
 ## 7. Open items
 
 | ID | Item | Affects | Default used here |
 |---|---|---|---|
-| O-1 | How does a module use data another module owns, for example Context needs approved Decisions and passages? | P2 to P9 | The entry layer reads from one module and passes plain data to the next. Modules never call each other. This extends the 2026-12-07 `mcp_server` entry-layer decision to the HTTP API layer and needs a `DECISIONS.md` entry. The alternative is a typed request and reply on the event bus. |
+| O-1 | How does a module use data another module owns, for example Context needs approved Decisions and passages? | P2 to P9 | **Answered 2026-12-10 (CON-20261209-26):** the entry layer reads from one module and passes plain data to the next. Modules never call each other. The entry layer sits outside the modules and holds no business logic. Decision Log 2026-12-10. |
 | O-2 | Is CF-14 (engineering lessons indexed by failure pattern) inside full V1? (review A9) | none yet | Not scoped. No feature, no days. Add only if the CTO says yes. |
 | O-3 | Exact capabilities of each project role; which OIDC and session library | P1, P2 | Only the Reviewer permission is built. |
 | O-4 | How an agent names its work (D-6): project plus Decision ids or a task label, no Feature entity | P9 | The default is used and not confirmed. |
@@ -505,7 +506,7 @@ What this means for the decision (this is for the CTO, nothing was changed):
 | O-6 | Retention periods and the compliance owner (review H5) | P6, P7 | None. Deletion is permanent after approval. Audit records are kept without limit. |
 | O-7 | Where the module folders sit: `backend/modules/<name>` | all | Proposed. The approved terms table gives only `modules/<name>`. |
 | O-8 | Virus scanning of uploads | P6 | Not built. |
-| O-9 | A deletion request for a Document that an approved Decision cites | P6, P7 | Not answered (review E8 remainder). Default: the request is refused until the Decision is superseded. Needs the CTO's answer before CF-DOC-07 is built. |
+| O-9 | A deletion request for a Document that an approved Decision cites | P6, P7 | **Answered 2026-12-10 (CON-20261209-27):** refused, naming the Decisions, until they are superseded. Proposed or rejected Decisions do not block. After deletion a superseded Decision shows its source as removed. |
 | O-10 | CL-1 and the OMNIX schema | P11 | Synthetic data only. |
 
 ## 8. New names to register
@@ -514,6 +515,6 @@ Event names not in the approved table (all to be added to the events module): `a
 
 ## 9. Next
 
-1. CTO reads the Out of Scope lists, section 6 and the open items.
-2. O-1 and O-9 are answered, and the date or scope decision is made.
+1. CTO reads the Out of Scope lists and the remaining open items (O-2 to O-8, O-10).
+2. Done on 2026-12-10: O-1 and O-9 answered, option A chosen for the date.
 3. Then, and not before: user journey, API contract, test strategy and test plan, task breakdown, Jira updates. Existing Jira stories are not changed by this document.

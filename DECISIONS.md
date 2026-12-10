@@ -28,6 +28,22 @@ Linked Issue/PR: [Jira key or PR]
 
 [DECISION] — 2026-12-10
 
+What was decided: The entry layer composes modules. It reads from one module and passes plain data to the next. Modules never call or import each other. The entry layer sits outside the modules and holds no business logic. It is `backend/mcp_server` today. The HTTP API layer is added to it by this decision, and its folder is fixed in feature CF-INF-03. This extends the 2026-12-07 decision that `backend/mcp_server` is the entry layer and not a module.
+Reason: Context needs approved Decisions, passages and access checks that other modules own. Rule 2 (modules never import each other) is a BLOCK rule and is not overridden. As on 2026-12-07, the decision is that the entry layer is not a module, so the rule does not apply to it. If the entry layer grows business logic, or the playbook owners read this as an override of Rule 2, the decision is reopened.
+Agreed by: Dhyuthi S (CTO)
+Affects: modules P2 to P9, backend/mcp_server, the HTTP API layer, feature CF-INF-03
+Linked Issue/PR: Requirement answers CON-20261209-26, docs/features.md O-1
+
+[DECISION] — 2026-12-10
+
+What was decided: ContextFlow keeps the full V1 scope (Gate 0 and P0 to P11) and the target date moves from 1 Jan 2027 (buffer 15 Jan 2027) to about June 2027. The planning figure is 7 June 2027. This replaces the dates in CON-20261206-1.
+Reason: The scoping sizes the full V1 at 126.5 engineer-days, plus or minus 30%, for one person. There are 17 weekdays to 1 Jan 2027 and 27 to 15 Jan. No cut fits those dates without reopening the Railway and Google sign-in decisions of 2026-12-09. The 7 June figure assumes 5 days a week from 11 Dec 2026 and no holidays removed. It is a planning figure, not a commitment date.
+Agreed by: Dhyuthi S (CTO)
+Affects: the whole plan, the milestones P3, P6, P9 and P11, Jira epics CON-4 to CON-16
+Linked Issue/PR: Requirement answers CON-20261209-25, docs/features.md section 6
+
+[DECISION] — 2026-12-10
+
 What was decided: ContextFlow uses the role model of ADR-001. Organization roles are Owner, Admin and Member, with project-specific permissions, and the CTO is the Owner. Owner and Admin can approve ordinary employee accounts. An Admin may propose an Admin promotion or demotion and the Owner approves it. Accounts move through the states pending, active and disabled. Approving a decision or a change to an approved requirement stays with the CTO only. A Reviewer is a project permission that can resolve conflicts but never approve.
 Reason: ADR-001 already defines governance for employee accounts, and the CTO chose it over the smaller CTO and developer model. The exact capabilities of each project role are still open.
 Agreed by: Dhyuthi S (CTO)

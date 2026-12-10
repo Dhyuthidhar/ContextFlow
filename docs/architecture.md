@@ -85,6 +85,8 @@ Audit events belong to a shared audit service called by every module, not to one
 
 `backend/mcp_server` stays the entry layer of the backend and is not a module. It may call the modules directly. [DECISIONS.md, 2026-12-07]
 
+The HTTP API layer is also an entry layer. It reads from one module and passes plain data to the next, holds no business logic and sits outside the modules, so Context can use approved decisions and passages without any module calling another. [DECISIONS.md, 2026-12-10; CON-20261209-26] Its folder is fixed in CF-INF-03.
+
 ## 5. Boundaries that are never relaxed
 
 From ADR-001 section 5 and the answers.
@@ -115,7 +117,7 @@ Migration work is design only until approved: inventory every Supabase call, fre
 | Agent credential | Open | A personal token, 30 days, revocable, ended when the CTO disables the person. [CON-20261209-3], [CON-20261209-18] |
 | Roles | Owner, Admin, Member; project roles Project Admin, Developer, Reviewer | Owner, Admin, Member. The project-role list is [open]. [CON-20261209-23] |
 | Notification | Not specified | In-app inbox and agent checkpoints only. [CON-20261209-6] |
-| Date | Estimates 15 to 22 engineer-days for the Railway move and sign-in alone | Target 1 Jan 2027, buffer to 15 Jan 2027, full V1. [CON-20261209-1] See section 9. |
+| Date | Estimates 15 to 22 engineer-days for the Railway move and sign-in alone | Full V1, target about June 2027. [CON-20261209-25] Replaces 1 Jan and 15 Jan 2027. See section 9. |
 | Git base | "Main versus any staging convention" deferred | `dev`, then `staging`, then `main`. [DECISIONS.md, 2026-12-07] |
 | Playbook | Version deferred | The current template playbook is the authority. [CON-20261209-12] |
 
@@ -130,9 +132,8 @@ When PR #3 merges, ADR-001 should get a short note pointing to this section.
 - Retention and deletion periods, and the compliance owner.
 - The Railway plan and credits, the region, and the monthly budget with alert thresholds.
 - Hosted domain and the first Owner's sign-in (emergency account recovery too).
-- How one module gets data another module owns (for example Context needs approved decisions and passages). Default proposed in `docs/features.md`: the entry layer reads from one module and passes plain data to the next, and modules never call each other. This needs a `DECISIONS.md` entry because it extends the 2026-12-07 entry on `mcp_server` to the HTTP API layer.
 - CL-1: client permission to process OMNIX data and to send it to the model providers.
 
 ## 9. Schedule evidence
 
-ADR-001 estimates 15 to 22 engineer-days one time for Railway plus direct Google sign-in, excluding approvals and live-data migration. The scoping in `docs/features.md` (2026-12-10) sizes the full V1 at 126.5 engineer-days, 61 features, plus or minus 30%. There are 17 weekdays to 1 Jan 2027 and 27 to 15 Jan. The 15 Jan buffer will not hold for full V1. The date or the scope needs a CTO decision; see section 6 of `docs/features.md`.
+ADR-001 estimates 15 to 22 engineer-days one time for Railway plus direct Google sign-in, excluding approvals and live-data migration. The scoping in `docs/features.md` (2026-12-10) sizes the full V1 at 126.5 engineer-days, 61 features, plus or minus 30%. There are 17 weekdays to 1 Jan 2027 and 27 to 15 Jan. The 15 Jan buffer will not hold for full V1. On 2026-12-10 the CTO kept the full scope and moved the target to about June 2027 (planning figure 7 June 2027, not a commitment date; CON-20261209-25, DECISIONS.md 2026-12-10). The milestones are in section 6 of `docs/features.md`.
