@@ -143,6 +143,9 @@ flowchart LR
         u25("Reassign a Document owner")
         u26("Request deletion with a reason")
         u27("Decide a Deletion request")
+        u51("Travel through Versions and compare any two")
+        u52("Name a Version")
+        u53("Restore a Version as a new Version")
     end
     member --> u15
     member --> u17
@@ -157,6 +160,11 @@ flowchart LR
     member --> u26
     cto --> u26
     cto --> u27
+    member --> u51
+    member --> u52
+    cto --> u52
+    member --> u53
+    cto --> u53
 ```
 
 ### P7 Decisions
@@ -436,7 +444,7 @@ Each screen has: what you see on arrival, the steps, and the six states.
 | Partial | The document is stored but could not be indexed yet: status "Processing — will retry". The Member can still open and download it. |
 | Disabled | "Upload" is disabled until a document is chosen and a choice is made on the suggestion list. All of S9 is disabled when the daily upload limit is used up (message from S7) or the Project is client-owned without a note. |
 
-### S10. Document page: Versions, changes and ownership (UC-21, UC-22, UC-23, UC-24, UC-25, UC-49)
+### S10. Document page: Versions, changes and ownership (UC-21, UC-22, UC-23, UC-24, UC-25, UC-49, UC-51, UC-52, UC-53)
 
 **On arrival:** the Document name, owner, a Versions table (number, uploader, date, status, "Download"), and buttons "Upload new Version", "Compare" and "Request deletion".
 
@@ -449,6 +457,11 @@ Each screen has: what you see on arrival, the steps, and the six states.
 6. The CTO opens "Waiting for you" from the main menu, opens the draft, taps "Accept" or "Reject" and types a reason. A rejected draft is kept in the list as "Rejected" with the reason. (UC-24)
 7. The CTO taps "Change owner", picks a name, and taps "Save". The change is written to the Audit trail. Until then, a Document whose owner has left is treated as having no owner for revisions. (UC-25)
 8. If two people accept or reject the same draft at the same moment, the second sees "Already decided by [name]. Current state: [state]." and nothing changes.
+9. **Proposed, travel through Versions:** the Member taps a Version in the table, then "Open". The page shows that Version's text read-only with page numbers, and a header such as "Version 3 of 7, uploaded by [name] on [date]" with its state (Current, Draft, Rejected, Replaced). "Previous Version" and "Next Version" step through the list. A Version still processing shows "Text not ready yet". (UC-51)
+10. **Proposed:** "Compare" has two choices, "From" and "To", so any two Versions can be compared, not only a draft with the Current one. Changed paragraphs show side by side. If the difference is too large: "The differences are too large to show here. Download both Versions." (UC-51)
+11. **Proposed:** a date box "Show as of" gives, for a chosen date, "Current on [date]: Version [n]". If no Version was current then: "No Version was current on that date." (UC-51)
+12. **Proposed:** the owner or the CTO taps "Name this Version", types a short "Label" (up to 60 characters, for example "Sent to the client") and taps "Save". The label shows beside the Version. Changing a label is written to the Audit trail. The Version itself never changes. (UC-52)
+13. **Proposed:** on an older Version the owner or the CTO taps "Restore this Version". A message says "This makes a new Version [n+1] with the same content as Version [k]. Nothing is overwritten." A new draft appears, "Restored from Version [k]", and it follows the same approval rule as any other new Version. If it is the same as the Current Version: "This is already the Current Version." History is never rewound. (UC-53)
 
 | State | What the person sees |
 |---|---|
@@ -457,7 +470,7 @@ Each screen has: what you see on arrival, the steps, and the six states.
 | Empty | A Document always has one Version. A Document being created shows "Processing the first Version…". |
 | Error | "This Document could not be loaded." with "Reload". "Compare" shows "The differences could not be shown." if the text cannot be read. |
 | Partial | The Versions table loads but "Compare" is greyed with "Text not ready yet" for a Version still processing. |
-| Disabled | "Accept" and "Reject" are shown only to the CTO. "Change owner" is shown only to the CTO. "Upload new Version" is disabled when the daily upload limit is used up. |
+| Disabled | "Accept" and "Reject" are shown only to the CTO. "Change owner" is shown only to the CTO. "Upload new Version" and "Restore this Version" are disabled when the daily upload limit is used up. "Name this Version" and "Restore this Version" are shown only to the owner and the CTO. |
 
 ### S11. Deletion (UC-26, UC-27)
 
@@ -718,6 +731,9 @@ These are not screens. They are the checks the CTO or a developer does by hand, 
 | UC-47 Run the demonstration walkthrough | B5 |
 | UC-49 See that an older Version is never changed | S10 step 3 |
 | UC-50 Read the approved design | B1 |
+| UC-51 Travel through Versions and compare any two (proposed) | S10 steps 9 to 11 |
+| UC-52 Name a Version (proposed) | S10 step 12 |
+| UC-53 Restore a Version as a new Version (proposed) | S10 step 13 |
 
 UC-48 was dropped during drafting; the number is left unused so the diagrams and this table stay in step.
 
