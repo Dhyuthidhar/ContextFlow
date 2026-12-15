@@ -140,11 +140,25 @@ Decided: option B, wait with a reminder. Not chosen: A, wait with the age visibl
 ## 11. Needs doing before this flow is approved
 
 - Done 2026-12-15: failures 1 to 8, the change record and the 3-day reminder are recorded as CON-20261209-32 (Requirement answers) and DECISIONS.md.
-- Journey S12 step 4: add the second message of failure 1, and write the steps for the "Source changed" flag, the side-by-side view, "Waiting for the CTO since", and the repeat Acknowledgment message.
-- Register the proposed names in the approved terms: the change record table (`decision_changes`), the event `version.accepted`, and the idempotency table.
+- Done 2026-12-15 (proposed, for PM review with the journey): journey S12 steps 3, 4 and 8 to 11, S15 steps 5 and 6, A3 step 7a and A4 step 4.
+- Register the proposed names in the approved terms (section 13). Needs the CTO's approval, because CLAUDE.md says a change to the list needs a new answer.
 
 ## 12. Delegation: the Document steward [CTO]
 
 The CTO asked (2026-12-15) whether approval and care of Documents can be delegated, because developers take on more responsibility as the team grows. Decided: option A, a Document steward (CON-20261209-31, CF-DOC-10). The steward accepts or rejects new Versions of one Document. Approving a Decision, approving a deletion, roles and tokens stay with the CTO (CON-20261209-15, -20, -21, -23), so this flow is unchanged: only the CTO approves a proposal, and failures 1 to 3 apply to the CTO alone.
 
 Not chosen for now: a per-Project approver who can also approve Decisions (would change answers 15 and 23); a temporary deputy for a date range (would also answer failure 8 above, and would change the same answers). The permission is general, so either can be added later by a new CTO answer. Failure 8 therefore stays open.
+
+## 13. Proposed additions to the shared terms [proposed]
+
+Not approved. CLAUDE.md says a change to the terms list needs a new answer from the CTO and an update there. Nothing in CLAUDE.md is changed by this proposal. All names follow the pattern of the approved table.
+
+| Term | Meaning | Table | Folder | Endpoint | Event | Component |
+|---|---|---|---|---|---|---|
+| Decision change | One record of a change to a Decision, with who did it (actor type) | `decision_changes` | `modules/decisions` | `/api/v1/decisions/{id}/changes` | `decision.changed` | `DecisionChangeList` |
+| Steward | The Member who accepts new Versions of one Document for the CTO | `document_stewards` | `modules/documents` | `/api/v1/documents/{id}/steward` | `steward.named` | `StewardField` |
+| Importance | Whether a Document is important for its Project: important or normal | column of `documents` | `modules/documents` | part of `/api/v1/documents` | n/a | `ImportanceField` |
+| Request key | A stored key and content hash that makes an agent's retry safe | `request_keys` | `core` (generic, knows no module) | n/a | n/a | n/a |
+| Version accepted | A Version became the current Version | n/a | `modules/documents` | n/a | `version.accepted` | n/a |
+
+Open [open]: which module owns `request_keys` (core is proposed because the store is generic); whether `decision.changed` is a new event or the existing `decision.approved` plus a supersession field. A Decision change is read by Acknowledgments in `modules/agent` through the entry layer, never by a direct import (Rules 1 and 2).
