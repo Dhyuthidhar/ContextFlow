@@ -9,7 +9,7 @@ Space: ContextFlow (key ContextFlo, id 19465505), home page 19465677. Site: surv
 | docs/architecture/c4-container.md | ContextFlo | 19497786 | C4 container: ContextFlow | 2026-12-07 | 1 |
 | docs/architecture/use-cases.md | ContextFlo | 20415173 | Use cases per module: ContextFlow | 2026-12-07 | 1 |
 | docs/known-debt.md | ContextFlo | 20644403 | Known debt: ContextFlow (baseline 2026-12-07) | 2026-12-07 | 1 |
-| DECISIONS.md | ContextFlo | 20611274 | Decision Log | 2026-12-15 | 8 |
+| DECISIONS.md | ContextFlo | 20611274 | Decision Log | 2026-12-15 | 9 |
 | docs/product/prd.md | ContextFlo | 24772711 | PRD: ContextFlow V1 (draft 2026-12-09) | 2026-12-09 | 1 |
 | docs/product/requirement-review.md | ContextFlo | 24805480 | Requirement review: ContextFlow V1 (2026-12-09) | 2026-12-09 | 1 |
 | docs/architecture.md | ContextFlo | 25952257 | Architecture: ContextFlow V1 | 2026-12-10 | 5 |
@@ -28,6 +28,6 @@ Note 2026-12-10: Invisible AI (CON-20261209-29) is mirrored on all six pages: De
 
 Note 2026-12-11: CF-DOC-09 (travel through Versions, name a Version, restore as a new Version; proposed) and journey steps S10 9 to 13 (UC-51 to UC-53) are in the repository files only. The Confluence features page (v4) and user journey summary (v2) do not carry them yet.
 
-Note 2026-12-15: the importance rule (CON-20261209-30) is in the repository files (DECISIONS.md, features CF-DOC-01 and CF-DOC-05, journey S9 and S10, UC-54). It is mirrored on the Requirement answers page (v31) and the Decision Log (v8) only. The Confluence features page and user journey summary do not carry it, or CF-DOC-09, yet.
+Note 2026-12-15: the importance rule (CON-20261209-30) is in the repository files (DECISIONS.md, features CF-DOC-01 and CF-DOC-05, journey S9 and S10, UC-54). It is mirrored on the Requirement answers page (v32) and the Decision Log (v9) only. The Confluence features page and user journey summary do not carry it, or CF-DOC-09, yet.
 
-Note 2026-12-15: the Document steward rule (CON-20261209-31) is in the repository files (DECISIONS.md, features CF-DOC-10, journey S10 steps 16 and 17, UC-55). It is mirrored on the Requirement answers page and the Decision Log only.
+Note 2026-12-15: the Document steward rule (CON-20261209-31) is in the repository files (DECISIONS.md, features CF-DOC-10, journey S10 steps 16 and 17, UC-55). It is mirrored on the Requirement answers page (v32) and the Decision Log (v9) only.
