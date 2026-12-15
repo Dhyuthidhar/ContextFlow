@@ -81,8 +81,10 @@ How it is built [proposed]:
 5. Acknowledgment twice, from the agent and the person, and a removed Member.
 6. The proposer's agent retries with the same key but a different payload.
 7. Suggested Conflicts job fails or is slow.
-8. The CTO is unavailable (accepted risk E9: no deputy). The CTO has now asked whether approval and care of Documents can be delegated, which bears on this item. See the open question in section 7.
+8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 7 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
 
-## 7. Open question: delegation [CTO asked 2026-12-15]
+## 7. Delegation: the Document steward [CTO]
 
-The CTO's words: business is teamwork, and developers can take on new responsibilities over time, so can approval and care of Documents be delegated? Not decided. Today CON-20261209-15 and CON-20261209-23 say only the CTO approves a Decision or a change to an approved requirement.
+The CTO asked (2026-12-15) whether approval and care of Documents can be delegated, because developers take on more responsibility as the team grows. Decided: option A, a Document steward (CON-20261209-31, CF-DOC-10). The steward accepts or rejects new Versions of one Document. Approving a Decision, approving a deletion, roles and tokens stay with the CTO (CON-20261209-15, -20, -21, -23), so this flow is unchanged: only the CTO approves a proposal, and failures 1 to 3 apply to the CTO alone.
+
+Not chosen for now: a per-Project approver who can also approve Decisions (would change answers 15 and 23); a temporary deputy for a date range (would also answer failure 8 below, and would change the same answers). The permission is general, so either can be added later by a new CTO answer. Failure 8 therefore stays open.
