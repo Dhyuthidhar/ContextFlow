@@ -75,16 +75,30 @@ How it is built [proposed]:
 - "Replace the newer Decision instead" re-points the proposal to Ana's Decision, and the CTO reviews it again. Reject records the reason. Both go to the Audit trail.
 - The proposers get an Acknowledgment-style notice in the inbox, by the change record of section 2.
 
-## 6. Failures still to work through
+## 6. Failure 4: a Decision is approved while an agent builds a context package [CTO]
 
-4. The Decision is approved while an agent is mid-task (digest changes during a `get_context` build).
+Case: an agent asks for context for a task and the package starts to build from the approved Decisions. A second later the CTO approves a replacement. The package could mix the old and the new rule, or finish with the old rule and not know.
+
+Decided: option B, build from one frozen view. Not chosen: A, check again at the end only (a short gap before the agent is told); C, hold approvals while a package builds (needs locks, which CON-20261209-13 rules out).
+
+How it is built [proposed]:
+- The whole package is read inside one database transaction with a consistent snapshot (`REPEATABLE READ`, read only) on the primary database (CON-20261209-28). It cannot mix the old and the new rule.
+- The package carries a stamp, the digest of the approved Decisions it used, with the change counter at that moment.
+- The pre-edit and pre-PR checks compare the stamp with the current one. If they differ, the answer is "Cannot confirm your context is current. Pause." with the changed Decisions listed. If the check itself cannot reach the primary database, it gives the same answer (CON-20261209-28).
+- The approval is never held back. It commits, and the agent learns at its next check.
+- No unapproved or draft content enters a package at any point (CLAUDE.md rule).
+
+Open [proposed]: a package build that runs for a long time keeps a snapshot open. The build is bounded by the lookup limit of CON-20261209-14 (under 3 seconds), so this is not a cost at the planned size.
+
+## 7. Failures still to work through
+
 5. Acknowledgment twice, from the agent and the person, and a removed Member.
 6. The proposer's agent retries with the same key but a different payload.
 7. Suggested Conflicts job fails or is slow.
-8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 7 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
+8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 8 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
 
-## 7. Delegation: the Document steward [CTO]
+## 8. Delegation: the Document steward [CTO]
 
 The CTO asked (2026-12-15) whether approval and care of Documents can be delegated, because developers take on more responsibility as the team grows. Decided: option A, a Document steward (CON-20261209-31, CF-DOC-10). The steward accepts or rejects new Versions of one Document. Approving a Decision, approving a deletion, roles and tokens stay with the CTO (CON-20261209-15, -20, -21, -23), so this flow is unchanged: only the CTO approves a proposal, and failures 1 to 3 apply to the CTO alone.
 
-Not chosen for now: a per-Project approver who can also approve Decisions (would change answers 15 and 23); a temporary deputy for a date range (would also answer failure 8 below, and would change the same answers). The permission is general, so either can be added later by a new CTO answer. Failure 8 therefore stays open.
+Not chosen for now: a per-Project approver who can also approve Decisions (would change answers 15 and 23); a temporary deputy for a date range (would also answer failure 8 above, and would change the same answers). The permission is general, so either can be added later by a new CTO answer. Failure 8 therefore stays open.
