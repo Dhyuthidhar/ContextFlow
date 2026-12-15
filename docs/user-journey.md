@@ -147,6 +147,7 @@ flowchart LR
         u52("Name a Version")
         u53("Restore a Version as a new Version")
         u54("Say whether a Document is important for the Project")
+        u55("Name a steward for a Document")
     end
     member --> u15
     member --> u17
@@ -168,6 +169,7 @@ flowchart LR
     cto --> u53
     member --> u54
     cto --> u54
+    cto --> u55
 ```
 
 ### P7 Decisions
@@ -447,7 +449,7 @@ Each screen has: what you see on arrival, the steps, and the six states.
 | Partial | The document is stored but could not be indexed yet: status "Processing — will retry". The Member can still open and download it. |
 | Disabled | "Upload" is disabled until a document is chosen and a choice is made on the suggestion list. All of S9 is disabled when the daily upload limit is used up (message from S7) or the Project is client-owned without a note. |
 
-### S10. Document page: Versions, changes and ownership (UC-21, UC-22, UC-23, UC-24, UC-25, UC-49, UC-51, UC-52, UC-53, UC-54)
+### S10. Document page: Versions, changes and ownership (UC-21, UC-22, UC-23, UC-24, UC-25, UC-49, UC-51, UC-52, UC-53, UC-54, UC-55)
 
 **On arrival:** the Document name, owner, a Versions table (number, uploader, date, status, "Download"), and buttons "Upload new Version", "Compare" and "Request deletion".
 
@@ -457,7 +459,7 @@ Each screen has: what you see on arrival, the steps, and the six states.
 3. The Member taps "Download" on an old Version. The old document downloads exactly as it was. It has never been replaced. (UC-49)
 4. **As the owner of an Important Document:** the Member taps "Upload new Version", picks a document, and sees "Draft Version [number] created. It waits for the CTO." The Current Version does not change. **As the owner of a Normal Document:** the Member sees "Version [number] created." and it becomes Current when processing finishes. (UC-22)
 5. **As someone else (any Document):** the Member taps "Upload new Version" and sees "You are not the owner. Your Version will wait for the CTO." After uploading, the draft shows "Waiting for the CTO". (UC-23)
-6. The CTO opens "Waiting for you" from the main menu, opens the draft, taps "Accept" or "Reject" and types a reason. A rejected draft is kept in the list as "Rejected" with the reason. (UC-24)
+6. The CTO, or the Document's steward if one is named, opens "Waiting for you" from the main menu, opens the draft, taps "Accept" or "Reject" and types a reason. A rejected draft is kept in the list as "Rejected" with the reason. (UC-24)
 7. The CTO taps "Change owner", picks a name, and taps "Save". The change is written to the Audit trail. Until then, a Document whose owner has left is treated as having no owner for revisions. (UC-25)
 8. If two people accept or reject the same draft at the same moment, the second sees "Already decided by [name]. Current state: [state]." and nothing changes.
 9. **Proposed, travel through Versions:** the Member taps a Version in the table, then "Open". The page shows that Version's text read-only with page numbers, and a header such as "Version 3 of 7, uploaded by [name] on [date]" with its state (Current, Draft, Rejected, Replaced). "Previous Version" and "Next Version" step through the list. A Version still processing shows "Text not ready yet". (UC-51)
@@ -467,6 +469,8 @@ Each screen has: what you see on arrival, the steps, and the six states.
 13. **Proposed:** on an older Version the owner or the CTO taps "Restore this Version". A message says "This makes a new Version [n+1] with the same content as Version [k]. Nothing is overwritten." A new draft appears, "Restored from Version [k]", and it follows the same approval rule as any other new Version. If it is the same as the Current Version: "This is already the Current Version." History is never rewound. (UC-53)
 14. **Proposed safeguard (not yet answered):** the Document page shows "Important for this Project: Yes or No". Anyone who may upload can change it to "Yes". Only the CTO can change it to "No". If an approved Decision cites the Document, "No" is disabled with the note "An approved Decision uses this Document." Each change is written to the Audit trail. (UC-54)
 15. **Proposed safeguard (not yet answered):** when the CTO opens a draft to accept it, the screen lists the approved Decisions and proposals that cite the Version being replaced. (UC-24)
+16. **Proposed, Document steward (chosen by the CTO, 2026-12-15):** the CTO taps "Document steward" on the Document page, picks a Member of the Project, and taps "Save". The page shows "Steward: [name]". New Versions then show "Waiting for [name], steward". The CTO taps "Remove" to take the role back, and waiting Versions return to "Waiting for the CTO". (UC-55)
+17. **Proposed, Document steward:** a steward opens "Waiting for you" and sees only the Versions of the Documents they look after. After "Accept" or "Reject" the Audit trail says "[name], steward, for the CTO". A steward who opens a Decision or a deletion request sees "Only the CTO can decide this." Proposed safeguard: a steward cannot accept their own upload, and sees "Another person must accept your Version." (UC-55)
 
 | State | What the person sees |
 |---|---|
@@ -740,6 +744,7 @@ These are not screens. They are the checks the CTO or a developer does by hand, 
 | UC-52 Name a Version (proposed) | S10 step 12 |
 | UC-53 Restore a Version as a new Version (proposed) | S10 step 13 |
 | UC-54 Say whether a Document is important for the Project | S9 step 6; S10 step 14 (change, proposed) |
+| UC-55 Name a steward for a Document (proposed) | S10 steps 16 and 17 |
 
 UC-48 was dropped during drafting; the number is left unused so the diagrams and this table stay in step.
 

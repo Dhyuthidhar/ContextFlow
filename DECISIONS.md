@@ -28,6 +28,14 @@ Linked Issue/PR: [Jira key or PR]
 
 [DECISION] — 2026-12-15
 
+What was decided: The CTO can name a Document steward, one Member of the Project for one Document. The steward accepts or rejects new Versions of that Document, which otherwise wait for the CTO. The CTO can name, change or remove the steward at any time. A steward cannot approve a Decision, approve a deletion, change a role or a token, or change who is steward. Those stay with the CTO. Every steward action is written to the Audit trail as "accepted by [name], steward, for the CTO". Not chosen for now: a per-Project approver who can also approve Decisions; a temporary deputy for a date range. The permission is kept general so that either can be added later by a new CTO answer. Proposed safeguards, not yet answered: a steward cannot accept a Version they uploaded; a steward who leaves the Project or is disabled loses the role at once; the CTO can still accept any waiting Version.
+Reason: As the team grows, one CTO cannot accept every Version of every important Document, and developers take on more responsibility over time. A steward spreads the work for Versions only, and Decisions stay with the CTO, so CON-20261209-15 and -23 still hold.
+Agreed by: Dhyuthi S (CTO)
+Affects: P6 Documents (new feature CF-DOC-10, CF-DOC-05), P2 Access (membership check), journey screen S10, the Audit trail
+Linked Issue/PR: Requirement answers CON-20261209-31
+
+[DECISION] — 2026-12-15
+
 What was decided: A Document has an importance, chosen when it is created. The uploader must answer "Is this Document important for this Project?", yes or no, with no default. For an Important Document, every new Version, whoever uploads it (the owner too), waits for the CTO's acceptance before it becomes current. For a Normal Document, the owner's new Version becomes current when it is indexed, recorded as "accepted by rule: Normal Document, owner". Anyone else's new Version still waits for the CTO. Restoring an older Version follows the same rule as an upload. This refines the owner rule of CON-20261209-8 and CF-DOC-05, under which an owner's revision needed no approval. Not chosen: the CTO accepts every new Version of every Document; the CTO marks trusted people whose revisions go live. Proposed safeguards, not yet answered: anyone who may upload can raise a Document to Important and only the CTO can lower it; a Document cited by an approved Decision counts as Important; the accept screen lists the Decisions that cite the Version being replaced.
 Reason: Versions matter most for important files, and an owner who is new to the work may not judge a change well. The CTO accepts what matters while ordinary files stay quick. The risk is a wrong "No" at creation, which the proposed safeguards cover.
 Agreed by: Dhyuthi S (CTO)
