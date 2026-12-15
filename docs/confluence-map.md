@@ -29,3 +29,5 @@ Note 2026-12-10: Invisible AI (CON-20261209-29) is mirrored on all six pages: De
 Note 2026-12-11: CF-DOC-09 (travel through Versions, name a Version, restore as a new Version; proposed) and journey steps S10 9 to 13 (UC-51 to UC-53) are in the repository files only. The Confluence features page (v4) and user journey summary (v2) do not carry them yet.
 
 Note 2026-12-15: the importance rule (CON-20261209-30) is in the repository files (DECISIONS.md, features CF-DOC-01 and CF-DOC-05, journey S9 and S10, UC-54). It is mirrored on the Requirement answers page and the Decision Log only. The Confluence features page and user journey summary do not carry it, or CF-DOC-09, yet.
+
+Note 2026-12-15: the Document steward rule (CON-20261209-31) is in the repository files (DECISIONS.md, features CF-DOC-10, journey S10 steps 16 and 17, UC-55). It is mirrored on the Requirement answers page and the Decision Log only.
