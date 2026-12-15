@@ -227,7 +227,7 @@ Responsibility: tracks each document through its versions. Owns `documents`, `do
 
 #### CF-DOC-01 Stable Document id and immutable Version ids (2 d)
 - **P:** A Document keeps one identity while its Versions change.
-- **Q:** `documents` (id, project, owner, classification, current approved Version), `document_versions` (id, ordinal, checksum, object ref, uploader, status, replaces). Bytes never change. Events `document.created`, `version.uploaded`. `/api/v1/documents`, `/api/v1/documents/{id}/versions`.
+- **Q:** `documents` (id, project, owner, classification, importance, current approved Version), `document_versions` (id, ordinal, checksum, object ref, uploader, status, replaces). Bytes never change. Events `document.created`, `version.uploaded`. `/api/v1/documents`, `/api/v1/documents/{id}/versions`.
 - **R:** CF-04 and CF-15: history must be reconstructable.
 - **Done:** (1) a new Version never edits an old one; (2) the ordinal is gapless per Document; (3) history lists all Versions with uploader and time.
 
@@ -250,10 +250,10 @@ Responsibility: tracks each document through its versions. Owns `documents`, `do
 - **Done:** (1) the prior approved Version stays current; (2) the diff is shown; (3) a rejected draft stays in history with its reason.
 
 #### CF-DOC-05 Owner revision, non-owner proposed revision, owner reassignment (2.5 d)
-- **P:** The owner can submit a draft. Anyone else's revision waits for the CTO. The CTO can reassign an owner.
-- **Q:** Rules enforced in the service. A departed owner's Documents follow the non-owner rule until the CTO reassigns (CON-20261209-8). Reassignment writes an Audit event. A first-wins check for two revisions at once (CON-20261209-13).
+- **P:** Whether a new Version goes live by itself or waits for the CTO depends on whether the Document is Important for its Project (the CTO's answer of 2026-12-15, CON-20261209-30). The CTO can reassign an owner.
+- **Q:** Rules enforced in the service. **Importance, decided by the CTO:** when a Document is created the uploader must answer "Is this Document important for this Project?", yes or no, with no default. It is stored as `importance` on `documents` (important or normal; a new column name, to be registered). **Important:** every new Version, whoever uploads it (the owner too), is a draft until the CTO accepts it. **Normal:** the owner's new Version becomes current when it is indexed, and the Audit event says "accepted by rule: Normal Document, owner". Anyone else's new Version of a Normal Document still waits for the CTO. A departed owner's Documents follow the non-owner rule until the CTO reassigns (CON-20261209-8). Reassignment writes an Audit event. A first-wins check for two revisions at once (CON-20261209-13). Restore (CF-DOC-09) follows the same rule as an upload by that person. **Proposed safeguards, not yet answered by the CTO:** (a) anyone who may upload can raise a Document to Important, only the CTO can lower it, each change an Audit event; (b) a Document cited by an approved Decision counts as Important and cannot be lowered while it is cited, so a wrong "No" at creation cannot bypass review; (c) the CTO's accept screen lists the approved Decisions and proposals that cite the Version being replaced. Effort: about 0.5 d more, my estimate, not in the 126.5-day total.
 - **R:** CF-05 and the answers on ownership.
-- **Done:** (1) a non-owner revision is pending; (2) the CTO accepts or rejects it; (3) reassignment is audited; (4) the second of two simultaneous revisions is rejected with a message and recorded.
+- **Done:** (1) a Document cannot be created without an answer to the importance question; (2) any new Version of an Important Document waits for the CTO, including the owner's; (3) the owner's new Version of a Normal Document becomes current when indexed and the Audit event says so; (4) a non-owner's new Version of a Normal Document waits for the CTO; (5) the CTO accepts or rejects; (6) reassignment is audited; (7) the second of two simultaneous revisions is rejected with a message and recorded.
 
 #### CF-DOC-06 Indexing status, retry and idempotency (4 d)
 - **P:** Each Version shows whether it is uploading, processing, indexed, rejected or failed, and why.
