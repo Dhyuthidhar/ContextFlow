@@ -511,11 +511,15 @@ Each screen has: what you see on arrival, the steps, and the six states.
 **Steps**
 1. A Member taps "Propose a Decision", types a title in "Title" and the statement in "Statement", picks the source Version in "Based on", chooses the Evidence class (Assumption, Unknown, Code read, Test verified) in "Evidence", and taps "Send for approval". For "Test verified" the Member must paste a link or the test output in "Proof". The Decision shows as "Proposed". (UC-28)
 2. A Reviewer and every Member of the Project see the Decision in the list. They cannot approve it.
-3. The CTO opens the Decision, types a reason in "Reason", and taps "Approve" or "Reject". If the Version it is based on has been replaced since it was proposed, the CTO sees "The source changed. Review again." and nothing is approved. (UC-29)
-4. If two people try to approve the same Decision at once, the second sees "[CTO name] already approved this a moment ago." and nothing changes.
+3. The CTO opens the Decision, types a reason in "Reason", and taps "Approve" or "Reject". If the Version it is based on has been replaced since it was proposed, the proposal shows "Source changed", "Approve" is disabled, and nothing is approved (see step 8). (UC-29)
+4. If two people try to approve or reject the same Decision at once, the second sees "[CTO name] already approved this at [time]. Reason: [reason]." and nothing changes. If the Decision was changed after the second person opened it, that person sees "This proposal changed after you opened it. Review it again." Both attempts are written to the Audit trail.
 5. Approving a Decision that replaces an earlier one marks the earlier one "Replaced" and keeps it in the list. The Decision page shows a "History" panel with every earlier state, who changed it and when. (UC-30)
 6. On the Decision page, "Client sign-off" has three choices: "Not required", "Required", "Obtained". A Member choosing "Obtained" must attach an email in "Email from the client". The CTO choosing "Obtained" must type a short "Note", and may attach an email. The CTO's approval works whatever the sign-off says. (UC-31)
 7. ContextFlow never contacts the client.
+8. **Proposed (CTO choice 2026-12-15, flow 2):** when the source Version of a waiting proposal is replaced, the proposal shows "Source changed" and "Approve" is disabled. Two buttons appear: "Use the new Version" (the proposal now points to the new Version and the CTO reviews it again) and "Reject". (UC-29)
+9. **Proposed:** when two or more proposals replace the same Decision, the CTO sees them together under "Proposals for the same Decision", side by side with that Decision, each with who proposed it, when, and the reason. After the CTO approves one, each other proposal shows "The Decision it replaces has changed" with "Replace the newer Decision instead" and "Reject". Approve is disabled on them. (UC-29)
+10. **Proposed:** every proposal shows "Waiting for the CTO since [date], [n] days" to its proposer and to the CTO. "Waiting for you" lists the oldest first. When a proposal is more than 3 days old, the CTO sees a banner "[n] proposals have waited more than 3 days". Nothing is approved, rejected or removed because of age. (UC-29)
+11. **Proposed:** a proposal shows "Conflict check: Processing", or "Failed. Try again" with a "Try again" button after 3 automatic tries. The CTO may approve while it shows either. If a result arrives later, it appears on the Decision as "Suggested" and the Reviewers see a line in their Inbox. (UC-32)
 
 | State | What the person sees |
 |---|---|
@@ -524,7 +528,7 @@ Each screen has: what you see on arrival, the steps, and the six states.
 | Empty | "No Decisions yet. Propose the first one." |
 | Error | "The Decision was not saved. What you typed is kept." |
 | Partial | The Decision shows but its "History" panel says "History could not be loaded." with "Reload". |
-| Disabled | "Approve" and "Reject" are shown only to the CTO and are disabled until a reason is typed. "Send for approval" is disabled until Title, Statement and Based on are filled. "Obtained" is disabled until the email (Member) or note (CTO) is given. |
+| Disabled | "Approve" and "Reject" are shown only to the CTO and are disabled until a reason is typed. "Approve" is also disabled while the proposal shows "Source changed" or "The Decision it replaces has changed". "Send for approval" is disabled until Title, Statement and Based on are filled. "Obtained" is disabled until the email (Member) or note (CTO) is given. |
 
 ### S13. Conflicts (UC-32, UC-33)
 
@@ -575,6 +579,8 @@ Each screen has: what you see on arrival, the steps, and the six states.
 2. The Member opens the line, reads what changed (old and new text), and taps "I have seen this". The line moves to "Acknowledged" and the banner count goes down. (UC-37)
 3. A Member who is not in the Project sees nothing.
 4. The Member's Agent tokens are flagged for the same change too, and the agent may acknowledge it separately. The Member's own "I have seen this" is the one that is required.
+5. **Proposed (flow 2):** if the Member taps "I have seen this" twice (two tabs, a double tap), the second tap changes nothing and says "You already acknowledged this at [time]." (UC-37)
+6. **Proposed:** a Member who is removed from the Project no longer sees its Inbox. Their waiting lines are closed as "Not acknowledged: removed on [date]" and stay in the Audit trail (S16). If the Member is added back, only changes made after that appear. (UC-37)
 
 | State | What the person sees |
 |---|---|
@@ -629,13 +635,14 @@ An agent works through its Agent token. The agent never signs in with Google. Ev
 4. **A change that does not touch what the agent used:** "Something changed that does not affect you." The agent may continue.
 5. A Decision that changed in the Project but was never fetched by this agent still flags this agent at its next check.
 6. ContextFlow does not push anything. The agent learns of a change only when it asks.
+7a. **Proposed (flow 2):** the context the agent holds carries a stamp of the Decisions it was built from. If a Decision was approved while it was being built, the stamp differs and this check says "Pause. [title] changed."
 7. **ContextFlow cannot confirm the answer** (for example the database is unreachable during a failover): "Cannot confirm your context is current. Pause." The agent must stop the affected work, never carry on from what it was told earlier. A check is never answered from stored or last-known data.
 
 ### A4. Propose a Decision (UC-42)
 1. The agent sends a title, a statement, the source Version, the Evidence class and a unique request number.
 2. ContextFlow records a "Proposed" Decision. The agent is told it is not current.
 3. Sending the same request again (for example after a timeout) returns the same Decision, with no second copy.
-4. Sending the same request number with a different statement is refused.
+4. Sending the same request number with a different statement is refused: "This request number was already used for a different proposal [id]. Send a new request number to propose something new." Nothing is created or changed. (Proposed, flow 2.)
 5. An agent can never approve.
 
 ### A5. Acknowledge (UC-43)
