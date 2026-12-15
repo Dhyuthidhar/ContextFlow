@@ -62,11 +62,27 @@ How it is built [proposed]:
 
 Open [proposed]: a Version replaced by a Normal Document owner's upload sets the flag with no CTO involvement. That is intended, because the flag only protects the CTO from approving against an outdated source.
 
-## 5. Failures still to work through
+## 5. Failure 3: two proposals replace the same Decision [CTO]
 
-3. Two proposals try to replace the same Decision. The lock in section 3 keeps the data correct. What the second proposer and the CTO see is open.
+Case: Ana and Ben each propose a replacement for Decision X. The CTO approves Ana's, so X is now Superseded. Ben's proposal still says it replaces X.
+
+Decided: option B, the same pattern as failure 2. Ben's proposal is flagged "The Decision it replaces has changed" and Approve is turned off. Not chosen: A, refuse Ben's proposal outright; C, allow both so that Ben's silently undoes Ana's.
+
+The CTO's screen [CTO, from the reply "the CTO needs to choose which one is which"]: when two or more Proposed Decisions replace the same Decision, they are shown together, side by side with X, each with its proposer, time and reason. The CTO approves one and rejects or re-points the others in one visit. Which one is "first" is not decided by the system; the first approval recorded wins the data (section 3), and the other proposals are flagged, never rejected for the CTO.
+
+How it is built [proposed]:
+- Approval locks the older Decision in the same transaction (section 3). After commit, every other Proposed Decision that names X is marked "Replaces a Decision that changed".
+- "Replace the newer Decision instead" re-points the proposal to Ana's Decision, and the CTO reviews it again. Reject records the reason. Both go to the Audit trail.
+- The proposers get an Acknowledgment-style notice in the inbox, by the change record of section 2.
+
+## 6. Failures still to work through
+
 4. The Decision is approved while an agent is mid-task (digest changes during a `get_context` build).
 5. Acknowledgment twice, from the agent and the person, and a removed Member.
 6. The proposer's agent retries with the same key but a different payload.
 7. Suggested Conflicts job fails or is slow.
-8. The CTO is unavailable (accepted risk E9: no deputy).
+8. The CTO is unavailable (accepted risk E9: no deputy). The CTO has now asked whether approval and care of Documents can be delegated, which bears on this item. See the open question in section 7.
+
+## 7. Open question: delegation [CTO asked 2026-12-15]
+
+The CTO's words: business is teamwork, and developers can take on new responsibilities over time, so can approval and care of Documents be delegated? Not decided. Today CON-20261209-15 and CON-20261209-23 say only the CTO approves a Decision or a change to an approved requirement.
