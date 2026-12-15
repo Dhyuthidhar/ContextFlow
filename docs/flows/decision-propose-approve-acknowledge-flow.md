@@ -48,10 +48,23 @@ Needs doing: journey S12 step 4 has only the first message; add the second when 
 
 Reason for the combination: today a proposed Decision cannot be edited or withdrawn (S12), so the risk is small, but only the CTO's approval must always bind to what the CTO saw, and adding the counter later would change the contract for every client.
 
-## 4. Failures still to work through
+## 4. Failure 2: the source Version is replaced while a proposal waits [CTO]
 
-2. The source Version is replaced while the proposal waits.
-3. Two proposals try to replace the same Decision.
+Case: a Decision is proposed from Version 2 of a Document. Before the CTO decides, a new Version becomes current (accepted by the CTO, or accepted by rule for a Normal Document, see CON-20261209-30).
+
+Decided: option B. The proposal is flagged "Source changed" and Approve is turned off. The CTO chooses "Use the new Version" (the proposal is re-pointed to the new Version and the CTO reviews it again) or "Reject". Not chosen: A, a check only at the moment of approval (a small gap remains); C, automatic rejection (the proposer's work is lost without a person deciding).
+
+How it is built [proposed]:
+- The flag is set in the same transaction that makes the new Version current. An event subscriber in the same transaction marks every Proposed Decision that cites the replaced Version. The event name (proposed, not in the approved terms): `version.accepted`. It is added to the one events module (Rule 4) and is not a raw string.
+- Approve also checks, in its conditional statement, that every cited Version is still current. If one is not, it fails with "This proposal cites a Version that has been replaced. Review it again." So the flag is a convenience for the CTO, and the check is the guarantee.
+- The flag, the re-point and the reject each go to the Audit trail.
+- Restore (CF-DOC-09) makes an older Version current again as a new Version, so it triggers the same flag.
+
+Open [proposed]: a Version replaced by a Normal Document owner's upload sets the flag with no CTO involvement. That is intended, because the flag only protects the CTO from approving against an outdated source.
+
+## 5. Failures still to work through
+
+3. Two proposals try to replace the same Decision. The lock in section 3 keeps the data correct. What the second proposer and the CTO see is open.
 4. The Decision is approved while an agent is mid-task (digest changes during a `get_context` build).
 5. Acknowledgment twice, from the agent and the person, and a removed Member.
 6. The proposer's agent retries with the same key but a different payload.
