@@ -114,12 +114,23 @@ Decided: option A, refuse it. Not chosen: B, treat the new content as an edit (a
 - **How it is built [proposed]:** the key is stored with a hash of the request content, scoped to the caller (the agent token or Member) and the Project, with a unique constraint on that scope and key. The check and the create happen in one statement, so two simultaneous retries resolve in the database (CON-20261209-13). A key is kept for a limited time; the length is not decided.
 - **Open [proposed]:** a key kept for a limited time means a very late retry could create a duplicate. Duplicate proposals are caught by the CTO's side-by-side view (section 5) and by the suggested-match step, so the harm is small.
 
-## 9. Failures still to work through
+## 9. Failure 7: the Suggested Conflicts job fails or is slow [CTO]
 
-7. Suggested Conflicts job fails or is slow.
-8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 10 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
+Case: when a Decision is proposed, a queue job looks for passages in other Documents that may disagree with it. If the job is slow or fails, the CTO sees a proposal with no answer on conflicts.
 
-## 10. Delegation: the Document steward [CTO]
+Decided: option C. Not chosen: A, block approval until the check finishes (one stuck job would freeze the CTO's queue, and it breaks the Invisible AI condition that machine work blocks nothing until a person confirms); B, status only (a late result after approval would be seen by nobody).
+
+- **Never blocks:** the CTO may approve while the check says Processing or Failed. The proposal screen shows the status in the allowed words: "Conflict check: Processing", or "Failed. Try again".
+- **Retries:** the job tries 3 times, then shows Failed with a manual "Try again" button, as in flow 1 (decided there). Each attempt and each failure is an Audit event.
+- **Late result:** if the job finishes after approval, the Suggested Conflicts show on the approved Decision, marked "Suggested", and go to the Reviewers' inbox. Nothing changes for agents or Members until a Reviewer or the CTO confirms a Conflict (CON-20261209-17).
+- **Cost:** the job counts against the per-person cost limits (CON-20261209-29). Results are stored as suggested data, and the screen reads the stored result.
+- **How it is built [proposed]:** a queue job behind the machine-work port in core (CF-INF-03); the job id and state are stored with the proposal. A job that has not finished within a time limit moves to Failed; the limit is not decided. A late result for a Decision that was meanwhile superseded is stored but not shown as a live suggestion.
+
+## 10. Failures still to work through
+
+8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 11 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
+
+## 11. Delegation: the Document steward [CTO]
 
 The CTO asked (2026-12-15) whether approval and care of Documents can be delegated, because developers take on more responsibility as the team grows. Decided: option A, a Document steward (CON-20261209-31, CF-DOC-10). The steward accepts or rejects new Versions of one Document. Approving a Decision, approving a deletion, roles and tokens stay with the CTO (CON-20261209-15, -20, -21, -23), so this flow is unchanged: only the CTO approves a proposal, and failures 1 to 3 apply to the CTO alone.
 
