@@ -90,14 +90,26 @@ How it is built [proposed]:
 
 Open [proposed]: a package build that runs for a long time keeps a snapshot open. The build is bounded by the lookup limit of CON-20261209-14 (under 3 seconds), so this is not a cost at the planned size.
 
-## 7. Failures still to work through
+## 7. Failure 5: Acknowledgment twice, and a removed Member [CTO]
 
-5. Acknowledgment twice, from the agent and the person, and a removed Member.
+Cases: (1) a Member taps "Acknowledge" twice (two tabs, a double tap), or the Member and the Member's agent token both acknowledge the same change; (2) a Member is removed from the Project while changes still wait for their Acknowledgment.
+
+Decided: option A. Not chosen: B, drop the removed Member's waiting items with no record; C, block removal until everything is acknowledged (a person who is leaving could not be removed).
+
+- **Repeat:** a second Acknowledgment by the same actor changes nothing. The screen says "You already acknowledged this at [time]." One row per change record and actor, enforced by a unique constraint, so a double tap and two tabs resolve in the database (CON-20261209-13). Both attempts go to the Audit trail.
+- **Person and agent:** these are two separate Acknowledgments (actor type, section 2). The person's is the one that is required (CON-20261209-16). The agent's never stands in for the person's.
+- **Removed Member:** the waiting items close as "Not acknowledged: removed on [date]" and stay in the Audit trail. Their past Acknowledgments are kept. Removal takes effect on the next call (CON-20261209-18), so a removed Member's agent tokens for that Project stop at once.
+- **Added back later:** the Member owes only changes made after they return. Items closed at removal stay closed.
+
+How it is built [proposed]: the close at removal runs in the same transaction as the removal; the closed state is a value on the change record's Acknowledgment row, not a delete.
+
+## 8. Failures still to work through
+
 6. The proposer's agent retries with the same key but a different payload.
 7. Suggested Conflicts job fails or is slow.
-8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 8 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
+8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 9 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
 
-## 8. Delegation: the Document steward [CTO]
+## 9. Delegation: the Document steward [CTO]
 
 The CTO asked (2026-12-15) whether approval and care of Documents can be delegated, because developers take on more responsibility as the team grows. Decided: option A, a Document steward (CON-20261209-31, CF-DOC-10). The steward accepts or rejects new Versions of one Document. Approving a Decision, approving a deletion, roles and tokens stay with the CTO (CON-20261209-15, -20, -21, -23), so this flow is unchanged: only the CTO approves a proposal, and failures 1 to 3 apply to the CTO alone.
 
