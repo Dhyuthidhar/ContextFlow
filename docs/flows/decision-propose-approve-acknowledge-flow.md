@@ -1,10 +1,10 @@
 # Flow 2: propose, approve and acknowledge a Decision
 
-STATUS: DRAFT (2026-12-15). All eight failure scenarios have a CTO choice. Not final: the choices are not yet rows on the Requirement answers page, the journey steps listed under "Needs doing" are not written, and the reminder age in failure 8 is open. `api-contract` must not start until this is approved.
+STATUS: DRAFT (2026-12-15). All eight failure scenarios have a CTO choice. Not final: the journey steps listed under "Needs doing" are not written and the proposed names are not yet registered. The choices are recorded as CON-20261209-32. `api-contract` must not start until this is approved.
 
 Features covered: CF-DEC-01, CF-DEC-02, CF-DEC-03, CF-DEC-04, CF-DEC-05, CF-AUD-01 (P7); CF-CTX-02 (P8); CF-AGT-03, CF-AGT-04, CF-AGT-05, CF-AGT-06 (P9).
 
-Labels: **[CTO]** the CTO decided it in the design conversation of 2026-12-10 to 2026-12-15 (not yet a row on the Requirement answers page); **[proposed]** my proposal, unanswered; **[open]** needs an answer.
+Labels: **[CTO]** the CTO decided it in the design conversation of 2026-12-10 to 2026-12-15 (recorded as CON-20261209-32); **[proposed]** my proposal, unanswered; **[open]** needs an answer.
 
 Rules that apply throughout: only the CTO approves (CON-20261209-15); the first action wins and the second is rejected with a clear message (CON-20261209-13); consistency over availability (CON-20261209-28); Invisible AI (CON-20261209-29): suggestions appear only as "Suggested" and a person confirms.
 
@@ -133,16 +133,15 @@ Case: the CTO is away or busy for days. Only the CTO approves a Decision (CON-20
 Decided: option B, wait with a reminder. Not chosen: A, wait with the age visible only; C, a temporary deputy who can approve Decisions (would change answers 15 and 23 and the CLAUDE.md rule).
 
 - **Always:** each proposal shows "Waiting for the CTO since [date], [n] days" to the proposer and to the CTO. The CTO's "Waiting for you" list sorts oldest first.
-- **Reminder:** when a proposal is older than a set number of days, the CTO sees an in-app banner, "[n] proposals have waited more than [d] days". There is no email in V1 (CON-20261209-6), so the reminder only helps once the CTO opens the app. **[open]** the number of days.
+- **Reminder:** when a proposal is older than 3 days, the CTO sees an in-app banner, "[n] proposals have waited more than 3 days". There is no email in V1 (CON-20261209-6), so the reminder only helps once the CTO opens the app. The 3 days is the CTO's choice (2026-12-15).
 - **Nothing automatic:** no proposal is approved, rejected or expired by time. Approved Decisions keep working for agents the whole time. Nothing proposed or draft is ever returned as current (CLAUDE.md rule).
 - **Versions:** the steward of section 12 covers Versions only, so a Version of a Document with a steward is not stuck, but a Decision proposal is.
 
 ## 11. Needs doing before this flow is approved
 
-- Record failures 1 to 8 and the change record as rows on the Requirement answers page (they are CTO choices in conversation only). Needs the CTO's go-ahead.
+- Done 2026-12-15: failures 1 to 8, the change record and the 3-day reminder are recorded as CON-20261209-32 (Requirement answers) and DECISIONS.md.
 - Journey S12 step 4: add the second message of failure 1, and write the steps for the "Source changed" flag, the side-by-side view, "Waiting for the CTO since", and the repeat Acknowledgment message.
 - Register the proposed names in the approved terms: the change record table (`decision_changes`), the event `version.accepted`, and the idempotency table.
-- A reminder age (failure 8).
 
 ## 12. Delegation: the Document steward [CTO]
 

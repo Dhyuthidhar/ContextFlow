@@ -31,3 +31,5 @@ Note 2026-12-11: CF-DOC-09 (travel through Versions, name a Version, restore as 
 Note 2026-12-15: the importance rule (CON-20261209-30) is in the repository files (DECISIONS.md, features CF-DOC-01 and CF-DOC-05, journey S9 and S10, UC-54). It is mirrored on the Requirement answers page (v32) and the Decision Log (v9) only. The Confluence features page and user journey summary do not carry it, or CF-DOC-09, yet.
 
 Note 2026-12-15: the Document steward rule (CON-20261209-31) is in the repository files (DECISIONS.md, features CF-DOC-10, journey S10 steps 16 and 17, UC-55). It is mirrored on the Requirement answers page (v32) and the Decision Log (v9) only.
+
+Note 2026-12-15: the flow 2 choices (CON-20261209-32) are in DECISIONS.md and docs/flows/decision-propose-approve-acknowledge-flow.md. They are mirrored on the Requirement answers page and the Decision Log only.
