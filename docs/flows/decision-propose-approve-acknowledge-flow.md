@@ -103,13 +103,23 @@ Decided: option A. Not chosen: B, drop the removed Member's waiting items with n
 
 How it is built [proposed]: the close at removal runs in the same transaction as the removal; the closed state is a value on the change record's Acknowledgment row, not a delete.
 
-## 8. Failures still to work through
+## 8. Failure 6: a retry with the same key and different content [CTO]
 
-6. The proposer's agent retries with the same key but a different payload.
+Case: an agent proposes a Decision with an idempotency key, the network drops before it hears back, and it retries. If the retry carries the same key but different content (for example "limit is 25 MB", then "limit is 10 MB"), what happens?
+
+Decided: option A, refuse it. Not chosen: B, treat the new content as an edit (a proposal cannot be edited today, and the CTO may already be reading the first text); C, create a second proposal (one agent mistake can fill the CTO's queue).
+
+- **Same key, same content:** returns the first result, nothing new is created.
+- **Same key, different content:** refused with "This key was already used for a different proposal [id]. Send a new key to propose something new." Nothing is created or changed. The attempt goes to the Audit trail.
+- **How it is built [proposed]:** the key is stored with a hash of the request content, scoped to the caller (the agent token or Member) and the Project, with a unique constraint on that scope and key. The check and the create happen in one statement, so two simultaneous retries resolve in the database (CON-20261209-13). A key is kept for a limited time; the length is not decided.
+- **Open [proposed]:** a key kept for a limited time means a very late retry could create a duplicate. Duplicate proposals are caught by the CTO's side-by-side view (section 5) and by the suggested-match step, so the harm is small.
+
+## 9. Failures still to work through
+
 7. Suggested Conflicts job fails or is slow.
-8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 9 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
+8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 10 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
 
-## 9. Delegation: the Document steward [CTO]
+## 10. Delegation: the Document steward [CTO]
 
 The CTO asked (2026-12-15) whether approval and care of Documents can be delegated, because developers take on more responsibility as the team grows. Decided: option A, a Document steward (CON-20261209-31, CF-DOC-10). The steward accepts or rejects new Versions of one Document. Approving a Decision, approving a deletion, roles and tokens stay with the CTO (CON-20261209-15, -20, -21, -23), so this flow is unchanged: only the CTO approves a proposal, and failures 1 to 3 apply to the CTO alone.
 
