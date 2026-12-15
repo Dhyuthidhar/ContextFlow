@@ -1,10 +1,10 @@
 # Flow 2: propose, approve and acknowledge a Decision
 
-STATUS: DRAFT, in progress (2026-12-10). Failure scenarios are being worked through one at a time with the CTO. Not final. `api-contract` must not start until this is approved.
+STATUS: DRAFT (2026-12-15). All eight failure scenarios have a CTO choice. Not final: the choices are not yet rows on the Requirement answers page, the journey steps listed under "Needs doing" are not written, and the reminder age in failure 8 is open. `api-contract` must not start until this is approved.
 
 Features covered: CF-DEC-01, CF-DEC-02, CF-DEC-03, CF-DEC-04, CF-DEC-05, CF-AUD-01 (P7); CF-CTX-02 (P8); CF-AGT-03, CF-AGT-04, CF-AGT-05, CF-AGT-06 (P9).
 
-Labels: **[CTO]** the CTO decided it in the design conversation of 2026-12-10 (not yet a row on the Requirement answers page); **[proposed]** my proposal, unanswered; **[open]** needs an answer.
+Labels: **[CTO]** the CTO decided it in the design conversation of 2026-12-10 to 2026-12-15 (not yet a row on the Requirement answers page); **[proposed]** my proposal, unanswered; **[open]** needs an answer.
 
 Rules that apply throughout: only the CTO approves (CON-20261209-15); the first action wins and the second is rejected with a clear message (CON-20261209-13); consistency over availability (CON-20261209-28); Invisible AI (CON-20261209-29): suggestions appear only as "Suggested" and a person confirms.
 
@@ -126,11 +126,25 @@ Decided: option C. Not chosen: A, block approval until the check finishes (one s
 - **Cost:** the job counts against the per-person cost limits (CON-20261209-29). Results are stored as suggested data, and the screen reads the stored result.
 - **How it is built [proposed]:** a queue job behind the machine-work port in core (CF-INF-03); the job id and state are stored with the proposal. A job that has not finished within a time limit moves to Failed; the limit is not decided. A late result for a Decision that was meanwhile superseded is stored but not shown as a live suggestion.
 
-## 10. Failures still to work through
+## 10. Failure 8: the CTO is unavailable [CTO]
 
-8. The CTO is unavailable (accepted risk E9: no deputy). The steward of section 11 covers Versions only, not Decisions, so a Decision proposal still waits. A deputy was not chosen for now.
+Case: the CTO is away or busy for days. Only the CTO approves a Decision (CON-20261209-15), so proposals wait. The risk was accepted earlier (E9: no deputy), and a deputy was not chosen for now (section 12).
 
-## 11. Delegation: the Document steward [CTO]
+Decided: option B, wait with a reminder. Not chosen: A, wait with the age visible only; C, a temporary deputy who can approve Decisions (would change answers 15 and 23 and the CLAUDE.md rule).
+
+- **Always:** each proposal shows "Waiting for the CTO since [date], [n] days" to the proposer and to the CTO. The CTO's "Waiting for you" list sorts oldest first.
+- **Reminder:** when a proposal is older than a set number of days, the CTO sees an in-app banner, "[n] proposals have waited more than [d] days". There is no email in V1 (CON-20261209-6), so the reminder only helps once the CTO opens the app. **[open]** the number of days.
+- **Nothing automatic:** no proposal is approved, rejected or expired by time. Approved Decisions keep working for agents the whole time. Nothing proposed or draft is ever returned as current (CLAUDE.md rule).
+- **Versions:** the steward of section 12 covers Versions only, so a Version of a Document with a steward is not stuck, but a Decision proposal is.
+
+## 11. Needs doing before this flow is approved
+
+- Record failures 1 to 8 and the change record as rows on the Requirement answers page (they are CTO choices in conversation only). Needs the CTO's go-ahead.
+- Journey S12 step 4: add the second message of failure 1, and write the steps for the "Source changed" flag, the side-by-side view, "Waiting for the CTO since", and the repeat Acknowledgment message.
+- Register the proposed names in the approved terms: the change record table (`decision_changes`), the event `version.accepted`, and the idempotency table.
+- A reminder age (failure 8).
+
+## 12. Delegation: the Document steward [CTO]
 
 The CTO asked (2026-12-15) whether approval and care of Documents can be delegated, because developers take on more responsibility as the team grows. Decided: option A, a Document steward (CON-20261209-31, CF-DOC-10). The steward accepts or rejects new Versions of one Document. Approving a Decision, approving a deletion, roles and tokens stay with the CTO (CON-20261209-15, -20, -21, -23), so this flow is unchanged: only the CTO approves a proposal, and failures 1 to 3 apply to the CTO alone.
 
