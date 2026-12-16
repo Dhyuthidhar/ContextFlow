@@ -9,7 +9,7 @@ Space: ContextFlow (key ContextFlo, id 19465505), home page 19465677. Site: surv
 | docs/architecture/c4-container.md | ContextFlo | 19497786 | C4 container: ContextFlow | 2026-12-07 | 1 |
 | docs/architecture/use-cases.md | ContextFlo | 20415173 | Use cases per module: ContextFlow | 2026-12-07 | 1 |
 | docs/known-debt.md | ContextFlo | 20644403 | Known debt: ContextFlow (baseline 2026-12-07) | 2026-12-07 | 1 |
-| DECISIONS.md | ContextFlo | 20611274 | Decision Log | 2026-12-16 | 11 |
+| DECISIONS.md | ContextFlo | 20611274 | Decision Log | 2026-12-16 | 12 |
 | docs/product/prd.md | ContextFlo | 24772711 | PRD: ContextFlow V1 (draft 2026-12-09) | 2026-12-09 | 1 |
 | docs/product/requirement-review.md | ContextFlo | 24805480 | Requirement review: ContextFlow V1 (2026-12-09) | 2026-12-09 | 1 |
 | docs/architecture.md | ContextFlo | 25952257 | Architecture: ContextFlow V1 | 2026-12-10 | 5 |
@@ -24,7 +24,7 @@ Not mapped here (no local file): "Requirement answers: ContextFlow" (19562921, n
 
 Page notes: the Mermaid diagrams are stored as text in code blocks, so they do not render on Confluence. The report page rewords the file paths of the diagram and debt files as page titles.
 
-Note 2026-12-16: `docs/build-plan.md` (build order, milestones, gates; draft v1) is repo only and has no Confluence page yet. The Confluence features page (v4) and the journey summary (v2) are stale for CF-DOC-09, CF-DOC-10, the importance and steward rules, the safeguards, CF-SEARCH-04, CF-STOR-04 and the new totals (65 features, 141.5 days). Requirement answers row CON-20261209-34 and its Decision Log entry are not yet mirrored.
+Note 2026-12-16: `docs/build-plan.md` (build order, milestones, gates; draft v1) is repo only and has no Confluence page yet. The Confluence features page (v4) and the journey summary (v2) are stale for CF-DOC-09, CF-DOC-10, the importance and steward rules, the safeguards, CF-SEARCH-04, CF-STOR-04 and the new totals (65 features, 141.5 days). Requirement answers row CON-20261209-34 is on the Requirement answers page (v35) and its Decision Log entry on the Decision Log (v12).
 
 Note 2026-12-10: Invisible AI (CON-20261209-29) is mirrored on all six pages: Decision Log v7, Requirement answers v30, architecture v5, features v4 (CF-INF-03), user journey v2 (screen words) and the integration plan summary v2 (port and D15).
 
