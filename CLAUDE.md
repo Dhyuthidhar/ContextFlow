@@ -86,7 +86,7 @@ Every new module has `README.md` (plain English) and `TECHNICAL.md` (tables, eve
 
 These are the product's own words, taken from the V1 spec and the CTO's answers. Use them exactly in table names, folders, endpoints, events and components. Do not mix in generic terms (for example do not say "file" for a document, "rule" for a decision, or "notification" for an acknowledgment request).
 
-Status: approved by the CTO on 2026-12-10 (Requirement answers CON-20261209-24). A change to this list needs a new answer from the CTO and an update here.
+Status: approved by the CTO on 2026-12-10 (Requirement answers CON-20261209-24). Five terms were added on 2026-12-16 (Requirement answers CON-20261209-33): Decision change, Steward, Importance, Request key and Version accepted. A change to this list needs a new answer from the CTO and an update here.
 
 | Term | Meaning | Table | Folder | Endpoint | Event | Component |
 |---|---|---|---|---|---|---|
@@ -103,6 +103,11 @@ Status: approved by the CTO on 2026-12-10 (Requirement answers CON-20261209-24).
 | Context package | The current, cited context for one task | `context_packages` | `modules/context` | `/api/v1/context-packages` | `context-package.built` | `ContextPackageView` |
 | Acknowledgment | A member's or agent's confirmation that it saw a change | `acknowledgments` | `modules/agent` | `/api/v1/acknowledgments` | `acknowledgment.recorded` | `AcknowledgmentInbox` |
 | Audit event | One append-only record of an action | `audit_events` | shared audit service | `/api/v1/audit-events` | n/a | `AuditTrail` |
+| Decision change | One record of a change to a Decision, with who did it (actor type) | `decision_changes` | `modules/decisions` | `/api/v1/decisions/{id}/changes` | `decision.changed` | `DecisionChangeList` |
+| Steward | The Member who accepts new Versions of one Document for the CTO | `document_stewards` | `modules/documents` | `/api/v1/documents/{id}/steward` | `steward.named` | `StewardField` |
+| Importance | Whether a Document is important for its Project: important or normal | column of `documents` | `modules/documents` | part of `/api/v1/documents` | n/a | `ImportanceField` |
+| Request key | A stored key and content hash that makes an agent's retry safe | `request_keys` | `core` (generic, knows no module) | n/a | n/a | n/a |
+| Version accepted | A Version became the current Version | n/a | `modules/documents` | n/a | `version.accepted` | n/a |
 
 Roles use these words: Owner, Admin, Member (organization), and Reviewer (a project permission). The CTO is the Owner.
 
@@ -118,6 +123,8 @@ Each entry also has a `DECISIONS.md` entry.
 - Every deletion needs a written reason and the CTO's approval. See Requirement answers CON-20261209-20 and -21.
 - A deletion request for a document that an approved decision cites is refused until that decision is superseded. See Requirement answers CON-20261209-27.
 - Uploads are PDF, Markdown or text up to 25 MB. Anything else is rejected. See Requirement answers CON-20261209-7.
+- A Document has an importance, chosen when it is created (yes or no to "Is this Document important for this Project?", no default). For an Important Document every new Version waits for the CTO, the owner's included. For a Normal Document the owner's new Version becomes current when indexed, and anyone else's waits for the CTO. See Requirement answers CON-20261209-30.
+- The CTO may name one Member as the steward of one Document. The steward accepts or rejects new Versions of that Document only. Decisions, deletions, roles and tokens stay with the CTO. See Requirement answers CON-20261209-31.
 - No unapproved or draft content is ever returned to an agent as current context. If nothing approved exists, the answer says so. See the requirement review, D-3.
 - Invisible AI. Machine work (search by meaning, suggested matches, suggested Conflicts, later extraction or summaries) runs in the backend and is never presented as AI on screen: no chat box, bot icon, sparkle, typing animation or "thinking" state, and none of the words AI, assistant, smart or generated. Allowed words: Suggested, Related, Similar, Indexed, Processing, Failed, Try again. Citations, evidence labels and "Suggested" always stay visible. A person confirms any suggestion; machine work proposes and never approves. No model call on the lookup path except embedding the query (cached, with a keyword fallback); all other machine work runs as queue jobs behind one provider-neutral port in core, and screens read stored results. Synthetic data only until CL-1. See Requirement answers CON-20261209-29 and DECISIONS.md, 2026-12-10.
 

@@ -33,3 +33,5 @@ Note 2026-12-15: the importance rule (CON-20261209-30) is in the repository file
 Note 2026-12-15: the Document steward rule (CON-20261209-31) is in the repository files (DECISIONS.md, features CF-DOC-10, journey S10 steps 16 and 17, UC-55). It is mirrored on the Requirement answers page (v33) and the Decision Log (v10) only.
 
 Note 2026-12-15: the flow 2 choices (CON-20261209-32) are in DECISIONS.md and docs/flows/decision-propose-approve-acknowledge-flow.md. They are mirrored on the Requirement answers page (v33) and the Decision Log (v10) only.
+
+Note 2026-12-16: the five added terms and the importance and steward project rules (CON-20261209-33) are in CLAUDE.md and DECISIONS.md. They are mirrored on the Requirement answers page and the Decision Log once their writes are done; see the versions in the table above.
