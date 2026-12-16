@@ -1,6 +1,6 @@
 # Flow 2: propose, approve and acknowledge a Decision
 
-STATUS: DRAFT (2026-12-15). All eight failure scenarios have a CTO choice. Not final: the journey steps listed under "Needs doing" are not written and the proposed names are not yet registered. The choices are recorded as CON-20261209-32. `api-contract` must not start until this is approved.
+STATUS: DRAFT (2026-12-15), treated as agreed on 2026-12-16 apart from the PM review of the journey (CON-20261209-34). All eight failure scenarios have a CTO choice. Not final: the journey steps listed under "Needs doing" are not written and the proposed names are not yet registered. The choices are recorded as CON-20261209-32. `api-contract` must not start until this is approved.
 
 Features covered: CF-DEC-01, CF-DEC-02, CF-DEC-03, CF-DEC-04, CF-DEC-05, CF-AUD-01 (P7); CF-CTX-02 (P8); CF-AGT-03, CF-AGT-04, CF-AGT-05, CF-AGT-06 (P9).
 

@@ -24,6 +24,7 @@ A modular monolith on Railway: one Next.js application and one Python service. D
 - The backend modules are the plan's P0 to P11. Each owns its tables. See the module table in `docs/architecture.md`.
 - `backend/mcp_server` is the entry layer, not a module. It may call the modules directly. The modules and `utils` must not import it or each other. [DECISIONS.md, 2026-12-07]
 - The HTTP API layer is also an entry layer. It reads from one module and passes plain data to the next, holds no business logic, and sits outside the modules. Modules never call each other. [DECISIONS.md, 2026-12-10]
+- The Python service runs as a web process and a worker process from the same code. Background work is a job queue in PostgreSQL behind a port in core. The entry layer composes background sequences such as the indexing pipeline, by passing plain data between modules. [DECISIONS.md, 2026-12-16]
 - Supabase is not used in the target design. Do not add new Supabase calls. Existing ones are removed in P3. [DECISIONS.md, 2026-12-09]
 
 ## The Five Module Rules (BLOCK)
@@ -86,7 +87,7 @@ Every new module has `README.md` (plain English) and `TECHNICAL.md` (tables, eve
 
 These are the product's own words, taken from the V1 spec and the CTO's answers. Use them exactly in table names, folders, endpoints, events and components. Do not mix in generic terms (for example do not say "file" for a document, "rule" for a decision, or "notification" for an acknowledgment request).
 
-Status: approved by the CTO on 2026-12-10 (Requirement answers CON-20261209-24). Five terms were added on 2026-12-16 (Requirement answers CON-20261209-33): Decision change, Steward, Importance, Request key and Version accepted. A change to this list needs a new answer from the CTO and an update here.
+Status: approved by the CTO on 2026-12-10 (Requirement answers CON-20261209-24). Five terms were added on 2026-12-16 (Requirement answers CON-20261209-33): Decision change, Steward, Importance, Request key and Version accepted. A sixth, Passage, was added the same day (CON-20261209-34). A change to this list needs a new answer from the CTO and an update here.
 
 | Term | Meaning | Table | Folder | Endpoint | Event | Component |
 |---|---|---|---|---|---|---|
@@ -108,6 +109,7 @@ Status: approved by the CTO on 2026-12-10 (Requirement answers CON-20261209-24).
 | Importance | Whether a Document is important for its Project: important or normal | column of `documents` | `modules/documents` | part of `/api/v1/documents` | n/a | `ImportanceField` |
 | Request key | A stored key and content hash that makes an agent's retry safe | `request_keys` | `core` (generic, knows no module) | n/a | n/a | n/a |
 | Version accepted | A Version became the current Version | n/a | `modules/documents` | n/a | `version.accepted` | n/a |
+| Passage | A short stretch of a Version's text with its place in the source | `passages` | `modules/search` | n/a | `version.indexed`, `version.indexing-failed` | n/a |
 
 Roles use these words: Owner, Admin, Member (organization), and Reviewer (a project permission). The CTO is the Owner.
 
@@ -123,8 +125,8 @@ Each entry also has a `DECISIONS.md` entry.
 - Every deletion needs a written reason and the CTO's approval. See Requirement answers CON-20261209-20 and -21.
 - A deletion request for a document that an approved decision cites is refused until that decision is superseded. See Requirement answers CON-20261209-27.
 - Uploads are PDF, Markdown or text up to 25 MB. Anything else is rejected. See Requirement answers CON-20261209-7.
-- A Document has an importance, chosen when it is created (yes or no to "Is this Document important for this Project?", no default). For an Important Document every new Version waits for the CTO, the owner's included. For a Normal Document the owner's new Version becomes current when indexed, and anyone else's waits for the CTO. See Requirement answers CON-20261209-30.
-- The CTO may name one Member as the steward of one Document. The steward accepts or rejects new Versions of that Document only. Decisions, deletions, roles and tokens stay with the CTO. See Requirement answers CON-20261209-31.
+- A Document has an importance, chosen when it is created (yes or no to "Is this Document important for this Project?", no default). For an Important Document every new Version waits for the CTO, the owner's included. For a Normal Document the owner's new Version becomes current when indexed, and anyone else's waits for the CTO. Anyone who may upload can raise a Document to Important and only the CTO can lower it; a Document cited by an approved Decision counts as Important. See Requirement answers CON-20261209-30 and -34.
+- The CTO may name one Member as the steward of one Document. The steward accepts or rejects new Versions of that Document only, never their own upload. Decisions, deletions, roles and tokens stay with the CTO. See Requirement answers CON-20261209-31 and -34.
 - No unapproved or draft content is ever returned to an agent as current context. If nothing approved exists, the answer says so. See the requirement review, D-3.
 - Invisible AI. Machine work (search by meaning, suggested matches, suggested Conflicts, later extraction or summaries) runs in the backend and is never presented as AI on screen: no chat box, bot icon, sparkle, typing animation or "thinking" state, and none of the words AI, assistant, smart or generated. Allowed words: Suggested, Related, Similar, Indexed, Processing, Failed, Try again. Citations, evidence labels and "Suggested" always stay visible. A person confirms any suggestion; machine work proposes and never approves. No model call on the lookup path except embedding the query (cached, with a keyword fallback); all other machine work runs as queue jobs behind one provider-neutral port in core, and screens read stored results. Synthetic data only until CL-1. See Requirement answers CON-20261209-29 and DECISIONS.md, 2026-12-10.
 
