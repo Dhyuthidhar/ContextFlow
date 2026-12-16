@@ -16,21 +16,23 @@ How to read it:
 | Module | Responsibility (one sentence) | Features | Days |
 |---|---|---|---|
 | Gate 0 (baseline, not a module) | Closes the prototype baseline before new work. | 3 | 1.5 |
-| P0 Architecture | Holds the approved target design. | 3 | 5 |
+| P0 Architecture | Holds the approved target design. | 3 | 8.5 |
 | P1 Identity | Gives every request a verified person. | 2 | 7.5 |
 | P2 Access | Decides what an actor may reach. | 7 | 14.5 |
-| P3 Persistence | Gives every module a portable PostgreSQL interface. | 4 | 13 |
-| P4 Search | Finds project-scoped passages by meaning. | 3 | 6.5 |
-| P5 Storage | Keeps source documents in a private, immutable object store. | 3 | 4.5 |
-| P6 Documents | Tracks each document through its versions. | 8 | 20 |
+| P3 Persistence | Gives every module a portable PostgreSQL interface. | 4 | 14 |
+| P4 Search | Finds project-scoped passages by meaning. | 4 | 11 |
+| P5 Storage | Keeps source documents in a private, immutable object store. | 4 | 7 |
+| P6 Documents | Tracks each document through its versions. | 10 | 23.5 |
 | P7 Decisions | Governs the life of a decision. | 8 | 16.5 |
 | P8 Context | Builds the current, cited context for a task. | 5 | 7.5 |
 | P9 Agent | Gives coding agents an authenticated way to ask for context. | 6 | 14.5 |
 | P10 Operations | Makes the Railway deployment recoverable. | 4 | 7 |
 | P11 Validation | Proves the full journey end to end. | 5 | 8.5 |
-| **Total** | | **61** | **126.5** |
+| **Total** | | **65** | **141.5** |
 
-Confidence is about plus or minus 30%, so 89 to 164 days. Section 6 sets this against the date.
+Confidence is about plus or minus 30%, so 99 to 184 days. Section 6 sets this against the date.
+
+**Changed 2026-12-16** (CON-20261209-34): the total moved from 126.5 to 141.5 days and the feature count from 61 to 65, by accepting the integration plan (`docs/integration-plan.md`, +10.5 days) and the three CTO-asked additions CF-DOC-09 (3 days), CF-DOC-10 (1 day) and the importance rule inside CF-DOC-05 (0.5 day). The days are my estimates, plus or minus 30%, and are planning figures, not commitments.
 
 ## 2. Gate 0: close the baseline
 
@@ -72,9 +74,9 @@ Responsibility: holds the approved target design. P0 is documents plus the share
 - **R:** P3, P4 and P5 depend on these assumptions. A wrong one costs days later.
 - **Done:** (1) the map lists every `.from`, `.rpc` and storage call; (2) each assumption is tagged verified or unverified with its source; (3) the CTO has read it.
 
-### CF-INF-03 Core skeleton: registry, event bus, events module, shared helpers (3 d) **(new)**
+### CF-INF-03 Core skeleton: registry, event bus, events module, shared helpers, job queue (6.5 d) **(new)**
 - **P:** The shell every module plugs into, so modules never import each other.
-- **Q:** `backend/core/`: the module registry (modules register themselves, core never imports one by name), an in-process event bus for publish and subscribe, the entry layer that composes reads across modules (decision O-1; this feature fixes the folder of its HTTP part and keeps it free of business logic), one events module holding every event name, a provider-neutral port for machine work (embed, classify, extract, summarise) with a fake for tests, so no module or endpoint knows a provider (Invisible AI, CON-20261209-29; its effort is not yet sized and is not in the 3 days), shared config injection, the shared logger with masking, `deps.py` with the single role-check helper and the project-membership check, and the request-id middleware. Includes a test that fails if a module imports another module.
+- **Q:** `backend/core/`: the module registry (modules register themselves, core never imports one by name), an in-process event bus for publish and subscribe, the entry layer that composes reads across modules (decision O-1; this feature fixes the folder of its HTTP part and keeps it free of business logic), one events module holding every event name, a provider-neutral port for machine work (embed, classify, extract, summarise) with a fake for tests, so no module or endpoint knows a provider (Invisible AI, CON-20261209-29; its effort is not yet sized and is not in the 3 days), shared config injection, the shared logger with masking, `deps.py` with the single role-check helper and the project-membership check, and the request-id middleware. **Added 2026-12-16 (integration plan, CON-20261209-34):** the job queue as a port in core with a PostgreSQL adapter (jobs table owned by core; one atomic claim statement with a lease; retries with jitter; a parked poison job; a dedupe key; priority lanes; queue metrics from day one), the worker as a second process of the same Python service (needs its DECISIONS entry), the fan-out for one upload into several jobs, and a small spike that compares our own thin adapter with wrapping an existing library (D1), decided inside this feature and kept behind the port either way. Includes a test that fails if a module imports another module.
 - **R:** The Five Module Rules cannot be kept without it, and no rule check exists today.
 - **Done:** (1) a sample module registers with no change to core; (2) an import of one module by another fails the test; (3) a raw event string fails lint; (4) logs mask tokens.
 
@@ -156,9 +158,9 @@ Responsibility: gives every module a portable PostgreSQL interface. Folder `modu
 - **R:** Without frozen contracts a port cannot be proved equal.
 - **Done:** (1) the inventory matches a grep of the code; (2) each call has a fixture; (3) no live credential is used.
 
-#### CF-DATA-02 Parameterized SQL repositories replace Supabase calls (6 d)
+#### CF-DATA-02 Parameterized SQL repositories replace Supabase calls (7 d)
 - **P:** The app behaves the same, but no code calls Supabase.
-- **Q:** Each module owns its repository functions with `$1`, `$2` placeholders. The browser's direct database access becomes server endpoints that check membership. Vector similarity is rewritten without `auth.uid()` (with CF-SEARCH-02). Existing upload, query and command-line behaviour kept.
+- **Q:** Each module owns its repository functions with `$1`, `$2` placeholders. The browser's direct database access becomes server endpoints that check membership. Vector similarity is rewritten without `auth.uid()` (with CF-SEARCH-02). Existing upload, query and command-line behaviour kept. **Added 2026-12-16:** connect through the cluster's proxy, never to one node; on a dropped connection reconnect and retry only operations that are safe to repeat (reads, and writes that carry an idempotency key); connection caps per process; same region and private network as the app.
 - **R:** Removes CON-188, CON-183 and CON-184 at the source.
 - **Done:** (1) no `supabase` import remains in the app; (2) no string-built SQL (a lint check); (3) every fixture from CF-DATA-01 passes; (4) the browser calls no database.
 
@@ -185,9 +187,9 @@ Responsibility: finds project-scoped passages by meaning. Owns `embeddings`. Fol
 - **R:** Review assumption S3 is unverified.
 - **Done:** (1) the container starts with the extension; (2) the image and version are written down; (3) tests run against it in CI.
 
-#### CF-SEARCH-02 Vector similarity without Supabase `auth.uid()` (2.5 d)
+#### CF-SEARCH-02 Vector similarity without Supabase `auth.uid()` (4 d)
 - **P:** Search returns passages by meaning, only from the caller's Projects.
-- **Q:** The similarity query takes the Project IDs as parameters from the server, never from the client; an index; embeddings batched, with the model version stored. No unscoped fallback.
+- **Q:** The similarity query takes the Project IDs as parameters from the server, never from the client; an index; embeddings batched by size, with the model version stored. No unscoped fallback. **Added 2026-12-16:** a measurement on synthetic data at about 125,000 vectors per Project (500 Documents times about 250 passages) decides between one `passages` table filtered by Project and one partition per Project (D6); `hnsw.iterative_scan` is set explicitly; if exact search is fast enough at this size, no index is built.
 - **R:** Replaces a function that depends on Supabase auth.
 - **Done:** (1) ranking matches the frozen fixtures; (2) a query without a Project scope returns nothing; (3) a two-Project test returns no foreign passage.
 
@@ -196,6 +198,13 @@ Responsibility: finds project-scoped passages by meaning. Owns `embeddings`. Fol
 - **Q:** Each embedding row points to a Version and a location; superseded Versions are excluded from "current" queries; results carry the citation.
 - **R:** Spec release gate: every indexed assertion links to a Version and location.
 - **Done:** (1) every returned passage has a Version and location; (2) a replaced Version does not appear in current results; (3) the citation stays the same on repeat.
+
+#### CF-SEARCH-04 Extractor and chunker: passages with stable ids (3 d) **(new, accepted 2026-12-16)**
+- **P:** An uploaded Document is split into passages that keep their place in the source, so a citation always points to a Version and a location.
+- **Q:** In `modules/search` (the extractor counts as part of making passages; D14). Paragraph-first rule: split at paragraphs, merge a paragraph under about 40 words with its neighbour, split one over about 300 words at sentence ends. Each passage has a stable id (the same bytes give the same ids), a sentence range, a `chunker_version` and the `embedding_model`. Scanned or empty PDFs are detected and end as failed with a reason, with no text recognition (D7). The extractor keeps blank lines that separate paragraphs (the prototype removes them). Passage text is stored encrypted per Project key in PostgreSQL (D4, option B), passed as plain data through the entry layer, never by a module import. New term `passages` (CON-20261209-34).
+- **R:** Citations by Version and location need passages that do not move when a Document is read again, and the flow of upload to indexed needs one rule for splitting.
+- **Done:** (1) the same file gives the same passage ids twice; (2) a passage under about 40 words is merged and one over about 300 is split; (3) a scanned PDF fails with a reason; (4) a passage has a Version and a sentence range; (5) stored passage text is not readable in a database dump; (6) a retry does not duplicate passages.
+- **Left out:** text recognition for scans, hybrid keyword search (D11), re-ranking.
 
 **Out of scope for P4:** other models, hybrid keyword search, re-ranking models, cross-project search.
 
@@ -219,6 +228,13 @@ Responsibility: keeps source documents in a private, immutable object store. Own
 - **Q:** The server checks membership, then issues a URL valid for minutes. The bucket name or the existence of another Project's object never appears in a response.
 - **R:** Storage must not become a leak.
 - **Done:** (1) a non-Member gets 403 with no hint; (2) an expired URL fails; (3) logs hold no signed URL.
+
+#### CF-STOR-04 Encryption and compression with key versions (2.5 d) **(new, accepted 2026-12-16)**
+- **P:** Stored documents are encrypted and compressed before they reach the bucket, so a leak of the bucket alone reveals nothing readable.
+- **Q:** A cipher and a compressor behind small interfaces. Compress first (zstd), then encrypt (AES-GCM, random nonce, authenticated data = Project id, Version id, key version). PDFs are not compressed again. A data key per Project, wrapped by a master key, with the key version stored beside each object so keys can be rotated. The master key is a service variable, never in a file or a log, and is backed up outside Railway before the first real upload (D13; the owner of that backup is not yet named). Uploads are read as a stream with a hard stop at 25 MB, then encrypted in one pass (D3); the number of uploads handled at the same time is capped (start with 4). Libraries `cryptography` and `zstandard` pass the licence check (D8). The cipher is also used by CF-SEARCH-04 for passage text.
+- **R:** The CTO asked that documents be encrypted and compressed before they enter storage.
+- **Done:** (1) a stored object is not readable without the key; (2) a changed byte fails authentication; (3) a key version is stored and an object written under an old version still reads; (4) a file over 25 MB is stopped while streaming; (5) the master key is in no file, log or database dump.
+- **Left out:** automatic key rotation, a hardware key service, any vault product (licences).
 
 **Out of scope for P5:** public links, a content delivery network, large-file resumable upload, virus scanning (open, see O-8).
 
@@ -249,21 +265,21 @@ Responsibility: tracks each document through its versions. Owns `documents`, `do
 - **R:** CF-04 and CF-05.
 - **Done:** (1) the prior approved Version stays current; (2) the diff is shown; (3) a rejected draft stays in history with its reason.
 
-#### CF-DOC-05 Owner revision, non-owner proposed revision, owner reassignment (2.5 d)
+#### CF-DOC-05 Owner revision, non-owner proposed revision, owner reassignment (3 d)
 - **P:** Whether a new Version goes live by itself or waits for the CTO depends on whether the Document is Important for its Project (the CTO's answer of 2026-12-15, CON-20261209-30). The CTO can reassign an owner.
-- **Q:** Rules enforced in the service. **Importance, decided by the CTO:** when a Document is created the uploader must answer "Is this Document important for this Project?", yes or no, with no default. It is stored as `importance` on `documents` (important or normal; a new column name, to be registered). **Important:** every new Version, whoever uploads it (the owner too), is a draft until the CTO accepts it. **Normal:** the owner's new Version becomes current when it is indexed, and the Audit event says "accepted by rule: Normal Document, owner". Anyone else's new Version of a Normal Document still waits for the CTO, or for the Document's steward if the CTO has named one (CF-DOC-10). A departed owner's Documents follow the non-owner rule until the CTO reassigns (CON-20261209-8). Reassignment writes an Audit event. A first-wins check for two revisions at once (CON-20261209-13). Restore (CF-DOC-09) follows the same rule as an upload by that person. **Proposed safeguards, not yet answered by the CTO:** (a) anyone who may upload can raise a Document to Important, only the CTO can lower it, each change an Audit event; (b) a Document cited by an approved Decision counts as Important and cannot be lowered while it is cited, so a wrong "No" at creation cannot bypass review; (c) the CTO's accept screen lists the approved Decisions and proposals that cite the Version being replaced. Effort: about 0.5 d more, my estimate, not in the 126.5-day total.
+- **Q:** Rules enforced in the service. **Importance, decided by the CTO:** when a Document is created the uploader must answer "Is this Document important for this Project?", yes or no, with no default. It is stored as `importance` on `documents` (important or normal; a new column name, to be registered). **Important:** every new Version, whoever uploads it (the owner too), is a draft until the CTO accepts it. **Normal:** the owner's new Version becomes current when it is indexed, and the Audit event says "accepted by rule: Normal Document, owner". Anyone else's new Version of a Normal Document still waits for the CTO, or for the Document's steward if the CTO has named one (CF-DOC-10). A departed owner's Documents follow the non-owner rule until the CTO reassigns (CON-20261209-8). Reassignment writes an Audit event. A first-wins check for two revisions at once (CON-20261209-13). Restore (CF-DOC-09) follows the same rule as an upload by that person. **Safeguards, accepted 2026-12-16 (CON-20261209-34; the CTO asked me to go ahead and change them in V2 if needed):** (a) anyone who may upload can raise a Document to Important, only the CTO can lower it, each change an Audit event; (b) a Document cited by an approved Decision counts as Important and cannot be lowered while it is cited, so a wrong "No" at creation cannot bypass review; (c) the CTO's accept screen lists the approved Decisions and proposals that cite the Version being replaced. Effort: 0.5 d more than before (2.5 d to 3 d), my estimate, now in the 141.5-day total.
 - **R:** CF-05 and the answers on ownership.
-- **Done:** (1) a Document cannot be created without an answer to the importance question; (2) any new Version of an Important Document waits for the CTO, including the owner's; (3) the owner's new Version of a Normal Document becomes current when indexed and the Audit event says so; (4) a non-owner's new Version of a Normal Document waits for the CTO; (5) the CTO accepts or rejects; (6) reassignment is audited; (7) the second of two simultaneous revisions is rejected with a message and recorded.
+- **Done:** (1) a Document cannot be created without an answer to the importance question; (2) any new Version of an Important Document waits for the CTO, including the owner's; (3) the owner's new Version of a Normal Document becomes current when indexed and the Audit event says so; (4) a non-owner's new Version of a Normal Document waits for the CTO; (5) the CTO accepts or rejects; (6) reassignment is audited; (7) the second of two simultaneous revisions is rejected with a message and recorded; (8) anyone who may upload can raise a Document to Important and only the CTO can lower it, each change audited; (9) a Document cited by an approved Decision cannot be lowered; (10) the accept screen lists the Decisions that cite the Version being replaced.
 
-#### CF-DOC-06 Indexing status, retry and idempotency (4 d)
+#### CF-DOC-06 Indexing status, retry and idempotency (2.5 d)
 - **P:** Each Version shows whether it is uploading, processing, indexed, rejected or failed, and why.
-- **Q:** Text extraction for PDF, Markdown and text (the prototype's parser is untested on real documents, S4); chunking; batched embeddings; bounded concurrency; retry with a limit; a clean-up job for orphans when the object or the row write fails (C5). A scanned or empty PDF ends as failed with a reason, never silently missing. Event `version.indexed`†.
+- **Q:** Text extraction and chunking are now CF-SEARCH-04; the retries, leases and orphan handling now come from the job queue (CF-INF-03), so this feature is smaller (4 d to 2.5 d, 2026-12-16). It keeps the status of each Version, batched embeddings, bounded concurrency, retry with a limit (3 tries, then Failed with a manual "Try again"), and a clean-up job for orphans when the object or the row write fails (C5). A scanned or empty PDF ends as failed with a reason, never silently missing. Events `version.indexed`† and `version.indexing-failed`†.
 - **R:** Review E3, E4, D-2.
 - **Done:** (1) a zero-text PDF is failed with a reason; (2) a provider outage leaves the Version processing and it retries; (3) a retry does not duplicate chunks or paid calls; (4) an orphan object is removed.
 
-#### CF-DOC-07 Deletion request with a written reason and CTO approval (3 d) **(new)**
+#### CF-DOC-07 Deletion request with a written reason and CTO approval (3.5 d) **(new)**
 - **P:** A developer asks to delete a Document they uploaded, giving a reason. The CTO approves or rejects. The CTO's own deletion also needs a reason.
-- **Q:** `deletion_requests` (document, requester, reason, state, decided by, decided at). Only the CTO deletes core Documents uploaded by the CTO. While pending, the Document stays visible and agents keep using it. Approval removes the Document, its Versions, objects and passages permanently, and writes an Audit event that has the reason, who, when and what, with no content. Events `deletion.requested`†, `deletion.approved`. `/api/v1/deletion-requests`. If an approved Decision cites the Document, the request is refused with a message naming those Decisions until they are superseded (answer O-9, CON-20261209-27). Proposed and rejected Decisions do not block. After deletion, a superseded Decision that cited it keeps its statement, reason and dates and shows that its source was removed, with the date and the deletion request id.
+- **Q:** `deletion_requests` (document, requester, reason, state, decided by, decided at). Only the CTO deletes core Documents uploaded by the CTO. While pending, the Document stays visible and agents keep using it. Approval removes the Document, its Versions, objects and passages permanently, and writes an Audit event that has the reason, who, when and what, with no content. Events `deletion.requested`†, `deletion.approved`. **Added 2026-12-16 (D10, option A):** if a Version is still being indexed when its Document is deleted, the indexing job is cancelled and cleaned up, and a tombstone stops a late job from saving passages for a deleted Version. `/api/v1/deletion-requests`. If an approved Decision cites the Document, the request is refused with a message naming those Decisions until they are superseded (answer O-9, CON-20261209-27). Proposed and rejected Decisions do not block. After deletion, a superseded Decision that cited it keeps its statement, reason and dates and shows that its source was removed, with the date and the deletion request id.
 - **R:** CON-20261209-20 and -21.
 - **Done:** (1) a request without a reason is refused; (2) a developer cannot request deletion of a CTO-uploaded Document; (3) a pending request changes nothing; (4) approval removes the object, passages and rows and the audit record has no content; (5) the second of two simultaneous decisions is rejected with a message; (6) a request for a Document cited by an approved Decision is refused and names the Decision; (7) after deletion the superseded Decision still reads and shows its source as removed.
 
@@ -273,20 +289,20 @@ Responsibility: tracks each document through its versions. Owns `documents`, `do
 - **R:** CON-20261209-7, CON-185, and the security rule on input validation.
 - **Done:** (1) a 26 MB upload is refused; (2) a renamed executable is refused; (3) a DOCX is refused with a message; (4) a rejected attempt is in the audit list.
 
-#### CF-DOC-09 Travel through Versions, name a Version, restore as a new Version (proposed, about 3 d) **(proposed 2026-12-11)**
-- **Status:** asked for by the CTO on 2026-12-11 ("travel through each version, like GitHub"). My estimate, plus or minus 30%. **Not in the 126.5-day total** until the CTO accepts it in a new answer row.
+#### CF-DOC-09 Travel through Versions, name a Version, restore as a new Version (3 d) **(accepted 2026-12-16)**
+- **Status:** asked for by the CTO on 2026-12-11 ("travel through each version, like GitHub"). My estimate, plus or minus 30%. **In the 141.5-day total since 2026-12-16** (CON-20261209-34).
 - **P:** A Member can open any Version of a Document, step to the previous or next, compare any two, see which Version was current on a date, give a Version a short name, and restore an old Version as a new one. History is never rewound or edited.
 - **Q:** Open a Version: read the stored bytes through Storage, show the extracted text read-only with page numbers (the text is already produced for indexing; no second extractor). Stable address per Version (`/api/v1/documents/{id}/versions/{version_id}`; `GET .../text` is proposed). Compare any two: the text difference is computed on demand from the two texts, never stored; paragraph level using the passage rule; a time and size limit, past which the screen says to download both. "As of" a date: the Version with the latest acceptance time on or before that date, from `document_versions` only (acceptance time is stored when a Version becomes current). Name: one short label (60 characters) per Version, changeable by the owner and the CTO, each change an Audit event; the Version bytes never change. Restore: creates a new draft Version that points to the same stored object (no copy), with `restored_from` set, ordinal +1, and the normal approval rule for new Versions. The duplicate-checksum rule applies to uploads only, so a restored Version is not refused as a duplicate. The restored Version reuses the passages and vectors already made for identical bytes (stable passage ids, same passage rule and model) and does not pay for them again. Restoring the Version that is already current is refused with a clear message. Reads are the same project-membership checks as any Version.
 - **R:** Versions matter most for important files. Seeing and comparing the whole history, and recovering from a bad Version without losing anything, is what makes the immutable history useful.
 - **Done:** (1) every Version opens read-only and the previous and next steps visit each one; (2) any two Versions compare, and an oversized difference says so; (3) "as of" returns the Version that was current on that date, or says none was; (4) a label change is audited and the Version bytes are unchanged; (5) a restored Version is a new numbered draft marked "restored from", needs the same approval as any new Version, and is not refused as a duplicate; (6) restoring the current Version is refused; (7) a non-Member gets 403 with no hint.
 - **Left out:** per-person colored edits, live co-editing, a Project-wide "as of" view (it would combine this with CF-DEC-04's state at a time; open), a "Suggested" one-line summary of what changed (a later candidate under Invisible AI).
 
-#### CF-DOC-10 Document steward: the CTO hands the acceptance of Versions of one Document to one person (proposed, about 1 d) **(proposed 2026-12-15)**
-- **Status:** chosen by the CTO on 2026-12-15 as option A of the delegation question ("A"). The effort is my estimate, plus or minus 30%. **Not in the 126.5-day total** until the CTO accepts it in a new answer row. Options B (a per-Project approver who can also approve Decisions) and C (a temporary deputy for a date range) were not chosen for now.
+#### CF-DOC-10 Document steward: the CTO hands the acceptance of Versions of one Document to one person (1 d) **(accepted 2026-12-16)**
+- **Status:** chosen by the CTO on 2026-12-15 as option A of the delegation question ("A"). The effort is my estimate, plus or minus 30%. **In the 141.5-day total since 2026-12-16.** Options B (a per-Project approver who can also approve Decisions) and C (a temporary deputy for a date range) were not chosen for now.
 - **P:** The CTO can name one Member of the Project as the steward of one Document. The steward accepts or rejects new Versions of that Document, which otherwise wait for the CTO. The CTO can name, change or remove a steward at any time. A steward cannot approve a Decision, approve a deletion, change a role or a token, or change who is steward. Those stay with the CTO (CON-20261209-15, -20, -21, -23).
-- **Q:** A table `document_stewards` in P6 (Document id, steward Member id, named by, named at, removed at), one active row per Document, with a migration and a tested rollback. The accept action in CF-DOC-05 asks the Documents service whether the caller is the CTO or the active steward of that Document; the Project membership check still applies (CF-ACC). Every naming, change and removal, and every accept or reject by a steward, is an Audit event that records "accepted by [name], steward, for the CTO". Stewardship is read from the primary database (CON-20261209-28). The permission is kept as a general "can accept Versions of this Document" check, so that a wider delegation (B or C) can be added later by a new CTO answer without changing this table. **Proposed safeguards, not yet answered:** (a) a steward cannot accept a Version they uploaded themselves; (b) a steward who leaves the Project, or is disabled, loses the role at once and the Versions waiting go back to the CTO; (c) a Version waiting for a steward shows "Waiting for [name], steward" and the CTO can still accept it.
+- **Q:** A table `document_stewards` in P6 (Document id, steward Member id, named by, named at, removed at), one active row per Document, with a migration and a tested rollback. The accept action in CF-DOC-05 asks the Documents service whether the caller is the CTO or the active steward of that Document; the Project membership check still applies (CF-ACC). Every naming, change and removal, and every accept or reject by a steward, is an Audit event that records "accepted by [name], steward, for the CTO". Stewardship is read from the primary database (CON-20261209-28). The permission is kept as a general "can accept Versions of this Document" check, so that a wider delegation (B or C) can be added later by a new CTO answer without changing this table. **Safeguards, accepted 2026-12-16 (CON-20261209-34):** (a) a steward cannot accept a Version they uploaded themselves; (b) a steward who leaves the Project, or is disabled, loses the role at once and the Versions waiting go back to the CTO; (c) a Version waiting for a steward shows "Waiting for [name], steward" and the CTO can still accept it.
 - **R:** Versions of important files need a trusted person to accept them, and one CTO cannot be that person for every file as the team grows. A named steward spreads that work without giving away Decisions.
-- **Done:** (1) the CTO names a steward and the steward's accept moves a waiting Version to Current; (2) a steward who tries to approve a Decision or a deletion gets a refusal that names the CTO-only rule; (3) removing the steward sends waiting Versions back to the CTO; (4) every action is in the Audit trail with the steward's name and the words "steward, for the CTO"; (5) a non-Member cannot be named (403, no hint); (6) the migration has a tested rollback.
+- **Done:** (0) a steward cannot accept their own upload, and a steward who leaves the Project or is disabled loses the role at once; (1) the CTO names a steward and the steward's accept moves a waiting Version to Current; (2) a steward who tries to approve a Decision or a deletion gets a refusal that names the CTO-only rule; (3) removing the steward sends waiting Versions back to the CTO; (4) every action is in the Audit trail with the steward's name and the words "steward, for the CTO"; (5) a non-Member cannot be named (403, no hint); (6) the migration has a tested rollback.
 - **Left out:** more than one steward per Document, a Project-wide approver, approval of Decisions by anyone but the CTO, a temporary deputy.
 
 **Out of scope for P6:** DOCX, an editor inside ContextFlow, merging Documents, cross-Project deduplication, OCR for scanned PDFs, automatic owner transfer, virus scanning, undelete.
@@ -489,18 +505,18 @@ Responsibility: proves the full journey end to end. Test fixtures only. **Synthe
 | Slice | Cumulative days | Calendar date if one person works 5 days a week from 11 Dec, no holidays removed |
 |---|---|---|
 | Gate 0 | 1.5 | 14 Dec 2026 |
-| P0 | 6.5 | 21 Dec 2026 |
-| P1 | 14 | 30 Dec 2026 |
-| P2 | 28.5 | 20 Jan 2027 |
-| P3 | 41.5 | 8 Feb 2027 |
-| P4 and P5 | 52.5 | 23 Feb 2027 |
-| P6 | 72.5 | 23 Mar 2027 |
-| P7 | 89 | 14 Apr 2027 |
-| P8 | 96.5 | 26 Apr 2027 |
-| P9 | 111 | 14 May 2027 |
-| P10 and P11 | 126.5 | 7 Jun 2027 |
+| P0 | 10 | 24 Dec 2026 |
+| P1 | 17.5 | 5 Jan 2027 |
+| P2 | 32 | 25 Jan 2027 |
+| P3 | 46 | 12 Feb 2027 |
+| P4 and P5 | 64 | 10 Mar 2027 |
+| P6 | 87.5 | 13 Apr 2027 |
+| P7 | 104 | 5 May 2027 |
+| P8 | 111.5 | 17 May 2027 |
+| P9 | 126 | 4 Jun 2027 |
+| P10 and P11 | 141.5 | 28 Jun 2027 |
 
-There are 17 weekdays from 10 Dec to 1 Jan 2027 and 27 to 15 Jan. The full V1 is 126.5 days, which is about 7 times the time to 1 Jan and 4.7 times the time to 15 Jan. The 30% range gives finish dates from mid-April to late July 2027.
+There are 17 weekdays from 10 Dec to 1 Jan 2027 and 27 to 15 Jan. The full V1 was sized at 126.5 days (7 June 2027) and, since 2026-12-16, at 141.5 days (28 June 2027). The 30% range on 141.5 days gives finish dates from about 29 Apr to about 25 Aug 2027. The dates in the table are recalculated on the same basis (one person, 5 days a week from 11 Dec 2026, no holidays removed).
 
 The plan's own estimate for Railway plus Google sign-in alone is 15 to 22 days (ADR-001). The same slice here (P0 core, P1, P3, P5 and the Railway parts of P10) comes to about 32 days. The difference is tests, documentation, the screens and the rules this project requires. If the ADR number were right, the total would still be well over the date.
 
@@ -508,7 +524,7 @@ What this means for the decision (this is for the CTO, nothing was changed):
 - No cut keeps both the Railway and Google decisions (CON-20261209-2, -10) and fits 15 Jan. Gate 0 to P3 alone is 41.5 days.
 - Candidates to defer inside full V1: CF-IAM-03 (1.5 days), CF-IAM-07 (1.5) and CF-DOC-03 (2.5), 5.5 days in all. They do not change the answer.
 - Options were: (A) keep the full scope and move the date to about June 2027; (B) keep the date and reopen the scope or platform decisions, which means changing answers 1, 2 or 10; (C) add people, which changes the SOLO decision.
-- **Decided on 2026-12-10: option A** (CON-20261209-25, Decision Log 2026-12-10). The target is about June 2027 and the planning figure is 7 June 2027. It is a planning figure, not a commitment date. The milestones above stand: after P3 the data is on Railway and people sign in (about 8 Feb); after P6 documents are versioned (about 23 Mar); after P9 agents get context (about 14 May); P10 and P11 close it (about 7 Jun). The dates of 1 Jan and 15 Jan 2027 no longer apply.
+- **Decided on 2026-12-10: option A** (CON-20261209-25, Decision Log 2026-12-10). The target is about June 2027 and the planning figure is 7 June 2027. It is a planning figure, not a commitment date. On 2026-12-10 the milestones were: P3 about 8 Feb, P6 about 23 Mar, P9 about 14 May, P10 and P11 about 7 Jun. **On 2026-12-16 (CON-20261209-34) the CTO accepted the integration plan and the new features, and the planning figure became 28 June 2027:** after P3 the data is on Railway and people sign in (about 12 Feb); after P6 documents are versioned (about 13 Apr); after P9 agents get context (about 4 Jun); P10 and P11 close it (about 28 Jun). Still a planning figure, not a commitment date. The dates of 1 Jan and 15 Jan 2027 no longer apply.
 
 ## 7. Open items
 
@@ -527,7 +543,7 @@ What this means for the decision (this is for the CTO, nothing was changed):
 
 ## 8. New names to register
 
-Event names not in the approved table (all to be added to the events module): `agent-token.created`, `deletion.requested`, `decision.proposed`, `decision.superseded`, `conflict.suggested`, `version.indexed`. Endpoints not in the approved table: `/api/v1/auth/*`, `/api/v1/accounts`, `/api/v1/limits`. Agent tool names are the plan's: `get_context`, `inspect_changes`, `propose_decision`, `acknowledge_update` (names may vary).
+Event names not in the approved table (all to be added to the events module): `agent-token.created`, `deletion.requested`, `decision.proposed`, `decision.superseded`, `conflict.suggested`, `version.indexed`, `version.indexing-failed`. Added to the approved terms on 2026-12-16 (CON-20261209-33, -34): Decision change, Steward, Importance, Request key, Version accepted, and Passage (table `passages`, in `modules/search`). Endpoints not in the approved table: `/api/v1/auth/*`, `/api/v1/accounts`, `/api/v1/limits`. Agent tool names are the plan's: `get_context`, `inspect_changes`, `propose_decision`, `acknowledge_update` (names may vary).
 
 ## 9. Next
 

@@ -1,6 +1,6 @@
 # Flow 1: upload a document through to indexed
 
-STATUS: DRAFT (2026-12-10). Not final. Seven failure scenarios were worked through with the CTO; failure 7 is still unanswered, failures 8 to 11 are new and unreviewed, and the open decisions in section 10 are not closed. `api-contract` must not start until this is approved.
+STATUS: DRAFT (2026-12-10), decisions accepted 2026-12-16. On 2026-12-16 the CTO accepted the open decisions D1 to D14 at their defaults (Requirement answers CON-20261209-34), including failure 7 as option A (cancel and clean up); D13 (owner of the master key backup) is still open. The flow stays a draft until the CTO approves it as a whole. Earlier status: Not final. Seven failure scenarios were worked through with the CTO; failure 7 is still unanswered, failures 8 to 11 are new and unreviewed, and the open decisions in section 10 are not closed. `api-contract` must not start until this is approved.
 
 Features covered: CF-DOC-01, CF-DOC-02, CF-DOC-06, CF-DOC-08 (P6 Documents), CF-STOR-01 and CF-STOR-02 (P5 Storage), CF-SEARCH-02 and CF-SEARCH-03 (P4 Search), CF-INF-03 (core). New features proposed in `docs/integration-plan.md`: CF-STOR-04 and CF-SEARCH-04.
 

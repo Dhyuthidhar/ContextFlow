@@ -1,6 +1,6 @@
 # Integration plan: research findings and the technical structure
 
-STATUS: DRAFT (2026-12-10) for CTO review. Nothing here is approved, nothing is built, and nothing authorizes provisioning, migration, deployment or live data (ADR-001 section 8). Every item is marked **decided** (the CTO said it) or **proposed** (my proposal, pending). Estimates are plus or minus 30% and are not approved; changing the schedule needs a new answer row on the Requirement answers page.
+STATUS: ACCEPTED AS A FIRST VERSION on 2026-12-16 (Requirement answers CON-20261209-34, DECISIONS.md 2026-12-16), changeable in V2. The CTO accepted decisions D1 to D14 at their defaults and the +10.5 days; D13 is accepted in principle and its owner is not named. Applied to `docs/features.md` (141.5 days, 65 features). The text below keeps its original wording of 2026-12-10. Nothing is built, and nothing here authorizes provisioning, migration, deployment or live data (ADR-001 section 8). Original status: DRAFT (2026-12-10) for CTO review. Nothing here was approved, nothing is built, and nothing authorizes provisioning, migration, deployment or live data (ADR-001 section 8). Every item is marked **decided** (the CTO said it) or **proposed** (my proposal, pending). Estimates are plus or minus 30% and are not approved; changing the schedule needs a new answer row on the Requirement answers page.
 
 Built from: `docs/architecture.md`, `docs/features.md`, `docs/flows/upload-to-indexed-flow.md`, `docs/known-debt.md`, the prototype code, and the research report of 2026-12-10 (kept locally, not in the repository). The research was partly based on search summaries because many sites were blocked, and the report says which parts. Claims marked "unverified" must be checked in a spike before they are relied on.
 
@@ -160,7 +160,7 @@ Feature count 61 becomes 63. The IDs CF-STOR-04 and CF-SEARCH-04 are proposed. N
 
 ## 6. Schedule effect
 
-If D9 is accepted, the planning figure moves from 7 June 2027 to about 21 June 2027 (10.5 more working days, one person, five days a week). With plus or minus 30%, the range widens by about three working weeks either way. The milestone dates move like this: P0 about +3.5 days, P3 +1, P4 and P5 +7, P6 -1. After P6 the cumulative effect is +10.5 minus whatever the CTO cuts. This is a planning figure, not a commitment date (CON-20261209-25). It needs a new answer row, so I changed nothing in `docs/features.md`.
+If D9 is accepted, the planning figure moves from 7 June 2027 to about 21 June 2027 (10.5 more working days, one person, five days a week). With plus or minus 30%, the range widens by about three working weeks either way. The milestone dates move like this: P0 about +3.5 days, P3 +1, P4 and P5 +7, P6 -1. After P6 the cumulative effect is +10.5 minus whatever the CTO cuts. This is a planning figure, not a commitment date (CON-20261209-25). It needed a new answer row. That row is CON-20261209-34 (2026-12-16), and `docs/features.md` now carries the changes.
 
 ## 7. Build order
 
