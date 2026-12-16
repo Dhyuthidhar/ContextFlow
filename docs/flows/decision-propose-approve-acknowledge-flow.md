@@ -141,7 +141,7 @@ Decided: option B, wait with a reminder. Not chosen: A, wait with the age visibl
 
 - Done 2026-12-15: failures 1 to 8, the change record and the 3-day reminder are recorded as CON-20261209-32 (Requirement answers) and DECISIONS.md.
 - Done 2026-12-15 (proposed, for PM review with the journey): journey S12 steps 3, 4 and 8 to 11, S15 steps 5 and 6, A3 step 7a and A4 step 4.
-- Register the proposed names in the approved terms (section 13). Needs the CTO's approval, because CLAUDE.md says a change to the list needs a new answer.
+- Done 2026-12-16: the five names are approved and added to CLAUDE.md (CON-20261209-33).
 
 ## 12. Delegation: the Document steward [CTO]
 
@@ -149,9 +149,9 @@ The CTO asked (2026-12-15) whether approval and care of Documents can be delegat
 
 Not chosen for now: a per-Project approver who can also approve Decisions (would change answers 15 and 23); a temporary deputy for a date range (would also answer failure 8 above, and would change the same answers). The permission is general, so either can be added later by a new CTO answer. Failure 8 therefore stays open.
 
-## 13. Proposed additions to the shared terms [proposed]
+## 13. Additions to the shared terms [CTO, 2026-12-16]
 
-Not approved. CLAUDE.md says a change to the terms list needs a new answer from the CTO and an update there. Nothing in CLAUDE.md is changed by this proposal. All names follow the pattern of the approved table.
+Approved by the CTO on 2026-12-16 (CON-20261209-33) and added to CLAUDE.md. The table below is the approved text. Earlier wording: not approved. CLAUDE.md says a change to the terms list needs a new answer from the CTO and an update there. Nothing in CLAUDE.md is changed by this proposal. All names follow the pattern of the approved table.
 
 | Term | Meaning | Table | Folder | Endpoint | Event | Component |
 |---|---|---|---|---|---|---|
